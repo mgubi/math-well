@@ -3,6 +3,8 @@
 - [PDF](kpz-observables.pdf)
 - [TeXmacs source](kpz-observables.tm)
 
+Nine [companion notes](#companion-notes-on-the-kpz-fixed-point) with later results are described at the end of this page.
+
 Draft of 17 December 2026, generated with AI. The PDF is typeset from the TeXmacs source.
 
 ## Content
@@ -34,3 +36,35 @@ White noise is invariant for every viscosity $\nu$, and the $1:2:3$ rescaling se
 - The name "KPZ fixed point" relies on the published construction of Matetski, Quastel and Remenik. The construction of the limit itself does not use it.
 
 **Earlier work.** The fixed point was constructed by K. Matetski, J. Quastel and D. Remenik, [*The KPZ fixed point*](https://arxiv.org/abs/1701.00018), and convergence of the KPZ equation to it was already known from Quastel and Sarkar. What the paper proposes is a different construction and characterisation.
+
+# Companion notes on the KPZ fixed point
+
+Nine further drafts of 17 December 2026, also generated with AI. Each has a TeXmacs source and a PDF typeset from it.
+
+Unlike the paper above, they **start from the conventional stationary KPZ fixed point** and use published results on the directed landscape. They ask which equation and which noise drive the fixed point, and what singles it out among other evolutions with the same marginals. The letters are those the notes use to cite each other; [B] is the paper above.
+
+| | Note | Main claims |
+| --- | --- | --- |
+| [C] | The quadratic current of the stationary KPZ fixed point ([PDF](kpz-current.pdf), [TeXmacs](kpz-current.tm)) | The space-time integral of the centred square of the smoothed slope converges along paths to the height increment, with Burgers coefficient 1/4, in $p$-variation for $p>3/2$. Uniqueness in law under a condition on responses. |
+| [K] | A signed kinetic equation for the stationary KPZ fixed point ([PDF](kpz-kinetic.pdf), [TeXmacs](kpz-kinetic.tm)) | A kinetic equation with a signed defect, whose first velocity moment generates the slope history and the driving landscape. Several criteria that select the fixed point, and examples of nonuniqueness without them. |
+| [L] | Local reconstruction of the directed landscape from a single KPZ fixed point ([PDF](kpz-local-inverse.pdf), [TeXmacs](kpz-local-inverse.tm)) | The increments of one height trajectory in an open region at positive times determine the landscape restricted to paths in that region. This proposes a proof of a local reconstruction conjecture of Rahman. |
+| [J] | Brownian martingales and local comparison for the KPZ fixed point ([PDF](kpz-innovations.pdf), [TeXmacs](kpz-innovations.tm)) | Prediction martingales have brackets with densities in time and are represented by countably many Brownian motions. Among spatially stationary laws, finite relative entropy per unit length implies equality in law. |
+| [N] | The spatial noise of the KPZ fixed point ([PDF](kpz-spatial.pdf), [TeXmacs](kpz-spatial.tm)) | The noise is one orthogonal martingale measure in space, whose random intensity is diffuse and carried by exceptional points of the profile. |
+| [A] | Reading a Brownian profile from the spatial bracket ([PDF](kpz-bracket.pdf), [TeXmacs](kpz-bracket.tm)) | The spatial intensity in [N] determines the profile up to a constant. Hence pathwise uniqueness for a prescribed martingale measure with that bracket. |
+| [W] | The origin of the white noise for the KPZ fixed point ([PDF](kpz-white.pdf), [TeXmacs](kpz-white.tm)) | After a change of coordinate the noise is white. Arbitrarily small state-dependent translations of the origin give equations with no strong solution. |
+| [S] | Nonuniqueness of Markov solutions for the inviscid KPZ current ([PDF](kpz-markov.pdf), [TeXmacs](kpz-markov.tm)) | Stationary Markov processes with the same white marginals and the same quadratic current as the fixed point, but mutually singular path laws. These examples have a fixed length scale. |
+| [F] | Scale invariant Markov solutions of the inviscid KPZ current ([PDF](kpz-feedback.pdf), [TeXmacs](kpz-feedback.tm)) | A continuum of such solutions that also have the exact scaling and symmetries of the fixed point. A classification within a comparison class, and tests that select the fixed point there. |
+
+**Reading order.** [C] is the analytic input for most of the others, followed by [K]. [L] can be read on its own. [J], [N], [A] and [W] develop the noise, in that order. [S] and [F] treat nonuniqueness; [F] relies on most of the other notes.
+
+## Status of the companion notes
+
+- They are **new proof attempts**, not peer reviewed, and less checked than the paper above: the reviews described there do not cover them.
+- They depend on one another, so an error in [C] or [L] would affect several of them.
+- They claim answers to two questions that [B] leaves open. [C], going through the directed landscape, claims convergence of the time-integrated square without conditioning. [K] claims that mass and moment bounds alone do not suffice for uniqueness in the single-probe problem, so the order condition cannot simply be dropped.
+- [S] and [F] do not contradict the uniqueness theorem of [B], which holds only within a class with an order condition on responses. They bear on why some such condition is needed.
+
+**Left open in the notes**
+
+- Whether the white noise equation with the unshifted origin has strong solutions ([N], [W]).
+- The classification of solutions outside the comparison class of [F].
