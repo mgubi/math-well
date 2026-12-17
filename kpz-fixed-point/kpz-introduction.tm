@@ -214,7 +214,8 @@
   viscosity used for uniqueness. Sections 5\U7 follow this part.
 
   The paper<nbsp><cite|F> concerns the choice of a law among the solutions of
-  the equation. It gives many solutions with all the symmetries of the fixed
+  the equation. It gives many Markov solutions with the stationarity, the
+  reflection and reversal symmetries and the exact scaling of the fixed
   point, and a condition on short time steps that only the fixed point
   satisfies. Section 8 explains this condition.
 
@@ -228,10 +229,12 @@
 
   These are research drafts generated with AI. They have been audited by AI
   referees and revised, and they have not been peer reviewed. The results in
-  Section 8 are the most recent. They have had a single audit, also by AI,
-  and were revised and extended after it. The word <em|proved> below means
-  that the cited draft contains a proof. The heuristic calculations in this
-  introduction are only meant to show the mechanism.
+  Section 8 are the most recent. They have had two audits, also by AI. The
+  second found no gap in the proofs, under the results of the companion
+  papers that they use, and led to the clarifications in the present version.
+  The word <em|proved> below means that the cited draft contains a proof. The
+  heuristic calculations in this introduction are only meant to show the
+  mechanism.
 
   <section|Predictions as the unknown><label|sec:obs>
 
@@ -754,7 +757,8 @@
   that of the fixed point, and the formulas <eqref|eq:solution> are a
   conclusion (<cite|K>, <hlink|Theorem<nbsp>9.2|kpz-kinetic.tm#thm:lifted>,
   p.<nbsp>41). The equation alone is not enough for this. The response
-  condition can be replaced by a condition on short time steps, explained in
+  condition can be replaced by a condition on short time steps, together with
+  continuous heights and a local moment bound, explained in
   Section<nbsp><reference|sec:exchange>.
 
   It is easy to see why the kinetic equation contains the Burgers equation.
@@ -869,7 +873,7 @@
   </cell>|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
       <cite|F>, <hlink|Theorem<nbsp>24.1|kpz-feedback.tm#thm:exchange>,
-      p.<nbsp>59
+      p.<nbsp>58
     </with>>
   </cell>>|<row|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
@@ -962,11 +966,11 @@
 
   <section|Selection by exchanging two copies><label|sec:exchange>
 
-  The conditions of the last section that select the fixed point concern the
+  The first two conditions in the table of the last section concern the
   response of predictions to a change of the present state. The
-  paper<nbsp><cite|F> replaces them by a condition on one short time step,
-  which compares the candidate only with an independent copy of itself. In
-  this section we use landscape units.
+  paper<nbsp><cite|F> replaces such conditions by a condition on one short
+  time step, which compares the candidate only with an independent copy of
+  itself. In this section we use landscape units.
 
   <subsection|The balance>
 
@@ -1004,19 +1008,20 @@
   cannot compete.
 
   <\theorem>
-    <dueto|Selection by exchange>Consider a law of the slope which is
-    stationary in time on the whole line and invariant under spatial
-    translations, with white one-time marginals and jointly continuous
-    heights. Assume that it solves the Burgers equation with its own centred
-    square, that is <eqref|eq:actual> for its own path and all bounded Borel
-    tests on bounded space-time windows, and that the supremum of
-    <math|<around|\||H<rsub|t><around|(|x|)>-H<rsub|0><around|(|x|)>|\|>>
+    <dueto|Selection by exchange>Consider a law of the slope, defined for all
+    times <math|t\<in\>\<bbb-R\>>, which is stationary in time and invariant
+    under spatial translations, with white one-time marginals and jointly
+    continuous heights. Assume that it solves the Burgers equation with its
+    own centred square, that is <eqref|eq:actual> for its own path, with
+    tests <math|f<around|(|s,x|)>>, in mean square and uniformly over Borel
+    tests bounded by one on each bounded space-time window, and that the
+    supremum of <math|<around|\||H<rsub|t><around|(|x|)>-H<rsub|0><around|(|x|)>|\|>>
     over <math|0\<leqslant\>t\<leqslant\>T>,
     <math|0\<leqslant\>x\<leqslant\>1> has a finite fourth moment for every
     <math|T>. It is the law of the fixed point if and only if, for an
     unbounded sequence of radii <math|R> and every fixed pair of bounded
-    observations <math|A> and <math|A<rprime|'>> of the pasts of the two
-    copies,
+    observations <math|A> and <math|A<rprime|'>> of the whole histories of
+    the two copies up to time zero,
 
     <\equation>
       lim<rsub|h*\<downarrow\>*0> <frac|1|h>*\<bbb-E\><around|[|A*A<rprime|'>*\<b-1\><rsub|B<rsub|R>><around|(|M<rsub|R><around|(|H<rsub|h>,H<rprime|'><rsub|0>|)>-M<rsub|R><around|(|H<rsub|0>,H<rprime|'><rsub|h>|)>|)>|]>=0.<label|eq:balance>
@@ -1027,7 +1032,7 @@
   </theorem>
 
   This is <cite|F>, <hlink|Theorem<nbsp>24.1|kpz-feedback.tm#thm:exchange>,
-  p.<nbsp>59. Nothing is assumed on responses, and the Markov property is a
+  p.<nbsp>58. Nothing is assumed on responses, and the Markov property is a
   conclusion. Three remarks on the condition are in order.
 
   <\itemize>
@@ -1041,8 +1046,8 @@
     past times, the test fails to exclude some of the laws in the table of
     Section<nbsp><reference|sec:select> that agree with the fixed point at
     any given number of times (<cite|F>, <hlink|Section<nbsp>24.9|kpz-feedback.tm#sec:pairweight>,
-    p.<nbsp>70; <cite|K>, <hlink|Theorem<nbsp>13.1|kpz-kinetic.tm#thm:splice>,
-    p.<nbsp>72).
+    p.<nbsp>69, at the end, and <cite|K>,
+    <hlink|Theorem<nbsp>13.1|kpz-kinetic.tm#thm:splice>, p.<nbsp>72).
 
     <item>For a Markov candidate it suffices to observe the two present
     states, and under exact scaling it suffices to take <math|R=1>. Without
@@ -1058,8 +1063,9 @@
   <em|Transfer of time.> Let the first copy run for a time <math|s> and the
   second for a time <math|s<rprime|'>>. The condition says that, to first
   order, a small step can be moved from one copy to the other. Integrating in
-  both times one moves a whole interval <math|T>, and finds the same weighted
-  mean for <math|M<rsub|R><around|(|H<rsub|T>,H<rprime|'><rsub|0>|)>> and
+  both times one moves a whole interval <math|T>. For pairs of profiles whose
+  sum is sufficiently low at both ends, one finds the same weighted mean for
+  <math|M<rsub|R><around|(|H<rsub|T>,H<rprime|'><rsub|0>|)>> and
   <math|M<rsub|R><around|(|H<rsub|0>,H<rprime|'><rsub|T>|)>>, up to an error
   from the ends of the interval that disappears as <math|R\<to\>\<infty\>>
   (<cite|F>, <hlink|(24.9)|kpz-feedback.tm#eq:transfermax>, p.<nbsp>61).
@@ -1088,10 +1094,13 @@
   Given the present state, the two pasts are independent. The left side
   depends on one of them and the right side on the other, so both depend on
   the present state only. Let <math|d> have narrow peaks of adjustable
-  heights at finitely many points. Then <eqref|eq:dual> gives the conditional
-  mean of every finite maximum of the <math|J<rsub|T><around|(|y<rsub|i>|)>>
-  with arbitrary offsets. These means determine the conditional law of the
-  future profile, and the Markov property follows.
+  heights at finitely many points. Then <eqref|eq:dual> shows that the
+  conditional mean of every finite maximum of the
+  <math|J<rsub|T><around|(|y<rsub|i>|)>>, with arbitrary offsets, depends
+  only on the present state. Differentiating in the offsets gives the
+  conditional law of the differences of the
+  <math|J<rsub|T><around|(|y<rsub|i>|)>>, hence that of the future slope, and
+  the Markov property follows.
 
   <em|Order.> Raise <math|H<rsub|0>> and <math|d> together by <math|g>. By
   <eqref|eq:pairing> the second profile does not change, apart from an
@@ -1102,16 +1111,18 @@
   larger of those for <math|d+g> and <math|d+k>, while the one for <math|d>
   is below both. As after <eqref|eq:sign>, the mixed difference is
   nonpositive. Hence the predictions on the left increase under a raise and
-  have nonpositive mixed differences. These are the order properties needed
-  for the comparison with the fixed point at zero viscosity in <cite|C>,
-  <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>, p.<nbsp>22, and this
-  identifies the law.
+  have nonpositive mixed differences. Together with the quadratic equation,
+  these order properties are what the comparison with the fixed point at zero
+  viscosity requires (<cite|C>, <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>,
+  p.<nbsp>22), and this identifies the law.
 
-  The condition can also be imposed on a finite time interval, with the two
-  steps starting at independent random times. Then the joint law of the
-  initial white slope and of <math|\<cal-N\>> is unique, and stationarity in
-  time is a conclusion (<cite|F>, <hlink|Corollary<nbsp>24.3|kpz-feedback.tm#cor:finiteN>,
-  p.<nbsp>67).
+  The condition can also be added to the problem of
+  Section<nbsp><reference|sec:kinetic> on a finite time interval, in place of
+  the response condition, with continuous heights and the same local moment
+  bound. The two steps then start at independent uniform times. In this case
+  the joint law of the initial white slope and of <math|\<cal-N\>> is unique,
+  and stationarity in time is a conclusion (<cite|F>,
+  <hlink|Corollary<nbsp>24.3|kpz-feedback.tm#cor:finiteN>, p.<nbsp>67).
 
   <subsection|Uniqueness for a given current>
 
@@ -1119,16 +1130,22 @@
   of <math|W> determines the slope. Here no balance is needed. Under two
   conditions that are read from <math|W> itself, at most one slope with white
   marginals solves the equation with this <math|W> and its own square. The
-  conditions hold for the fixed point, and also for each of the Markov
-  solutions in the table (<cite|F>, <hlink|Theorem<nbsp>24.7|kpz-feedback.tm#thm:energyinverse>,
-  p.<nbsp>75). The initial slope is recovered from <math|W> on arbitrarily
-  short time intervals. The first equation in <eqref|eq:lifted> gives
-  <math|u<rsub|t>-u<rsub|0>>, and <math|W> gives the time average of the
-  centred square of <math|u<rsub|t>>. Subtract from the latter the variance
-  in time of <math|u<rsub|t>-u<rsub|0>>. This leaves the square of the time
-  average of <math|u>. Two intervals of different length give two such
-  squares, and the difference of the averages themselves is known. One can
-  then solve for the averages, and hence for <math|u<rsub|0>>.
+  conditions hold for the fixed point, and also for each of the scale
+  invariant Markov solutions in the table (<cite|F>,
+  <hlink|Theorem<nbsp>24.7|kpz-feedback.tm#thm:energyinverse>, p.<nbsp>75;
+  <hlink|Theorem<nbsp>1.1|kpz-feedback.tm#thm:main>, p.<nbsp>4). The initial
+  slope is recovered from <math|W> on arbitrarily short time intervals. The
+  first equation in <eqref|eq:lifted> gives <math|u<rsub|t>-u<rsub|0>>. At a
+  small radius <math|r>, <math|W> gives approximately the time average of
+  <math|X<rsub|r><rsup|2>-\<lambda\><rsub|r><rsup|2>>. Add back the constant
+  <math|\<lambda\><rsub|r><rsup|2>> and subtract the variance in time of the
+  spatial average of <math|u<rsub|t>-u<rsub|0>> on the scale <math|r>. As
+  <math|r*\<downarrow\>*0> this leaves the square of the time average of
+  <math|u>. Two intervals of different length give two such squares, and the
+  difference of the averages themselves is known. At almost every point some
+  pair of intervals has a nonzero difference, which is one of the two
+  conditions. There one can solve for the averages, and hence for
+  <math|u<rsub|0>>.
 
   Thus <math|W> is not an external noise that can be prescribed independently
   of the initial state. It contains that state together with the fresh
@@ -1150,21 +1167,28 @@
   fixed point run at a constant speed <math|\<kappa\>\<geqslant\>0>, where
   <math|\<kappa\>=0> is a frozen profile (<cite|F>,
   <hlink|Theorem<nbsp>25.1|kpz-feedback.tm#thm:rigidity>, p.<nbsp>78). The
-  scaling and the quadratic equation are now conclusions. The bound
+  scaling is now a conclusion, and so is the quadratic equation, with the
+  coefficient <math|1/4> multiplied by <math|\<kappa\>>. The bound
   <eqref|eq:growth> is needed for large times also. A frozen profile plus an
   independent Brownian motion in time, constant in space, satisfies the
   balance and the bound for <math|t\<leqslant\>1>, but it is not of this
   form.
 
   In this formulation the balance can be verified before a scaling limit,
-  using one time step of each approximation, provided that the approximations
-  are tight and that their limits have the properties just listed (<cite|F>,
-  <hlink|Theorem<nbsp>26.1|kpz-feedback.tm#thm:rgselection>, p.<nbsp>86). For
-  the KPZ equation the symmetry of the heat kernel plays the role of the
-  exchange in <eqref|eq:flip>. The paper deduces that the stationary KPZ
-  equation converges, locally uniformly in space and time and under the
-  scaling <eqref|eq:scaling>, to the fixed point (<cite|F>,
-  <hlink|Theorem<nbsp>27.1|kpz-feedback.tm#thm:heatrg>, p.<nbsp>88). The
+  using one time step <math|h<rsub|n>> of each approximation. One asks that
+  the approximations be tight and stationary under shifts by their step, that
+  the mean difference of the two gains given both pasts be
+  <math|o<around|(|h<rsub|n>|)>> in <math|L<rsup|1>> on <math|B<rsub|R>>,
+  that the maxima be uniformly integrable, and that the limits have the
+  properties just listed. Every limit is then the fixed point at some
+  constant speed, and convergence of the second moments of the increments
+  fixes the speed (<cite|F>, <hlink|Theorem<nbsp>26.1|kpz-feedback.tm#thm:rgselection>,
+  p.<nbsp>86). For the KPZ equation the symmetry of the heat kernel plays the
+  role of the exchange in <eqref|eq:flip>. The paper deduces that the height
+  of the stationary KPZ equation, after subtraction of its mean growth,
+  converges in law under the scaling <eqref|eq:scaling>, locally uniformly in
+  space and time, to the fixed point (<cite|F>,
+  <hlink|Theorem<nbsp>27.1|kpz-feedback.tm#thm:heatrg>, p.<nbsp>89). The
   convergence was known from<nbsp><cite|V> and<nbsp><cite|Wu>. The proof here
   is a different one, for stationary initial data.
 
@@ -1198,8 +1222,9 @@
   exchange in Section 24 of<nbsp><cite|F> does not use these examples. It
   rests on the symmetry of the landscape for existence, and on<nbsp><cite|C>,
   in particular <cite|C>, <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>,
-  p.<nbsp>22, for uniqueness. By the identification at the end
-  of<nbsp><cite|B> these results also apply to the limit constructed there.
+  p.<nbsp>22, for uniqueness. The kinetic limits in its conclusion use the
+  lemma just quoted. By the identification at the end of<nbsp><cite|B> these
+  results also apply to the limit constructed there.
 
   <subsection|Three ways to read the papers>
 
@@ -1222,7 +1247,7 @@
     <hlink|Section<nbsp>12.8|kpz-kinetic.tm#sec:onesign>, p.<nbsp>63;
     <hlink|Section<nbsp>13|kpz-kinetic.tm#sec:nonunique>, p.<nbsp>72, then
     the introduction of<nbsp><cite|F> and <cite|F>,
-    <hlink|Section<nbsp>24|kpz-feedback.tm#sec:exchange>, p.<nbsp>58. The
+    <hlink|Section<nbsp>24|kpz-feedback.tm#sec:exchange>, p.<nbsp>57. The
     Markov examples in<nbsp><cite|S> are a useful intermediate step, with
     fixed length scales.
   </itemize>
@@ -1252,8 +1277,12 @@
     <hlink|Theorem<nbsp>20.1|kpz-feedback.tm#thm:orderm>, p.<nbsp>48).
 
     <item>Attraction is proved in<nbsp><cite|B> along the Burgers family and
-    for the two lattice models. The papers make no claim of universality for
-    other growth models.
+    for the two lattice models. For stationary data<nbsp><cite|F> gives
+    another proof for the KPZ equation, and a criterion for other
+    approximations whose hypotheses have to be checked in each case
+    (<cite|F>, <hlink|Theorem<nbsp>26.1|kpz-feedback.tm#thm:rgselection>,
+    p.<nbsp>86). The papers make no claim of universality for other growth
+    models.
 
     <item>In the white noise equation of<nbsp><cite|W>, one can construct
     arbitrarily small shifts of the origin, depending on the state, for which
@@ -1392,32 +1421,32 @@
     <associate|auto-25|<tuple|8.2|11>>
     <associate|auto-26|<tuple|8.3|12>>
     <associate|auto-27|<tuple|8.4|12>>
-    <associate|auto-28|<tuple|9|12>>
+    <associate|auto-28|<tuple|9|13>>
     <associate|auto-29|<tuple|9.1|13>>
     <associate|auto-3|<tuple|1.2|2>>
     <associate|auto-30|<tuple|9.2|13>>
-    <associate|auto-31|<tuple|<with|mode|<quote|math>|\<bullet\>>|13>>
+    <associate|auto-31|<tuple|<with|mode|<quote|math>|\<bullet\>>|14>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|3|3>>
     <associate|auto-6|<tuple|3.1|3>>
     <associate|auto-7|<tuple|3.2|4>>
     <associate|auto-8|<tuple|3.3|4>>
     <associate|auto-9|<tuple|3.4|4>>
-    <associate|bib-A|<tuple|A|13>>
-    <associate|bib-B|<tuple|B|13>>
-    <associate|bib-C|<tuple|C|13>>
+    <associate|bib-A|<tuple|A|14>>
+    <associate|bib-B|<tuple|B|14>>
+    <associate|bib-C|<tuple|C|14>>
     <associate|bib-DOV|<tuple|DOV|14>>
-    <associate|bib-F|<tuple|F|13>>
+    <associate|bib-F|<tuple|F|14>>
     <associate|bib-GJ|<tuple|GJ|14>>
     <associate|bib-GP1|<tuple|GP1|14>>
     <associate|bib-GP2|<tuple|GP2|14>>
-    <associate|bib-J|<tuple|J|13>>
-    <associate|bib-K|<tuple|K|13>>
+    <associate|bib-J|<tuple|J|14>>
+    <associate|bib-K|<tuple|K|14>>
     <associate|bib-KPZ|<tuple|KPZ|14>>
-    <associate|bib-L|<tuple|L|13>>
+    <associate|bib-L|<tuple|L|14>>
     <associate|bib-LPT|<tuple|LPT|14>>
     <associate|bib-MQR|<tuple|MQR|14>>
-    <associate|bib-N|<tuple|N|13>>
+    <associate|bib-N|<tuple|N|14>>
     <associate|bib-QS|<tuple|QS|14>>
     <associate|bib-R|<tuple|R|14>>
     <associate|bib-S|<tuple|S|14>>
@@ -1456,7 +1485,7 @@
     <associate|sec:equation|<tuple|4|5>>
     <associate|sec:exchange|<tuple|8|10>>
     <associate|sec:kinetic|<tuple|6|7>>
-    <associate|sec:map|<tuple|9|12>>
+    <associate|sec:map|<tuple|9|13>>
     <associate|sec:obs|<tuple|2|2>>
     <associate|sec:path|<tuple|5|6>>
     <associate|sec:select|<tuple|7|9>>
@@ -1709,6 +1738,10 @@
       F
 
       B
+
+      F
+
+      F
 
       W
 
