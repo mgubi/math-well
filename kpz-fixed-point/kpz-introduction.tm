@@ -84,9 +84,10 @@
 
   The paper<nbsp><cite|K> derives and studies the kinetic equation. It may
   start from the conventional fixed point and does not need the construction
-  in<nbsp><cite|B>. Its analytic input is the paper<nbsp><cite|C>, which
+  in<nbsp><cite|B>. Its main analytic input is the paper<nbsp><cite|C>, which
   shows that the centred square of the slope, integrated in time along the
-  path, converges without any conditioning. Sections 5\U7 follow this part.
+  path, converges without any conditioning, and proves the comparison at zero
+  viscosity used for uniqueness. Sections 5\U7 follow this part.
 
   Throughout, a pointer such as <cite|B>,
   <hlink|Theorem<nbsp>1.1|kpz-observables.tm#thm:main>, p.<nbsp>4 gives the
@@ -107,14 +108,21 @@
   Let <math|P<rsub|t><rsup|\<nu\>>*G<around|(|u|)>=\<bbb-E\><around|[|G<around|(|u<rsub|t>|)>\|u<rsub|0>=u|]>>
   be the transition operators of <eqref|eq:burgers> on
   <math|L<rsup|2><around|(|\<gamma\>|)>>. They are contractions that preserve
-  <math|\<gamma\>>. The <em|probes> <math|G> are smooth functions, with
-  bounded derivatives, of finitely many slope measurements.
+  <math|\<gamma\>>. We write <math|<around|\<langle\>|\<cdot\>,\<cdot\>|\<rangle\>>>
+  for the pairing in <math|L<rsup|2><around|(|\<gamma\>|)>> and
+  <math|<around|\<\|\|\>|\<cdot\>|\<\|\|\>><rsub|p>> for the norm in
+  <math|L<rsup|p>> of probability. The <em|probes> <math|G> are smooth
+  functions, with bounded derivatives, of finitely many slope measurements.
 
-  Reveal the initial slope gradually. Let <math|\<cal-F\><rsub|a>> contain
-  its details up to spatial frequency of order <math|a>, and write
-  <math|\<Pi\><rsub|a>> for the conditional expectation given
-  <math|\<cal-F\><rsub|a>>. A <em|stochastic observable> is a family
-  <math|O<rsub|a>> with
+  Reveal the initial slope gradually, through a Gaussian martingale
+  <math|u<rsup|<around|[|a|]>>> with independent increments in <math|a>. Its
+  covariance has Fourier multiplier <math|\<sigma\><rsup|2>
+  exp<around|(|-k<rsup|2>/a<rsup|2>|)>>, and it tends to <math|u> as
+  <math|a\<to\>\<infty\>>. Let <math|\<cal-F\><rsub|a>> be the information
+  produced up to <math|a>. It shows the details of <math|u> up to spatial
+  frequency of order <math|a>, with some noise. Write <math|\<Pi\><rsub|a>>
+  for the conditional expectation given <math|\<cal-F\><rsub|a>>. A
+  <em|stochastic observable> is a family <math|O<rsub|a>> with
 
   <\equation>
     O<rsub|r>=\<bbb-E\><around|[|O<rsub|a>\|\<cal-F\><rsub|r>|]>,<space|1em>r\<leqslant\>a.<label|eq:obs>
@@ -174,17 +182,19 @@
   (<cite|B>, <hlink|Section<nbsp>2|kpz-observables.tm#sec:uv>, p.<nbsp>7;
   <hlink|Section<nbsp>3|kpz-observables.tm#sec:unique>, p.<nbsp>11), in the
   framework of Gonçalves and Jara<nbsp><cite|GJ> and Gubinelli and
-  Perkowski<nbsp><cite|GP1>.
+  Perkowski<nbsp><cite|GP1|GP2>.
 
   <section|Why the limit exists><label|sec:compare>
 
   <subsection|The difficulty>
 
   Changing <math|\<nu\>> changes only the symmetric part of the generator.
-  Let <math|Y<rsub|s>> be the prediction of <math|F> by the dynamics with
-  viscosity <math|\<mu\>> run backwards for a time <math|s>, and
-  <math|v<rsub|s>=P<rsub|t-s><rsup|\<nu\>>*G>. Differentiating in <math|s>
-  gives
+  The idea of comparing generators with a common current is from Quastel and
+  Sarkar<nbsp><cite|QS>. Their preprint has been withdrawn because of a gap,
+  and<nbsp><cite|B> uses none of its results. Let <math|Y<rsub|s>> be the
+  prediction of <math|F> by the dynamics with viscosity <math|\<mu\>> run
+  backwards for a time <math|s>, and <math|v<rsub|s>=P<rsub|t-s><rsup|\<nu\>>*G>.
+  Differentiating in <math|s> gives
 
   <\equation>
     <around|\<langle\>|F,<around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<rangle\>>=-<around|(|\<nu\>-\<mu\>|)>*\<sigma\><rsup|2><big|int><rsub|0><rsup|t>\<bbb-E\><big|int>R<rsub|Y<rsub|s>><around|(|x|)>*R<rsub|v<rsub|s>><around|(|x|)><space|0.17em>\<mathd\>x<space|0.17em>\<mathd\>s.<label|eq:duhamel>
@@ -236,11 +246,12 @@
   <subsection|The product of the means>
 
   Fix <math|x>. The white noise to the left and to the right of <math|x> is
-  made of independent variables. Orient them outwards. The bound
-  <math|k<rsub|Y><around|(|x|)>> on the backward response is increasing in
-  these variables and the bound <math|k<rsub|v><around|(|x|)>> on the forward
-  one is decreasing. Functions of independent variables with opposite
-  monotonicity are negatively correlated, so
+  made of independent variables. Orient them outwards. Let
+  <math|k<rsub|Y><around|(|x|)>> and <math|k<rsub|v><around|(|x|)>> be the
+  densities at <math|x> of the measures bounding the backward and the forward
+  response. The first is increasing in these variables and the second is
+  decreasing. Functions of independent variables with opposite monotonicity
+  are negatively correlated, so
 
   <\equation>
     \<bbb-E\><around|[|k<rsub|Y><around|(|x|)>*k<rsub|v><around|(|x|)>|]>\<leqslant\>\<bbb-E\><around|[|k<rsub|Y><around|(|x|)>|]><space|0.17em>\<bbb-E\><around|[|k<rsub|v><around|(|x|)>|]>.<label|eq:fkg>
@@ -249,9 +260,11 @@
   The means are harmless. The kernel <math|K> has mass one and the law is
   invariant under translations, so they are controlled by
   <math|M<rsub|p><around|(|F|)>> and <math|M<rsub|q><around|(|G|)>>.
-  Inserting this in <eqref|eq:duhamel> proves <eqref|eq:weak> with no loss in
-  the viscosity (<cite|B>, <hlink|Proposition<nbsp>4.2|kpz-observables.tm#prop:direct>,
-  p.<nbsp>17). This is the central estimate of the construction.
+  Inserting this in <eqref|eq:duhamel> proves <eqref|eq:weak> for
+  <math|\<mu\>,\<nu\>\<gtr\>0> with no loss in the viscosity (<cite|B>,
+  <hlink|Proposition<nbsp>4.2|kpz-observables.tm#prop:direct>, p.<nbsp>17),
+  and the limit includes zero viscosity. This is the central estimate of the
+  construction.
 
   <subsection|From weak to strong convergence>
 
@@ -259,7 +272,11 @@
   <hlink|(5.4)|kpz-observables.tm#eq:fine>, p.<nbsp>20;
   <hlink|(5.5)|kpz-observables.tm#eq:coarse>, p.<nbsp>20). The unresolved
   part is small because predictions are insensitive to small changes of the
-  height, and the resolved part is compared by <eqref|eq:weak>:
+  height, and the resolved part is compared by <eqref|eq:weak> with
+  <math|p=\<infty\>>. Because the observation is noisy, the mean given
+  <math|u> of a function of the observation bounded by one is a smooth
+  function <math|F> of <math|u>, with <math|M<rsub|\<infty\>><around|(|F|)>\<leqslant\>C*\<sigma\><rsup|-1>*a<rsup|3/2>>.
+  This gives
 
   <\align*>
     <tformat|<table|<row|<cell|<around|\<\|\|\>|<around|(|1-\<Pi\><rsub|a>|)>*P<rsub|t><rsup|\<nu\>>*G|\<\|\|\>><rsub|2>>|<cell|\<leqslant\>C*\<sigma\>*a<rsup|-1/2>*M<rsub|1><around|(|G|)>,>>|<row|<cell|<around|\<\|\|\>|\<Pi\><rsub|a><around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<\|\|\>><rsub|1>>|<cell|\<leqslant\>C*\<sigma\>*a<rsup|3/2>*t*<around|\||\<nu\>-\<mu\>|\|>*M<rsub|1><around|(|G|)>.<eq-number><label|eq:split>>>>>
@@ -268,11 +285,13 @@
   The choice <math|a=<around|(|t*<around|\||\<nu\>-\<mu\>|\|>|)><rsup|-1/2>>
   balances the two and gives <eqref|eq:strong>. One can also let the
   viscosity decrease while the resolution grows, say
-  <math|\<nu\><rsub|a>=<around|(|1+a<rsup|2>|)><rsup|-1>>. The resulting
-  family is no longer a martingale, but its drift is integrable in <math|a>,
-  and adding the conditional mean of the future drift repairs it. The
-  repaired martingale is the prediction <math|\<Pi\><rsub|a>*P<rsub|t><rsup|0>*G>
-  (<cite|B>, <hlink|Theorem<nbsp>1.2|kpz-observables.tm#thm:obs>, p.<nbsp>5).
+  <math|\<nu\><rsub|a>=<around|(|1+a<rsup|2>|)><rsup|-1>>. The family
+  <math|\<Pi\><rsub|a>*P<rsub|t><rsup|\<nu\><rsub|a>>*G> is no longer a
+  martingale, but the <math|L<rsup|1>> norm of its drift is integrable in
+  <math|a>, and adding the conditional mean of the future drift repairs it.
+  The repaired martingale is the prediction
+  <math|\<Pi\><rsub|a>*P<rsub|t><rsup|0>*G> (<cite|B>,
+  <hlink|Theorem<nbsp>1.2|kpz-observables.tm#thm:obs>, p.<nbsp>5).
 
   <subsection|The limit is random>
 
@@ -295,20 +314,19 @@
 
   <subsection|The projected current>
 
-  At finite resolution the square makes sense. Let
-  <math|u<rsup|<around|[|a|]>>> be the part of the initial slope visible at
-  resolution <math|a>. Then
+  At finite resolution the square of the observed slope
+  <math|u<rsup|<around|[|a|]>>> makes sense, and
 
   <\equation>
     lim<rsub|t*\<downarrow\>*0> \<Pi\><rsub|a>*<frac|P<rsub|t><rsup|0>-1|t>*u<around|(|\<phi\>|)>=-b<big|int>\<phi\><rprime|'><around|(|x|)><around|(|u<rsup|<around|[|a|]>><around|(|x|)><rsup|2>-\<bbb-E\><around|[|u<rsup|<around|[|a|]>><around|(|x|)><rsup|2>|]>|)><space|0.17em>\<mathd\>x<label|eq:current>
   </equation>
 
-  in <math|L<rsup|2><around|(|\<gamma\>|)>> (<cite|B>,
-  <hlink|Theorem<nbsp>1.2|kpz-observables.tm#thm:obs>, p.<nbsp>5). The
-  variance of the right side grows linearly in <math|a>, so there is no
-  limiting random variable. What survives is an equation for <em|pairings>.
-  If <math|Y<rsub|t>> is the backward prediction of a probe <math|F> and
-  <math|V> a polynomial in finitely many slopes, then
+  in mean square (<cite|B>, <hlink|Theorem<nbsp>1.2|kpz-observables.tm#thm:obs>,
+  p.<nbsp>5). The variance of the right side grows linearly in <math|a>, so
+  there is no limiting random variable. What survives is an equation for
+  <em|pairings>. If <math|Y<rsub|t>> is the backward prediction of a bounded
+  probe <math|F> at zero viscosity and <math|V> a polynomial in finitely many
+  slope measurements, then
 
   <\equation>
     <around|\<langle\>|Y<rsub|t>,V|\<rangle\>>-<around|\<langle\>|F,V|\<rangle\>>=<big|int><rsub|0><rsup|t>\<cal-B\><around|(|Y<rsub|s>,V|)><space|0.17em>\<mathd\>s,<label|eq:weakeq>
@@ -326,40 +344,54 @@
   <\theorem>
     <dueto|Uniqueness in the response class>Among strongly continuous Markov
     semigroups that preserve <math|\<gamma\>>, the semigroup <math|P<rsup|0>>
-    is the only solution of <eqref|eq:weakeq> whose backward predictions have
+    is the only solution of <eqref|eq:weakeq>, for all bounded probes
+    <math|F> and all polynomials <math|V>, whose backward predictions
+    <math|Y<rsub|t>> have, with constants bounded for bounded <math|t>,
 
     <\itemize>
-      <item>responses of bounded total mass and finite first moment in mean,
+      <item>bounded change under bounded changes of the height, and responses
+      of bounded total mass and finite first moment in mean,
 
       <item>an increasing exterior bound, that is, a positive random measure
-      which dominates the response and whose mass on any interval can only
-      increase when the height outside it is raised.
+      of bounded total mass which dominates the response and whose mass on
+      any interval can only increase when the height outside it is raised.
     </itemize>
   </theorem>
 
   This is <cite|B>, <hlink|Theorem<nbsp>7.2|kpz-observables.tm#thm:inv>,
   p.<nbsp>28; <hlink|Definition<nbsp>7.1|kpz-observables.tm#def:inv>,
-  p.<nbsp>28. The proof compares an arbitrary solution, in the backward
-  direction, with the <em|viscous> evolution in the forward direction. Smooth
-  the pairing on a spatial scale <math|\<ell\>>. The two quadratic terms
-  cancel as <math|\<ell\>*\<downarrow\>*0>, and only the Laplacian of the
-  viscous evolution remains. It is again a product of two responses with
-  opposite monotonicity, and the argument of <eqref|eq:fkg> gives (<cite|B>,
-  <hlink|Lemma<nbsp>7.3|kpz-observables.tm#lem:mixed>, p.<nbsp>29;
-  <hlink|(7.18)|kpz-observables.tm#eq:uniquecomparison>, p.<nbsp>31)
+  p.<nbsp>28. The proof compares an arbitrary solution
+  <math|\<cal-P\><rsub|t>>, in the backward direction, with the <em|viscous>
+  evolution in the forward direction. Smooth the pairing on a spatial scale
+  <math|\<ell\>>. The two quadratic terms cancel as
+  <math|\<ell\>*\<downarrow\>*0>, and only the Laplacian of the viscous
+  evolution remains. It is again a product of two responses with opposite
+  monotonicity, and the argument of <eqref|eq:fkg> controls their dependence
+  on the slopes outside a window of size <math|\<ell\>>. With
+  <math|C<rsub|F,t>> the bound on the responses of <math|\<cal-P\><rsub|t>>,
+  this gives (<cite|B>, <hlink|Lemma<nbsp>7.3|kpz-observables.tm#lem:mixed>,
+  p.<nbsp>29; <hlink|(7.18)|kpz-observables.tm#eq:uniquecomparison>,
+  p.<nbsp>31)
 
   <\equation*>
     <around|\||<space|0.17em><around|\<langle\>|F,<around|(|\<cal-P\><rsub|t>-P<rsub|t><rsup|\<nu\>>|)>*G|\<rangle\>><space|0.17em>|\|>\<leqslant\>\<nu\>*\<sigma\><rsup|2>*t<space|0.17em>C<rsub|F,t>*M<rsub|\<infty\>><around|(|G|)>.
   </equation*>
 
-  The order of the limits matters. First <math|\<ell\>*\<downarrow\>*0> at
-  fixed <math|\<nu\>>, then <math|\<nu\>*\<downarrow\>*0>. The Markov
-  property is not essential. For a single bounded probe, the whole family of
-  its predictions over all resolutions is the unique solution, in the same
-  response class, of an equation in which every resolution only sees its own
-  variables (<cite|B>, <hlink|Theorem<nbsp>8.2|kpz-observables.tm#thm:obsclosed>,
-  p.<nbsp>33). The order condition is a genuine hypothesis, and
-  Section<nbsp><reference|sec:select> explains what goes wrong without it.
+  The order of the limits matters. At fixed <math|\<nu\>> the viscous
+  response depends little on the slopes inside the window when <math|\<ell\>>
+  is small, but this estimate is lost as <math|\<nu\>*\<downarrow\>*0>. So
+  first <math|\<ell\>*\<downarrow\>*0> at fixed <math|\<nu\>>, then
+  <math|\<nu\>*\<downarrow\>*0>. The Markov property is not essential. For a
+  single bounded probe, the whole family of its predictions over all
+  resolutions is the unique solution, in the same response class, of an
+  equation in which every resolution only sees its own variables (<cite|B>,
+  <hlink|Theorem<nbsp>8.2|kpz-observables.tm#thm:obsclosed>, p.<nbsp>33). In
+  this second form the order condition cannot be dropped. Without it there
+  are other families with the same bounds on mass and moments (<cite|K>,
+  <hlink|Corollary<nbsp>13.5|kpz-kinetic.tm#cor:massonly>, p.<nbsp>79). For
+  semigroups, as in the theorem above, it is open whether the condition is
+  needed. We return to this in Section<nbsp><reference|sec:select> and
+  Section<nbsp><reference|sec:map>.
 
   <subsection|Heights, initial profiles and the name>
 
@@ -369,19 +401,21 @@
   (<cite|B>, <hlink|Theorem<nbsp>1.4|kpz-observables.tm#thm:height>,
   p.<nbsp>6; <hlink|Section<nbsp>10|kpz-observables.tm#sec:lift>, p.<nbsp>45;
   <hlink|Section<nbsp>11|kpz-observables.tm#sec:entrance>, p.<nbsp>48). The
-  viscosity and the mesh can also vanish together, for the Gaussian lattice
-  (<cite|B>, <hlink|Theorem<nbsp>12.1|kpz-observables.tm#thm:diagonal>,
-  p.<nbsp>52) and for nearest-neighbour exclusion (<cite|B>,
-  <hlink|Theorem<nbsp>14.1|kpz-observables.tm#thm:joint>, p.<nbsp>61). The
-  second case includes TASEP. There the corner growth dynamics has its own
-  version of the two monotone responses (<cite|B>,
+  viscosity <math|\<nu\>> and the mesh <math|\<varepsilon\>> can also vanish
+  together, for the Gaussian lattice if <math|<sqrt|\<varepsilon\>
+  log<around|(|1/\<varepsilon\>|)>>/\<nu\>\<to\>0> (<cite|B>,
+  <hlink|Theorem<nbsp>12.1|kpz-observables.tm#thm:diagonal>, p.<nbsp>52), and
+  for nearest-neighbour exclusion if <math|\<nu\>\<geqslant\>b*\<sigma\>*<sqrt|\<varepsilon\>>>
+  (<cite|B>, <hlink|Theorem<nbsp>14.1|kpz-observables.tm#thm:joint>,
+  p.<nbsp>61). Equality in the second case is TASEP. There the corner growth
+  dynamics has its own version of the two monotone responses (<cite|B>,
   <hlink|Lemma<nbsp>13.1|kpz-observables.tm#lem:corner>, p.<nbsp>58). Since
   the TASEP limit is the conventional fixed point by<nbsp><cite|MQR>, so is
-  the limit constructed here, for <math|b=1/4> and <math|\<sigma\><rsup|2>=2>
-  (<cite|B>, <hlink|Theorem<nbsp>14.2|kpz-observables.tm#thm:tasep>,
-  p.<nbsp>62; <hlink|Section<nbsp>14|kpz-observables.tm#sec:name>,
-  p.<nbsp>60). This is the only place where an external scaling limit is
-  used.
+  the limit constructed here, for <math|b=1/4>, <math|\<sigma\><rsup|2>=2>
+  and the initial profiles just described (<cite|B>,
+  <hlink|Theorem<nbsp>14.2|kpz-observables.tm#thm:tasep>, p.<nbsp>62;
+  <hlink|Section<nbsp>14|kpz-observables.tm#sec:name>, p.<nbsp>60). This is
+  the only place where an external scaling limit is used.
 
   <section|From predictions to the path><label|sec:path>
 
@@ -392,7 +426,7 @@
   conditional expectation given these readings. As <math|a\<to\>\<infty\>>
   they reveal the path. The observed slope
   <math|U<rsub|a><around|(|t,\<phi\>|)>=\<cal-E\><rsub|a>*u<rsub|t><around|(|\<phi\>|)>>
-  is differentiable in time, with
+  is differentiable in time, in mean square, with
 
   <\equation>
     \<partial\><rsub|t>*U<rsub|a><around|(|t,\<phi\>|)>=-b
@@ -407,11 +441,13 @@
   observed slope <em|and> the conditional variance of what has not been
   observed.
 
-  Can one remove the conditioning? At a single time the centred square has
-  variance of order <math|1/r>, and only integration in time can compensate
-  this. The paper<nbsp><cite|B> leaves the question open (<cite|B>,
+  Can one remove the conditioning? At a single time the centred square,
+  integrated against a fixed spatial test, still has variance of order
+  <math|1/r>, and only integration in time can compensate this. The
+  paper<nbsp><cite|B> leaves the question open (<cite|B>,
   <hlink|Section<nbsp>15|kpz-observables.tm#sec:conclusion>, p.<nbsp>65). It
-  is the subject of<nbsp><cite|C>. In landscape units, for every
+  is the subject of<nbsp><cite|C>. In landscape units, for the stationary
+  path, every bounded Borel <math|f> of compact support and every
   <math|p\<gtr\>3/2>,
 
   <\equation>
@@ -428,15 +464,20 @@
     h<rsub|t><around|(|y|)>=sup<rsub|x><around|(|h<rsub|s><around|(|x|)>+\<cal-L\><around|(|x,s;y,t|)>|)>,<space|1em>s\<less\>t,<label|eq:landscape>
   </equation>
 
-  and combines two facts. A change of the radius <math|r> inside a small cell
-  affects the future only if a maximiser starts in that cell, and two
-  independent futures rarely use the same cell. A gain in <math|r> over one
-  time step follows, and it can be summed over time because the successive
-  errors are martingale differences (<cite|C>,
-  <hlink|Section<nbsp>3|kpz-current.tm#sec:first>, p.<nbsp>7;
-  <hlink|Section<nbsp>4|kpz-current.tm#sec:two>, p.<nbsp>9;
+  and combines two facts. Resample the Brownian profile inside a small cell.
+  A change of the radius <math|r> seen in that cell averages to zero, while
+  the future changes only if a maximiser starts in the cell, so a prediction
+  sees only the few cells that are used. Moreover two independent futures
+  rarely use the same cell. A gain in <math|r> over one time step follows,
+  and it can be summed over time because the successive errors are martingale
+  differences (<cite|C>, <hlink|Section<nbsp>3|kpz-current.tm#sec:first>,
+  p.<nbsp>7; <hlink|Section<nbsp>4|kpz-current.tm#sec:two>, p.<nbsp>9;
   <hlink|Section<nbsp>5|kpz-current.tm#sec:combine>, p.<nbsp>11;
-  <hlink|Section<nbsp>6|kpz-current.tm#sec:time>, p.<nbsp>14).
+  <hlink|Section<nbsp>6|kpz-current.tm#sec:time>, p.<nbsp>14). The limit is
+  identified separately. If the initial profile is tilted by <math|c*x>, the
+  mean height grows by exactly <math|c<rsup|2>/4> more in unit time, and this
+  fixes the coefficient (<cite|C>, <hlink|Section<nbsp>7|kpz-current.tm#sec:identify>,
+  p.<nbsp>17).
 
   <section|The kinetic equation><label|sec:kinetic>
 
@@ -445,18 +486,19 @@
   For a smooth solution <math|V> of <eqref|eq:inviscid> put
   <math|\<chi\><around|(|V,v|)>=\<b-1\><rsub|<around|{|v\<less\>V|}>>-\<b-1\><rsub|<around|{|v\<less\>0|}>>>.
   This function of an extra variable <math|v>, the velocity, satisfies a
-  linear transport equation. For weak solutions a defect appears on the
-  right, and the kinetic formulation of Lions, Perthame and
-  Tadmor<nbsp><cite|LPT> reads
+  linear transport equation. For entropy solutions a defect
+  <math|m\<geqslant\>0> appears on the right. This is the kinetic formulation
+  of Lions, Perthame and Tadmor<nbsp><cite|LPT>,
 
   <\equation>
     <around|(|\<partial\><rsub|t>-2*b*v*\<partial\><rsub|x>|)>*\<chi\><around|(|V,v|)>=\<partial\><rsub|v>*m.<label|eq:classical>
   </equation>
 
-  Entropy solutions are those with <math|m\<geqslant\>0>. The stationary KPZ
-  fixed point cannot be of this type. Its law is invariant under time
-  reversal combined with <math|u\<mapsto\>-u>, and this operation reverses
-  the sign of entropy production. One should expect a defect of both signs.
+  Weak solutions with finite entropy production satisfy the same equation
+  with a signed measure <math|m>. For the stationary KPZ fixed point one
+  should not expect a sign. Its law is invariant under time reversal combined
+  with <math|u\<mapsto\>-u>, and this operation reverses the sign of entropy
+  production. A defect of one sign would have to vanish.
 
   For the fixed point, apply <math|\<chi\>> to the spatial average
   <math|X<rsub|r>> and then condition on the readings. At positive radius
@@ -493,16 +535,18 @@
 
   the centred square that drives <eqref|eq:observed>. The higher terms vanish
   after conditioning (<cite|K>, <hlink|Proposition<nbsp>4.1|kpz-kinetic.tm#prop:exp>,
-  p.<nbsp>14). The divergent term <math|\<lambda\><rsub|r>*p<around|(|z|)>*\<partial\><rsub|x>*\<cal-E\><rsub|a>*X<rsub|r>>
-  in the transport is itself a <math|z>-derivative, up to the factor
-  <math|-2*b*z>, and is absorbed in the defect.
+  p.<nbsp>14). The divergent term <math|-2*b*z*\<lambda\><rsub|r>*p<around|(|z|)>*\<partial\><rsub|x>*\<cal-E\><rsub|a>*X<rsub|r>>
+  in the transport equals <math|\<partial\><rsub|z><around|(|2*b*\<lambda\><rsub|r>*p<around|(|z|)>*\<partial\><rsub|x>*\<cal-E\><rsub|a>*X<rsub|r>|)>>,
+  since <math|p<rprime|'>=-z*p>, and is absorbed in the defect.
 
   <\theorem>
     <dueto|Kinetic limit>At every finite precision <math|a> the two
-    coefficients converge as <math|r*\<downarrow\>*0>, and the defect, after
-    removal of an explicit divergent term, converges when integrated in time.
-    With <math|\<partial\><rsub|t>*U<rsub|a>=b*\<partial\><rsub|x>*Q<rsub|a>>
-    the limit satisfies
+    coefficients above converge in mean square as <math|r*\<downarrow\>*0>,
+    to <math|p<around|(|z|)>*U<rsub|a>> and
+    <math|<tfrac|1|2>*z*p<around|(|z|)>*Q<rsub|a>>. The defect, after removal
+    of the explicit divergent term, converges when integrated in time. With
+    <math|\<partial\><rsub|t>*U<rsub|a>=b*\<partial\><rsub|x>*Q<rsub|a>> the
+    limit satisfies
 
     <\equation>
       \<partial\><rsub|t><around|(|p<around|(|z|)>*U<rsub|a>|)>-2*b*z<space|0.17em>\<partial\><rsub|x><around|(|<tfrac|1|2>*z*p<around|(|z|)>*Q<rsub|a>|)>=\<partial\><rsub|z>*m<rsub|a>,<space|1em>m<rsub|a>=z*p<around|(|z|)><space|0.17em>\<partial\><rsub|t>*U<rsub|a>.<label|eq:kinetic>
@@ -520,7 +564,7 @@
   <math|z>, and <math|\<partial\><rsub|t>*U<rsub|a><around|(|t,x|)>\<neq\>0>
   almost surely at each point, so the defect takes both signs at almost every
   point (<cite|K>, <hlink|Proposition<nbsp>5.3|kpz-kinetic.tm#prop:sign>,
-  p.<nbsp>19). No entropy inequality can select the solution. Second, since
+  p.<nbsp>19). So no entropy inequality of fixed sign holds. Second, since
   <math|<big|int>z<rsup|2>*p<around|(|z|)><space|0.17em>\<mathd\>z=1>, the
   first velocity moment of <math|m<rsub|a>> is
   <math|\<partial\><rsub|t>*U<rsub|a>>. <em|The defect contains the whole
@@ -550,21 +594,42 @@
     u<rsub|t><around|(|\<phi\>|)>-u<rsub|0><around|(|\<phi\>|)>=-W<rsub|0,t><around|(|\<phi\><rprime|'>|)>,<space|1em>p<around|(|z|)>*W<space|0.17em>\<mathd\>z-2*b*z<space|0.17em>\<cal-G\>=\<partial\><rsub|z>*\<cal-N\>.<label|eq:lifted>
   </equation>
 
-  The first equation says that <math|W> is the increment of the height. The
-  second is <eqref|eq:kinetic> without the spatial derivative. To turn
-  <eqref|eq:lifted> into a problem, take as unknowns the initial slope
-  <math|u<rsub|0>> and a signed stochastic measure <math|\<cal-N\>>. Define
-  <math|W> as the first moment of <math|\<cal-N\>> and <math|u> by the first
-  equation. Compute <math|\<cal-G\>> from the kinetic functions <em|of this>
-  <math|u>, as the limit of the second coefficient above, and impose the
-  second equation. The formulas <eqref|eq:solution> are then a conclusion
-  (<cite|K>, <hlink|Theorem<nbsp>9.2|kpz-kinetic.tm#thm:lifted>, p.<nbsp>39).
+  By <eqref|eq:actual>, in general units, <math|W> is the increment of the
+  height, and the first equation is its spatial derivative. The second is
+  <eqref|eq:kinetic> without the spatial derivative.
+
+  To turn <eqref|eq:lifted> into a problem, take as unknowns the initial
+  slope <math|u<rsub|0>> and a signed stochastic measure <math|\<cal-N\>>,
+  countably additive in <math|L<rsup|2>> on bounded space-time windows, also
+  with the weight <math|1+<around|\||z|\|>>. Define <math|W> as the first
+  moment of <math|\<cal-N\>> and <math|u> by the first equation. Require that
+
+  <\itemize>
+    <item><math|u<rsub|t>> is white noise at each time and continuous in mean
+    square,
+
+    <item>given the present, predictions of past observations satisfy the
+    response condition in the first row of the table in
+    Section<nbsp><reference|sec:select>,
+
+    <item>the second coefficient above, computed from the kinetic functions
+    <em|of this> <math|u> without conditioning, converges to a measure
+    <math|\<cal-G\>> in <math|L<rsup|2>>, with the same weight, and the
+    second equation holds.
+  </itemize>
+
+  Then the law of <math|<around|(|u<rsub|0>,\<cal-N\>|)>> is unique. It is
+  that of the fixed point, and the formulas <eqref|eq:solution> are a
+  conclusion (<cite|K>, <hlink|Theorem<nbsp>9.2|kpz-kinetic.tm#thm:lifted>,
+  p.<nbsp>39). The response condition is essential for this, and the equation
+  alone is not enough.
 
   It is easy to see why the kinetic equation contains the Burgers equation.
   Test the second equation in <eqref|eq:lifted> with functions of <math|z>
-  that increase to one. Once integrated over a set in space and time,
-  <math|\<cal-N\>> is a finite measure in <math|z>, so the right side
-  disappears. Since <math|<big|int>p=1>,
+  that tend boundedly to one, with derivatives tending uniformly to zero.
+  Once integrated over a set in space and time, <math|\<cal-N\>> is a finite
+  measure in <math|z>, so the right side disappears. Since
+  <math|<big|int>p=1>,
 
   <\equation*>
     W=2*b<big|int>z<space|0.17em>\<cal-G\>=b
@@ -578,13 +643,13 @@
   and it has both signs on every box (<cite|K>,
   <hlink|Theorem<nbsp>9.2|kpz-kinetic.tm#thm:lifted>, p.<nbsp>39;
   <hlink|Theorem<nbsp>8.5|kpz-kinetic.tm#thm:obstruction>, p.<nbsp>36). The
-  reason is the roughness in time. The increments
-  <math|u<rsub|t+h><around|(|\<phi\>|)>-u<rsub|t><around|(|\<phi\>|)>>,
-  divided by <math|h<rsup|2/3>>, converge in law to a Gaussian process, a
-  multiple of fractional Brownian motion with Hurst parameter <math|2/3>
-  (<cite|K>, <hlink|Theorem<nbsp>7.1|kpz-kinetic.tm#thm:tangent>,
-  p.<nbsp>27). Paths of this kind have infinite variation, and the defect
-  exists through cancellations between different times.
+  reason is the roughness in time. For fixed <math|t> and
+  <math|\<phi\>\<neq\>0> the processes <math|q\<mapsto\>h<rsup|-2/3><around|(|u<rsub|t+h*q><around|(|\<phi\>|)>-u<rsub|t><around|(|\<phi\>|)>|)>>
+  converge in law as <math|h*\<downarrow\>*0> to a multiple of fractional
+  Brownian motion with Hurst parameter <math|2/3> (<cite|K>,
+  <hlink|Theorem<nbsp>7.1|kpz-kinetic.tm#thm:tangent>, p.<nbsp>27). Paths of
+  this kind have infinite variation, and the defect exists through
+  cancellations between different times.
 
   <section|What the defect knows and what it does not
   select><label|sec:select>
@@ -592,17 +657,19 @@
   <subsection|Recovery of the noise>
 
   On the fixed point the formulation <eqref|eq:lifted> answers the question
-  of the introduction. On any time strip <math|<around|[|s,t|]>> of positive
-  length the first moment <math|W> alone determines the path of the slope,
-  including the state at time <math|s>, and the directed landscape which
-  drives it and which is independent of that state (<cite|K>,
-  <hlink|Theorem<nbsp>11.1|kpz-kinetic.tm#thm:initial>, p.<nbsp>49;
-  <hlink|Theorem<nbsp>12.2|kpz-kinetic.tm#thm:noise>, p.<nbsp>54). The state
-  is read from two successive short increments, which react to a constant
+  of the introduction. On any deterministic time strip
+  <math|<around|[|s,t|]>> of positive length the first moment <math|W> alone
+  determines the path of the slope, including the state at time <math|s>, and
+  the directed landscape which drives it and which is independent of that
+  state (<cite|K>, <hlink|Theorem<nbsp>11.1|kpz-kinetic.tm#thm:initial>,
+  p.<nbsp>49; <hlink|Theorem<nbsp>12.2|kpz-kinetic.tm#thm:noise>,
+  p.<nbsp>54). The state is read from spatial averages of products of two
+  successive increments over shrinking times, which react to a constant
   change of slope. The landscape is then recovered by an inverse theorem, due
-  to Rahman<nbsp><cite|R> for strips and proposed in a local form in
-  <cite|L>, <hlink|Theorem<nbsp>1.1|kpz-local-inverse.tm#thm:local>,
-  p.<nbsp>1. The randomness that survives the zero viscosity limit is thus
+  to Rahman<nbsp><cite|R> for strips. Rahman also conjectured a local form
+  for the narrow wedge, and<nbsp><cite|L> proposes a proof of it for general
+  initial profiles (<cite|L>, <hlink|Theorem<nbsp>1.1|kpz-local-inverse.tm#thm:local>,
+  p.<nbsp>1). The randomness that survives the zero viscosity limit is thus
   stored in the kinetic defect.
 
   <subsection|Selection of the law>
@@ -610,7 +677,8 @@
   The recovery concerns one given law. It is a different question whether the
   equation determines the law. The answer is no without further conditions,
   even under strong symmetry assumptions. The following table collects the
-  main statements. In all of them the one-time marginal is white noise.
+  main statements. In all of them the one-time marginal is white noise and
+  the slope is continuous in mean square.
 
   <\surround|<vspace*|0.6fn>|<vspace|0.6fn>>
     <\with|par-par-sep|0fn|font-size|0.9|par-mode|left>
@@ -628,8 +696,9 @@
         </with>
       </cell>>|<row|<\cell>
         <\with|par-mode|left>
-          Given the present, predictions of past observations have bounded
-          response, with an increasing exterior bound
+          Given the present, predictions of bounded past observations have
+          bounded response, with an increasing exterior bound, uniformly on
+          bounded time intervals
         </with>
       </cell>|<\cell>
         <\with|par-mode|left>
@@ -698,14 +767,18 @@
         </with>
       </cell>>|<row|<\cell>
         <\with|par-mode|left>
-          Markov semigroup whose difference from that of the fixed point is
-          bounded by prediction errors (the equation is not assumed, it
-          follows)
+          Markov semigroup <math|Q<rsub|t>> preserving white noise, with
+          <math|<around|\||<space|0.17em><around|\<langle\>|g,<around|(|Q<rsub|t>-P<rsub|t>|)>*f|\<rangle\>><space|0.17em>|\|>>
+          at most a constant times the prediction error of <math|f> under
+          <math|Q> times that of <math|g> under the reversed fixed point,
+          along some times <math|t*\<downarrow\>*0> (the equation is not
+          assumed, it follows)
         </with>
       </cell>|<\cell>
         <\with|par-mode|left>
-          Classified by strict contractions. Only the fixed point corresponds
-          to a contraction local in space.
+          In bijection with the strict contractions from the forward to the
+          backward martingale integrands of the fixed point. Only the fixed
+          point corresponds to a contraction local in space.
         </with>
       </cell>|<\cell>
         <\with|par-mode|left>
@@ -717,7 +790,7 @@
   </surround>
 
   The second line deserves a comment. Given the state at time <math|s>,
-  predict the observation
+  predict, for a finite list of points, the observation
 
   <\equation*>
     L=log <big|sum><rsub|i>exp<around|(|h<rsub|t<rsub|i>><around|(|y<rsub|i>|)>-h<rsub|s><around|(|0|)>|)>,<space|1em>t<rsub|i>\<geqslant\>s,
@@ -730,26 +803,33 @@
     P<around|(|f+g+k|)>-P<around|(|f+g|)>-P<around|(|f+k|)>+P<around|(|f|)>\<leqslant\>0<label|eq:sign>
   </equation>
 
-  for nonnegative <math|g,k> with disjoint supports. The gain from raising
-  the present height in two separate places is at most the sum of the two
-  gains. For the fixed point this follows from <eqref|eq:landscape>, because
-  raising the profile by <math|g+k> replaces each future height by the larger
-  of the two heights obtained with <math|g> and with <math|k> separately. It
+  for smooth nonnegative <math|g,k> with disjoint compact supports, almost
+  surely for each fixed pair and every <math|s>. The gain from raising the
+  present height in two separate places is at most the sum of the two gains.
+  For the fixed point this follows from <eqref|eq:landscape>. With a common
+  landscape, raising the profile by <math|g+k> replaces each future height by
+  the larger of the two heights obtained with <math|g> and with <math|k>
+  separately, and the original height is below both. Hence the sums <math|S>
+  of exponentials satisfy <math|S<rsub|g+k>+S<rsub|0>\<leqslant\>S<rsub|g>+S<rsub|k>>
+  and <math|S<rsub|0>*S<rsub|g+k>\<leqslant\>S<rsub|g>*S<rsub|k>>. Take
+  logarithms and means. The terms <math|h<rsub|s><around|(|0|)>> cancel. It
   is the same type of inequality as after <eqref|eq:hessian>. <em|The defect
-  has both signs, but predictions have one.> This sign plays the role that
-  the entropy inequality has for the classical equation.
+  has both signs, but the mixed differences of these predictions have one.>
+  This sign plays the role that the entropy inequality has for the classical
+  equation.
 
   <section|How the proofs depend on each other><label|sec:map>
 
   The construction in<nbsp><cite|B> uses neither<nbsp><cite|C>
   nor<nbsp><cite|K>. Its order is Sections 2 and 3 of<nbsp><cite|B> (positive
   viscosity), Section 4 (comparison), Section 5 (limit), Sections 6 to 8 (the
-  equation and uniqueness), Sections 10 and 11 (heights), and Sections 13 and
-  14 (identification). Most of the weight rests on <cite|B>,
-  <hlink|Lemma<nbsp>4.1|kpz-observables.tm#lem:orderbound>, p.<nbsp>15;
-  <hlink|Proposition<nbsp>4.2|kpz-observables.tm#prop:direct>, p.<nbsp>17,
-  and for uniqueness on <cite|B>, <hlink|Lemma<nbsp>7.3|kpz-observables.tm#lem:mixed>,
-  p.<nbsp>29.
+  equation and uniqueness), Section 9 (the path), Sections 10 and 11
+  (heights), Section 12 (joint limits on the Gaussian lattice), and Sections
+  13 and 14 (exclusion and identification). Most of the weight rests on
+  <cite|B>, <hlink|Lemma<nbsp>4.1|kpz-observables.tm#lem:orderbound>,
+  p.<nbsp>15; <hlink|Proposition<nbsp>4.2|kpz-observables.tm#prop:direct>,
+  p.<nbsp>17, and for uniqueness on <cite|B>,
+  <hlink|Lemma<nbsp>7.3|kpz-observables.tm#lem:mixed>, p.<nbsp>29.
 
   The kinetic part starts from the conventional fixed point and the directed
   landscape. The finite-precision theory in Sections 3 to 5 of<nbsp><cite|K>
@@ -759,9 +839,14 @@
   at zero viscosity for uniqueness (<cite|C>,
   <hlink|Theorem<nbsp>1.1|kpz-current.tm#thm:current>, p.<nbsp>2;
   <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>, p.<nbsp>22;
-  <hlink|Theorem<nbsp>13.1|kpz-current.tm#thm:path>, p.<nbsp>33). By the
-  identification at the end of<nbsp><cite|B> these results also apply to the
-  limit constructed there.
+  <hlink|Theorem<nbsp>13.1|kpz-current.tm#thm:path>, p.<nbsp>33). The limit
+  of the second coefficient without conditioning is proved in <cite|K>,
+  <hlink|Lemma<nbsp>10.2|kpz-kinetic.tm#lem:high>, p.<nbsp>45. The Markov
+  examples of<nbsp><cite|S> depend on the local inverse in<nbsp><cite|L>, and
+  those of<nbsp><cite|F> on the martingale results
+  of<nbsp><cite|K>,<nbsp><cite|J> and<nbsp><cite|N>. By the identification at
+  the end of<nbsp><cite|B> these results also apply to the limit constructed
+  there.
 
   <subsection|Three ways to read the papers>
 
@@ -797,8 +882,8 @@
   <\itemize>
     <item>It is open whether the order condition can be dropped in the
     uniqueness theorem of Section<nbsp><reference|sec:equation> for
-    semigroups. The counterexample without order is not a semigroup
-    (<cite|K>, <hlink|Theorem<nbsp>13.4|kpz-kinetic.tm#thm:massonly>,
+    semigroups. The counterexample without order, for a single probe, is not
+    a semigroup (<cite|K>, <hlink|Theorem<nbsp>13.4|kpz-kinetic.tm#thm:massonly>,
     p.<nbsp>76). The Markov examples of<nbsp><cite|S> and<nbsp><cite|F> are
     stated for the limit <eqref|eq:actual> along paths, and the papers do not
     draw this conclusion from them.
@@ -810,10 +895,10 @@
     lattice models. The papers make no claim of universality for other growth
     models.
 
-    <item>In the white noise equation of<nbsp><cite|W>, strong existence
-    fails for arbitrarily small shifts of the origin that depend on the state
-    (<cite|W>, <hlink|Theorem<nbsp>1.1|kpz-white.tm#thm:shift>, p.<nbsp>2).
-    It is open without a shift.
+    <item>In the white noise equation of<nbsp><cite|W>, one can construct
+    arbitrarily small shifts of the origin, depending on the state, for which
+    no strong solution exists (<cite|W>, <hlink|Theorem<nbsp>1.1|kpz-white.tm#thm:shift>,
+    p.<nbsp>2). Without a shift strong existence is open.
   </itemize>
 
   <section*|References>
@@ -871,6 +956,10 @@
     <hlink|<em|Energy solutions of KPZ are
     unique>|https://arxiv.org/abs/1508.07764>. arXiv 1508.07764.
 
+    <bibitem*|GP2><label|bib-GP2>M.<nbsp>Gubinelli and N.<nbsp>Perkowski.
+    <hlink|<em|The infinitesimal generator of the stochastic Burgers
+    equation>|https://arxiv.org/abs/1810.12014>. arXiv 1810.12014.
+
     <bibitem*|KPZ><label|bib-KPZ>M.<nbsp>Kardar, G.<nbsp>Parisi and
     Y.-C.<nbsp>Zhang. <hlink|<em|Dynamic scaling of growing
     interfaces>|https://doi.org/10.1103/PhysRevLett.56.889>. Phys. Rev. Lett.
@@ -884,6 +973,11 @@
     <bibitem*|MQR><label|bib-MQR>K.<nbsp>Matetski, J.<nbsp>Quastel and
     D.<nbsp>Remenik. <hlink|<em|The KPZ fixed
     point>|https://arxiv.org/abs/1701.00018>. arXiv 1701.00018.
+
+    <bibitem*|QS><label|bib-QS>J.<nbsp>Quastel and S.<nbsp>Sarkar.
+    <hlink|<em|Convergence of exclusion processes and KPZ equation to the KPZ
+    fixed point>|https://arxiv.org/abs/2008.06584>. arXiv 2008.06584.
+    Withdrawn by the authors, May 2025.
 
     <bibitem*|R><label|bib-R>M.<nbsp>Rahman. <hlink|<em|The KPZ fixed point
     determines the directed landscape>|https://arxiv.org/abs/2612.22005v1>.
@@ -922,21 +1016,21 @@
     <associate|auto-10|<tuple|3.5|4>>
     <associate|auto-11|<tuple|4|4>>
     <associate|auto-12|<tuple|4.1|4>>
-    <associate|auto-13|<tuple|4.2|4>>
+    <associate|auto-13|<tuple|4.2|5>>
     <associate|auto-14|<tuple|4.3|5>>
-    <associate|auto-15|<tuple|5|5>>
+    <associate|auto-15|<tuple|5|6>>
     <associate|auto-16|<tuple|6|6>>
     <associate|auto-17|<tuple|6.1|6>>
-    <associate|auto-18|<tuple|6.2|6>>
+    <associate|auto-18|<tuple|6.2|7>>
     <associate|auto-19|<tuple|6.3|7>>
     <associate|auto-2|<tuple|1.1|1>>
-    <associate|auto-20|<tuple|7|7>>
-    <associate|auto-21|<tuple|7.1|7>>
+    <associate|auto-20|<tuple|7|8>>
+    <associate|auto-21|<tuple|7.1|8>>
     <associate|auto-22|<tuple|7.2|8>>
-    <associate|auto-23|<tuple|8|8>>
-    <associate|auto-24|<tuple|8.1|9>>
-    <associate|auto-25|<tuple|8.2|9>>
-    <associate|auto-26|<tuple|<with|mode|<quote|math>|\<bullet\>>|9>>
+    <associate|auto-23|<tuple|8|9>>
+    <associate|auto-24|<tuple|8.1|10>>
+    <associate|auto-25|<tuple|8.2|10>>
+    <associate|auto-26|<tuple|<with|mode|<quote|math>|\<bullet\>>|10>>
     <associate|auto-3|<tuple|1.2|2>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|3|3>>
@@ -944,41 +1038,43 @@
     <associate|auto-7|<tuple|3.2|3>>
     <associate|auto-8|<tuple|3.3|3>>
     <associate|auto-9|<tuple|3.4|4>>
-    <associate|bib-A|<tuple|A|9>>
-    <associate|bib-B|<tuple|B|9>>
-    <associate|bib-C|<tuple|C|9>>
-    <associate|bib-DOV|<tuple|DOV|9>>
-    <associate|bib-F|<tuple|F|9>>
-    <associate|bib-GJ|<tuple|GJ|10>>
-    <associate|bib-GP1|<tuple|GP1|10>>
-    <associate|bib-J|<tuple|J|9>>
-    <associate|bib-K|<tuple|K|9>>
-    <associate|bib-KPZ|<tuple|KPZ|10>>
-    <associate|bib-L|<tuple|L|9>>
-    <associate|bib-LPT|<tuple|LPT|10>>
-    <associate|bib-MQR|<tuple|MQR|10>>
-    <associate|bib-N|<tuple|N|9>>
-    <associate|bib-R|<tuple|R|10>>
-    <associate|bib-S|<tuple|S|9>>
-    <associate|bib-V|<tuple|V|10>>
-    <associate|bib-W|<tuple|W|9>>
-    <associate|bib-Wu|<tuple|Wu|10>>
-    <associate|eq:actual|<tuple|5.2|5>>
+    <associate|bib-A|<tuple|A|10>>
+    <associate|bib-B|<tuple|B|10>>
+    <associate|bib-C|<tuple|C|10>>
+    <associate|bib-DOV|<tuple|DOV|11>>
+    <associate|bib-F|<tuple|F|10>>
+    <associate|bib-GJ|<tuple|GJ|11>>
+    <associate|bib-GP1|<tuple|GP1|11>>
+    <associate|bib-GP2|<tuple|GP2|11>>
+    <associate|bib-J|<tuple|J|11>>
+    <associate|bib-K|<tuple|K|11>>
+    <associate|bib-KPZ|<tuple|KPZ|11>>
+    <associate|bib-L|<tuple|L|11>>
+    <associate|bib-LPT|<tuple|LPT|11>>
+    <associate|bib-MQR|<tuple|MQR|11>>
+    <associate|bib-N|<tuple|N|11>>
+    <associate|bib-QS|<tuple|QS|11>>
+    <associate|bib-R|<tuple|R|11>>
+    <associate|bib-S|<tuple|S|11>>
+    <associate|bib-V|<tuple|V|11>>
+    <associate|bib-W|<tuple|W|11>>
+    <associate|bib-Wu|<tuple|Wu|11>>
+    <associate|eq:actual|<tuple|5.2|6>>
     <associate|eq:burgers|<tuple|1.1|1>>
     <associate|eq:classical|<tuple|6.1|6>>
     <associate|eq:current|<tuple|4.1|4>>
     <associate|eq:duhamel|<tuple|3.1|3>>
     <associate|eq:fkg|<tuple|3.3|3>>
-    <associate|eq:hermite|<tuple|6.2|6>>
+    <associate|eq:hermite|<tuple|6.2|7>>
     <associate|eq:hessian|<tuple|3.2|3>>
     <associate|eq:inviscid|<tuple|1.3|1>>
-    <associate|eq:kinetic|<tuple|6.3|6>>
-    <associate|eq:landscape|<tuple|5.3|5>>
+    <associate|eq:kinetic|<tuple|6.3|7>>
+    <associate|eq:landscape|<tuple|5.3|6>>
     <associate|eq:lifted|<tuple|6.5|7>>
     <associate|eq:obs|<tuple|2.1|2>>
-    <associate|eq:observed|<tuple|5.1|5>>
+    <associate|eq:observed|<tuple|5.1|6>>
     <associate|eq:scaling|<tuple|1.2|1>>
-    <associate|eq:sign|<tuple|7.1|8>>
+    <associate|eq:sign|<tuple|7.1|9>>
     <associate|eq:solution|<tuple|6.4|7>>
     <associate|eq:split|<tuple|3.4|4>>
     <associate|eq:strong|<tuple|2.4|2>>
@@ -988,10 +1084,10 @@
     <associate|sec:compare|<tuple|3|3>>
     <associate|sec:equation|<tuple|4|4>>
     <associate|sec:kinetic|<tuple|6|6>>
-    <associate|sec:map|<tuple|8|8>>
+    <associate|sec:map|<tuple|8|9>>
     <associate|sec:obs|<tuple|2|2>>
-    <associate|sec:path|<tuple|5|5>>
-    <associate|sec:select|<tuple|7|7>>
+    <associate|sec:path|<tuple|5|6>>
+    <associate|sec:select|<tuple|7|8>>
   </collection>
 </references>
 
@@ -1028,7 +1124,9 @@
 
       GP1
 
-      B
+      GP2
+
+      QS
 
       B
 
@@ -1047,6 +1145,12 @@
       B
 
       B
+
+      B
+
+      B
+
+      K
 
       B
 
@@ -1074,6 +1178,8 @@
 
       C
 
+      C
+
       LPT
 
       K
@@ -1095,6 +1201,8 @@
       K
 
       R
+
+      L
 
       L
 
@@ -1133,6 +1241,20 @@
       C
 
       C
+
+      K
+
+      S
+
+      L
+
+      F
+
+      K
+
+      J
+
+      N
 
       B
 

@@ -1,6 +1,6 @@
 # The KPZ fixed point from stochastic Burgers observables
 
-**Start here:** *The KPZ fixed point and its kinetic equation*, a ten-page introduction ([PDF](kpz-introduction.pdf), [TeXmacs](kpz-introduction.tm)). It explains the main ideas of the construction [B] and of the kinetic equation [K], with pointers to statements and pages in the detailed papers. It is also generated with AI, and its short calculations are heuristic.
+**Start here:** *The KPZ fixed point and its kinetic equation*, a short introduction ([PDF](kpz-introduction.pdf), [TeXmacs](kpz-introduction.tm)). It explains the main ideas of the construction [B] and of the kinetic equation [K], with pointers to statements and pages in the detailed papers. It is also generated with AI, and its short calculations are heuristic.
 
 The main paper [B]:
 
