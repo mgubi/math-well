@@ -19,14 +19,14 @@
       time and the current state and has infinite rank almost everywhere.
       Orthogonalisation gives a countable system of Brownian motions with the
       predictable representation property. In the kinetic formulation the
-      first velocity moment determines these motions. Their increments can
-      use information about the incoming state, a distinction required by
-      blackness of the directed landscape. The main estimate uses two and
-      three independent maximisations against the same Brownian profile. We
-      also give local comparisons of Markov laws with white marginals. In the
-      spatially stationary class, finite relative entropy per unit length
-      with respect to the fixed point on a bounded time interval implies
-      equality in law.
+      first velocity moment determines these motions. They are independent of
+      the incoming state in law, although extracting them from a landscape
+      strip can require that state by blackness of the directed landscape.
+      The main estimate uses two and three independent maximisations against
+      the same Brownian profile. We also give local comparisons of Markov
+      laws with white marginals. In the spatially stationary class, finite
+      relative entropy per unit length with respect to the fixed point on a
+      bounded time interval implies equality in law.
     </abstract>
   </abstract-data>
 
@@ -151,18 +151,23 @@
   <subsection|A consequence for uniqueness in law>
 
   A second use of the clock estimate is to test transitions against
-  conditional expectations which may only be measurable in the state. Let
-  <math|Q> be another Markov law with the same one-time marginals on
-  <math|<around|[|0,T|]>>. We do not impose time homogeneity. Write
-  <math|Q<rsup|D>,P<rsup|D>> for the laws restricted to the spatial interval
-  <math|<around|[|-D,D|]>>, and write <math|<math-up|Ent><around|(|\<nu\>\<mid\>\<mu\>|)>>
-  for relative entropy, with value infinity if <math|\<nu\>> is not
-  absolutely continuous with respect to <math|\<mu\>>.
+  conditional expectations which may only be measurable in the state. Here
+  the observation time <math|T\<gtr\>0> stays fixed while the spatial
+  interval grows. We ask how little relative entropy a different Markov
+  evolution can have on that interval.
+
+  Write <math|Q<rsup|D>,P<rsup|D>> for the restrictions of the path laws
+  <math|Q,P> on <math|<around|[|0,T|]>> to <math|<around|[|-D,D|]>> in space,
+  and write <math|<math-up|Ent><around|(|\<nu\>\<mid\>\<mu\>|)>> for relative
+  entropy, with value infinity if <math|\<nu\>> is not absolutely continuous
+  with respect to <math|\<mu\>>.
 
   <\theorem>
-    <dueto|Finite entropy per unit length><label|thm:ent> Suppose <math|Q> is
-    stationary under spatial translation and repinning. For continuous paths
-    in <math|E>, if
+    <dueto|Finite entropy per unit length><label|thm:ent> Let <math|Q> be a
+    Markov law on <math|C*<around|(|<around|[|0,T|]>,E|)>> with marginal
+    <math|\<gamma\>> at every time. Suppose <math|Q> is invariant under
+    spatial translation and repinning. The transitions may depend on the
+    starting time. If
 
     <\equation>
       liminf<rsub|D\<to\>\<infty\>> <frac|1|D><math-up|Ent><around|(|Q<rsup|D>\<mid\>P<rsup|D>|)>\<less\>\<infty\>,<label|eq:ent>
@@ -866,7 +871,8 @@
     Let <math|D,<wide|D|~>> be the constants of<nbsp><eqref|eq:par> on the
     two strips scaled about <math|a> to unit time. Let <math|A<rsub|a>> be as
     in Section<nbsp><reference|sec:near>. In the scaled coordinates, if a
-    route to <math|a+\<ell\>*y> touches the closed cell, then
+    maximising route in either action to <math|a+\<ell\>*y> touches the
+    closed cell, then
 
     <\equation>
       <around|\||y|\|>\<leqslant\>C*<around|(|1+A<rsub|a>+D+<wide|D|~>|)><rsup|C>,<space|2em><around|\||H*<around|(|a+\<ell\>*y|)>-F*<around|(|a+\<ell\>*y|)>|\|>+<around|\||<wide|H|~>*<around|(|a+\<ell\>*y|)>-F*<around|(|a+\<ell\>*y|)>|\|>\<leqslant\>C*<around|(|1+A<rsub|a>+D+<wide|D|~>|)><rsup|C>*<sqrt|\<ell\>>.<label|eq:displ>
@@ -2372,15 +2378,33 @@
 
   <subsection|What the comparison detects>
 
-  The spatially stationary alternatives of<nbsp><cite|S>, Section<nbsp>10,
-  have the same marginals and the same kinetic equation. For each such
-  alternative distinct from <math|P>, Theorem<nbsp><reference|thm:ent> forces
-  the relative entropy divided by the window length to tend to infinity on
-  every time interval of positive duration, allowing infinite entropy already
-  in finite windows. Their short-interval observations in any window of
-  sufficiently small fixed width are arbitrarily close in total variation to
-  the reference ones as the duration goes to zero. The observation of
-  separated spatial regions is essential in the entropy test.
+  The spatially stationary alternatives in Theorem<nbsp>10.1 of<nbsp><cite|S>
+  have the same marginals and the same kinetic equation. Each differs from
+  <math|P> on every time interval of positive duration. On any such interval
+  Theorem<nbsp><reference|thm:ent> forces the relative entropy divided by the
+  window length to tend to infinity as the spatial window grows. Infinite
+  entropy on a finite window is allowed.
+
+  There is also a short-time comparison in<nbsp><cite|S>. In a single window
+  of width at most six, the spatial differences over a time interval of
+  length <math|d\<leqslant\>1> have total variation distance at most
+  <math|C<rsub|N>*d<rsup|N>> from the reference law for every
+  <math|N\<gtr\>0>. This gives no upper bound on the relative entropy in that
+  window. Indeed, let <math|\<mu\>> be a nonatomic probability on the line
+  and <math|\<nu\>> the law of <math|<around|(|V,V|)>> for
+  <math|V\<sim\>\<mu\>>. For <math|p=\<mu\>\<otimes\>\<mu\>> the mixture
+
+  <\equation*>
+    q<rsub|d>=<around|(|1-exp <around|(|-1/d|)>|)>*p+exp
+    <around|(|-1/d|)>*\<nu\>
+  </equation*>
+
+  has the same marginals as <math|p> and differs from it in event
+  probabilities by at most <math|exp <around|(|-1/d|)>>. Yet
+  <math|<math-up|Ent><around|(|q<rsub|d>\<mid\>p|)>=\<infty\>> since the
+  diagonal is <math|p>-null. This example explains the limitation of the
+  estimate. The entropy on a single short window for the particular laws
+  of<nbsp><cite|S> remains undetermined here.
 
   The test is relative to the fixed point. The order tests of<nbsp><cite|K>,
   Section<nbsp>12, give conditions on responses within a candidate law
@@ -2692,6 +2716,10 @@
       N
 
       K
+
+      S
+
+      S
 
       S
 

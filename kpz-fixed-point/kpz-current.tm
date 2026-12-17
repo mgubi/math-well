@@ -1998,26 +1998,34 @@
   By<nbsp><eqref|eq:rev>, <math|P<rsub|t><rsup|\<ast\>>*G> has the analogous
   bound with the input negated, which gives<nbsp><eqref|eq:inc>.
 
-  The limit<nbsp><eqref|eq:form> exists uniformly under<nbsp><eqref|eq:mass>
-  for fixed <math|W>. In fact <math|Y*\<partial\><rsub|i>*f> has response
+  For fixed <math|W> the convergence in<nbsp><eqref|eq:form> is uniform when
+  both the response mass in<nbsp><eqref|eq:mass> and
+  <math|<around|\<\|\|\>|Y|\<\|\|\>><rsub|4>> are uniformly bounded. Indeed
+  <math|Y*\<partial\><rsub|i>*f> has response
 
   <\equation*>
     \<partial\><rsub|i>*f*<space|0.17em>R<rsub|Y>-Y*<big|sum><rsub|j>\<partial\><rsub|j>*\<partial\><rsub|i>*f*<space|0.17em>\<phi\><rsub|j><rprime|'><around|(|x|)>\<mathd\>x
   </equation*>
 
-  by<nbsp><eqref|eq:resp>. Its mass in total variation is bounded in
-  <math|L<rsup|2>> by the Gaussian moments and the uniform bounds on
-  <math|Y,R<rsub|Y>>. Apply Lemma<nbsp><reference|lem:oneleg> to each term,
-  covering the support by unit intervals. This gives a replacement error
-  <math|O<around|(|<sqrt|\<varepsilon\>*log
-  <around|(|2+1/\<varepsilon\>|)>>|)>>, also for a different profile. The
-  same reasoning permits the outer factor <math|R<rsub|W>> to be convolved in
-  <math|x> with the smoothing kernel at radius <math|\<varepsilon\>>
-  in<nbsp><eqref|eq:form>. For instance the resulting change of each
-  deterministic test <math|\<phi\><rsub|i><rprime|'>> is
-  <math|O<around|(|\<varepsilon\>|)>> uniformly on a common compact set. Its
-  pairing against the square costs at most <math|C*\<varepsilon\><rsup|1/2>>
-  by<nbsp><eqref|eq:raw> and Cauchy\USchwarz.
+  by<nbsp><eqref|eq:resp>. Hölder's inequality and the Gaussian moments give
+  an <math|L<rsup|2>> bound <math|C<rsub|W>*<around|(|L+<around|\<\|\|\>|Y|\<\|\|\>><rsub|4>|)>>
+  on its total variation. Apply Lemma<nbsp><reference|lem:oneleg> to each
+  term, covering the support by unit intervals, and sum over halved radii.
+  The error at radius <math|\<varepsilon\>> is at most
+
+  <\equation*>
+    C<rsub|W>*<around|(|L+<around|\<\|\|\>|Y|\<\|\|\>><rsub|4>|)>*<sqrt|\<varepsilon\>*log
+    <around|(|2+1/\<varepsilon\>|)>>.
+  </equation*>
+
+  This estimate also permits a change of profile. The dependence on <math|Y>
+  itself comes from differentiating <math|\<partial\><rsub|i>*f>. One can
+  also convolve <math|R<rsub|W>> in <math|x> with the same kernel at radius
+  <math|\<varepsilon\>>. This changes each deterministic test
+  <math|\<phi\><rsub|i><rprime|'>> by <math|O<around|(|\<varepsilon\>|)>>
+  uniformly on a fixed compact set. By<nbsp><eqref|eq:raw> and
+  Cauchy\USchwarz, the additional error in the pairing is at most
+  <math|C<rsub|W><around|\<\|\|\>|Y|\<\|\|\>><rsub|4>\<varepsilon\><rsup|1/2>>.
 
   <\lemma>
     <label|lem:twodirections>For every such <math|G>,
@@ -2031,13 +2039,22 @@
     <math|a<rsub|i><rsup|\<varepsilon\>><around|(|t|)>=-b*I<rsub|\<varepsilon\>><around|(|t,\<phi\><rsub|i><rprime|'>|)>>.
     These paths converge in <math|L<rsup|2>> of time <math|p>-variation to
     <math|u<rsub|t><around|(|\<phi\><rsub|i>|)>-u<rsub|0><around|(|\<phi\><rsub|i>|)>>
-    for <math|3/2\<less\>p\<less\>2>. The processes
-    <math|\<partial\><rsub|i>*f<around|(|<around|(|u<rsub|t><around|(|\<phi\><rsub|j>|)>|)><rsub|j>|)>>
-    have finite <math|L<rsup|2>> norm of their <math|p>-variation. This
-    follows as in the proof of Corollary<nbsp><reference|cor:kin> by
-    multiplying increments by polynomials and using<nbsp><eqref|eq:slope>,
-    Gaussian moments and<nbsp><eqref|eq:pvar>. The Young estimate there and
-    telescoping <math|W> with a second-order remainder show that
+    for <math|3/2\<less\>p\<less\>2> by Theorem<nbsp><reference|thm:current>.
+    Put <math|Z<rsub|t>=<around|(|u<rsub|t><around|(|\<phi\><rsub|j>|)>|)><rsub|j>>.
+    By<nbsp><eqref|eq:burg> and<nbsp><eqref|eq:mod> with fourth moments,
+    <math|<around|\<\|\|\>|Z<rsub|t>-Z<rsub|s>|\<\|\|\>><rsub|4>\<leqslant\>C<around|\||t-s|\|><rsup|2/3>>.
+    For any polynomial <math|P>, Hölder's inequality gives
+
+    <\equation*>
+      <around|\<\|\|\>|P<around|(|Z<rsub|t>|)>-P<around|(|Z<rsub|s>|)>|\<\|\|\>><rsub|2>\<leqslant\>C<rsub|P><around|\<\|\|\>|1+<around|\||Z<rsub|t>|\|><rsup|m>+<around|\||Z<rsub|s>|\|><rsup|m>|\<\|\|\>><rsub|4><around|\<\|\|\>|Z<rsub|t>-Z<rsub|s>|\<\|\|\>><rsub|4>\<leqslant\>C<rsub|P><rprime|'><around|\||t-s|\|><rsup|2/3>
+    </equation*>
+
+    for a suitable <math|m>, using only the Gaussian marginal for the first
+    factor. Taking <math|P=\<partial\><rsub|i>*f> and
+    <math|\<theta\>=1/p\<less\>2/3> in<nbsp><eqref|eq:pvar> gives finite
+    <math|L<rsup|2>> norm of the <math|p>-variation. The Young estimate in
+    the proof of Corollary<nbsp><reference|cor:kin> and telescoping <math|W>
+    with a second-order remainder show that
 
     <\equation*>
       W<around|(|u<rsub|t>|)>-W<around|(|u<rsub|0>|)>=lim<rsub|\<varepsilon\>*\<downarrow\>*0>
@@ -2112,12 +2129,14 @@
   </equation>
 
   <\lemma>
-    <label|lem:uniform>Under<nbsp><eqref|eq:mass>, for bounded <math|Y>,
+    <label|lem:uniform>For bounded <math|Y> with<nbsp><eqref|eq:mass>, the
+    matched smoothing in<nbsp><eqref|eq:smoothedform> satisfies
 
     <\equation>
-      sup<rsub|0\<less\>\<varepsilon\>\<leqslant\>1><around|\||\<cal-B\><rsub|\<varepsilon\>><around|(|Y,W|)>|\|>\<leqslant\>C<rsub|L><around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>.<label|eq:starbound>
+      sup<rsub|0\<less\>\<varepsilon\>\<leqslant\>1><around|\||\<cal-B\><rsub|\<varepsilon\>><around|(|Y,W|)>|\|>\<leqslant\>C*L<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>.<label|eq:starbound>
     </equation>
 
+    The constant is independent of <math|<around|\<\|\|\>|Y|\<\|\|\>><rsub|\<infty\>>>.
     Consequently the forms extend to the completion in<nbsp><eqref|eq:star>,
     where <math|\<cal-B\><rsub|\<varepsilon\>><around|(|Y,W|)>\<to\>\<cal-B\><around|(|Y,W|)>>.
     The limiting form and the forms at fixed cutoff are continuous in
@@ -2151,7 +2170,7 @@
 
     Indeed <math|\<partial\><rsub|x>\<mathD\><rsub|k>Y=-<around|(|\<rho\><rsub|\<varepsilon\>>\<ast\>R<rsub|Y>|)><around|(|x|)>>
     by<nbsp><eqref|eq:kY>. The integral is bounded by
-    <math|C<rsub|L><around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>>, since
+    <math|C*L<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>>, since
     <math|sup<rsub|y,z><around|\||\<mathD\><rsub|y>\<mathD\><rsub|z>W|\|>>
     has <math|L<rsup|2><around|(|\<gamma\>|)>> norm at most
     <math|C<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>>. Here and below we use
@@ -2161,41 +2180,45 @@
     their squared norm. Apply it in the two spatial variables successively.
 
     <paragraph|The first term at unit radius>Keep
-    <math|R=R<rsub|W><rsup|\<varepsilon\>><around|(|x|)>> fixed. We will
-    change the two copies of <math|k> in <math|\<delta\><rsub|k><rsup|2>*R>
+    <math|R=R<rsub|W><rsup|\<varepsilon\>><around|(|x|)>> fixed while
+    changing the two copies of <math|k> in <math|\<delta\><rsub|k><rsup|2>*R>
     from radius one down to <math|\<varepsilon\>>. At radius one write
-    <math|j<rsub|x>=\<rho\>*<around|(|x-\<cdot\>|)>>. Then
-
-    <\equation>
-      <around*|\<\|\|\>|<big|int>\<delta\><rsub|j<rsub|x>><rsup|2>*R\<mathd\>x|\<\|\|\>><rsub|2>\<leqslant\>C*<big|sum><rsub|i=0><rsup|2><around|\<\|\|\>|\<mathD\><rsup|i>R|\<\|\|\>><rsub|L<rsup|2>*<around|(|\<gamma\>\<times\>\<mathd\>x\<mathd\>y<rsub|1>*\<cdots\>\<mathd\>y<rsub|i>|)>>\<leqslant\>C<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>,<label|eq:coarseadj>
-    </equation>
-
-    where <math|\<mathD\><rsup|i>> retains all <math|i> derivative variables.
-    To check the first inequality put <math|F<around|(|y,z|)>=<big|int>j<rsub|x><around|(|y|)>*j<rsub|x><around|(|z|)>*R<around|(|x|)>\<mathd\>x>.
-    The left side is the norm of the double Gaussian divergence of <math|F>.
-    For a finite orthonormal list of directions write
-    <math|\<delta\>*A=<big|sum><rsub|i>\<delta\><rsub|i>*A<rsub|i>>, with
-    <math|\<delta\><rsub|i>> the adjoint operator above in direction
-    <math|i>. Integration by parts gives
+    <math|j<rsub|x>=\<rho\>*<around|(|x-\<cdot\>|)>> and put
+    <math|T<rsub|x>=\<mathD\><rsub|k>W>, so that
+    <math|R=-\<partial\><rsub|x>*T<rsub|x>>. We use this spatial derivative
+    before pairing with <math|Y>. Since the operators
+    <math|\<delta\><rsub|h>> commute,
 
     <\equation*>
-      \<bbb-E\><around|\||\<delta\>*A|\|><rsup|2>=\<sigma\><rsup|2>*\<bbb-E\>*<big|sum><rsub|i><around|\||A<rsub|i>|\|><rsup|2>+\<sigma\><rsup|4>*\<bbb-E\>*<big|sum><rsub|i,j>\<mathD\><rsub|i>A<rsub|j><space|0.17em>\<mathD\><rsub|j>A<rsub|i>.
+      <big|int>\<delta\><rsub|j<rsub|x>><rsup|2>*R\<mathd\>x=2*<big|int>\<delta\><rsub|\<partial\><rsub|x>*j<rsub|x>>*\<delta\><rsub|j<rsub|x>>*T<rsub|x>\<mathd\>x.
     </equation*>
 
-    Bound the last sum by the sum of squares. Applying this bound twice and
-    using <math|\<mathD\><rsub|j>\<delta\>*A=A<rsub|j>+\<delta\><around|(|\<mathD\><rsub|j>A|)>>
-    controls the double divergence by the <math|L<rsup|2>> norms of <math|F>
-    and its first two Gaussian derivatives, with all tensor variables
-    retained. Each of these is bounded by the corresponding norm on the right
-    of<nbsp><eqref|eq:coarseadj>, since the scalar product of
-    <math|j<rsub|x>\<otimes\>j<rsub|x>> and
-    <math|j<rsub|x<rprime|'>>\<otimes\>j<rsub|x<rprime|'>>> is bounded with
-    compact support in <math|x-x<rprime|'>>. This also justifies passage from
-    finite lists by orthogonal projection, or by approximating the compact
-    <math|x> integral for a polynomial cylinder by finite sums. The last
-    inequality in<nbsp><eqref|eq:coarseadj> is contraction of spatial
-    convolution in <math|\<partial\><rsub|x>\<mathD\><rsub|x>W> and its
-    derivatives.
+    Indeed differentiate <math|\<delta\><rsub|j<rsub|x>><rsup|2>*T<rsub|x>>
+    in <math|x> and integrate. For a polynomial cylinder <math|W>, the
+    function <math|T<rsub|x>> has compact spatial support and all derivatives
+    here exist in <math|L<rsup|2>>. Transfer the outer divergence to
+    <math|Y>. By<nbsp><eqref|eq:resp>, <math|\<mathD\><rsub|\<partial\><rsub|x>*j<rsub|x>>Y=-<around|(|\<rho\>\<ast\>R<rsub|Y>|)><around|(|x|)>>,
+    so
+
+    <\equation>
+      <around*|\||<big|int>\<bbb-E\>*<around|[|Y*\<delta\><rsub|j<rsub|x>><rsup|2>*R|]>\<mathd\>x|\|>\<leqslant\>2*\<sigma\><rsup|2>*L<around|\<\|\|\>|\<rho\>|\<\|\|\>><rsub|1><around*|\<\|\|\>|sup<rsub|x><around|\||\<delta\><rsub|j<rsub|x>>*T<rsub|x>|\|>|\<\|\|\>><rsub|2>\<leqslant\>C*L<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>.<label|eq:coarseadj>
+    </equation>
+
+    For the last inequality, Gaussian integration by parts gives
+
+    <\equation*>
+      <around|\<\|\|\>|\<delta\><rsub|h>*Z|\<\|\|\>><rsub|2><rsup|2>=\<sigma\><rsup|2><around|\<\|\|\>|h|\<\|\|\>><rsub|2><rsup|2><around|\<\|\|\>|Z|\<\|\|\>><rsub|2><rsup|2>+\<sigma\><rsup|4><around|\<\|\|\>|\<mathD\><rsub|h>Z|\<\|\|\>><rsub|2><rsup|2>.
+    </equation*>
+
+    Apply this identity to <math|\<delta\><rsub|j<rsub|x>>*T<rsub|x>> and to
+    the two terms <math|\<delta\><rsub|\<partial\><rsub|x>*j<rsub|x>>*T<rsub|x>+\<delta\><rsub|j<rsub|x>>*\<partial\><rsub|x>*T<rsub|x>>
+    of its spatial derivative. Both direction norms are bounded at radius
+    one. After integration in <math|x>, the required norms of
+    <math|T<rsub|x>>, <math|\<partial\><rsub|x>*T<rsub|x>> and their first
+    Gaussian derivatives are bounded by <math|C<around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>>,
+    since convolution with <math|\<rho\><rsub|\<varepsilon\>>> is contractive
+    in <math|L<rsup|2>>. The one-dimensional supremum estimate
+    proves<nbsp><eqref|eq:coarseadj>.
 
     <paragraph|A Gaussian maximum with a random multiplier>Let <math|j> be
     the profile at radius comparable to <math|r\<leqslant\>1>, translated
@@ -2273,7 +2296,7 @@
 
     We just bounded the supremum of the first term. For the second take the
     spatial supremum of the derivative norm by the same one-dimensional
-    estimate in <math|x>. This gives <math|C<rsub|L>*<sqrt|r*log
+    estimate in <math|x>. This gives <math|C*L*<sqrt|r*log
     <around|(|2+1/r|)>><around|\<\|\|\>|W|\<\|\|\>><rsub|\<ast\>>> for this
     change. Sum over halved radii with a final comparable-radius comparison.
 
@@ -3320,197 +3343,197 @@
     <associate|auto-13|<tuple|2|4>>
     <associate|auto-14|<tuple|3|4>>
     <associate|auto-15|<tuple|2.2|5>>
-    <associate|auto-16|<tuple|2.3|5>>
-    <associate|auto-17|<tuple|3|6>>
+    <associate|auto-16|<tuple|2.3|6>>
+    <associate|auto-17|<tuple|3|7>>
     <associate|auto-18|<tuple|3.1|7>>
     <associate|auto-19|<tuple|3.2|7>>
     <associate|auto-2|<tuple|1.1|2>>
     <associate|auto-20|<tuple|3.3|8>>
     <associate|auto-21|<tuple|4|9>>
-    <associate|auto-22|<tuple|4.1|9>>
+    <associate|auto-22|<tuple|4.1|10>>
     <associate|auto-23|<tuple|4.2|10>>
     <associate|auto-24|<tuple|5|11>>
     <associate|auto-25|<tuple|5.1|11>>
     <associate|auto-26|<tuple|5.2|12>>
-    <associate|auto-27|<tuple|5.3|13>>
+    <associate|auto-27|<tuple|5.3|14>>
     <associate|auto-28|<tuple|6|14>>
     <associate|auto-29|<tuple|6.1|14>>
     <associate|auto-3|<tuple|1.2|3>>
     <associate|auto-30|<tuple|6.2|15>>
     <associate|auto-31|<tuple|1|15>>
-    <associate|auto-32|<tuple|2|15>>
+    <associate|auto-32|<tuple|2|16>>
     <associate|auto-33|<tuple|3|16>>
     <associate|auto-34|<tuple|6.3|16>>
-    <associate|auto-35|<tuple|6.4|16>>
+    <associate|auto-35|<tuple|6.4|17>>
     <associate|auto-36|<tuple|7|17>>
     <associate|auto-37|<tuple|7.1|17>>
     <associate|auto-38|<tuple|7.2|18>>
     <associate|auto-39|<tuple|7.3|19>>
     <associate|auto-4|<tuple|1|3>>
-    <associate|auto-40|<tuple|8|19>>
+    <associate|auto-40|<tuple|8|20>>
     <associate|auto-41|<tuple|8.1|21>>
     <associate|auto-42|<tuple|9|21>>
-    <associate|auto-43|<tuple|9.1|21>>
+    <associate|auto-43|<tuple|9.1|22>>
     <associate|auto-44|<tuple|1|22>>
     <associate|auto-45|<tuple|9.2|22>>
     <associate|auto-46|<tuple|10|23>>
-    <associate|auto-47|<tuple|10.1|23>>
-    <associate|auto-48|<tuple|1|24>>
-    <associate|auto-49|<tuple|2|24>>
+    <associate|auto-47|<tuple|10.1|24>>
+    <associate|auto-48|<tuple|1|25>>
+    <associate|auto-49|<tuple|2|25>>
     <associate|auto-5|<tuple|2|3>>
     <associate|auto-50|<tuple|3|25>>
-    <associate|auto-51|<tuple|10.2|25>>
-    <associate|auto-52|<tuple|11|26>>
-    <associate|auto-53|<tuple|11.1|26>>
-    <associate|auto-54|<tuple|11.2|27>>
-    <associate|auto-55|<tuple|11.3|28>>
-    <associate|auto-56|<tuple|1|28>>
-    <associate|auto-57|<tuple|2|28>>
+    <associate|auto-51|<tuple|10.2|26>>
+    <associate|auto-52|<tuple|11|27>>
+    <associate|auto-53|<tuple|11.1|27>>
+    <associate|auto-54|<tuple|11.2|28>>
+    <associate|auto-55|<tuple|11.3|29>>
+    <associate|auto-56|<tuple|1|29>>
+    <associate|auto-57|<tuple|2|29>>
     <associate|auto-58|<tuple|3|29>>
-    <associate|auto-59|<tuple|12|29>>
+    <associate|auto-59|<tuple|12|30>>
     <associate|auto-6|<tuple|3|3>>
-    <associate|auto-60|<tuple|12.1|29>>
-    <associate|auto-61|<tuple|12.2|30>>
-    <associate|auto-62|<tuple|12.3|31>>
-    <associate|auto-63|<tuple|13|32>>
-    <associate|auto-64|<tuple|13.1|32>>
-    <associate|auto-65|<tuple|13.2|33>>
-    <associate|auto-66|<tuple|1|33>>
-    <associate|auto-67|<tuple|2|33>>
-    <associate|auto-68|<tuple|3|33>>
-    <associate|auto-69|<tuple|4|34>>
+    <associate|auto-60|<tuple|12.1|30>>
+    <associate|auto-61|<tuple|12.2|31>>
+    <associate|auto-62|<tuple|12.3|32>>
+    <associate|auto-63|<tuple|13|33>>
+    <associate|auto-64|<tuple|13.1|33>>
+    <associate|auto-65|<tuple|13.2|34>>
+    <associate|auto-66|<tuple|1|34>>
+    <associate|auto-67|<tuple|2|34>>
+    <associate|auto-68|<tuple|3|34>>
+    <associate|auto-69|<tuple|4|35>>
     <associate|auto-7|<tuple|4|3>>
-    <associate|auto-70|<tuple|13.3|34>>
-    <associate|auto-71|<tuple|13.4|35>>
-    <associate|auto-72|<tuple|13.4|35>>
+    <associate|auto-70|<tuple|13.3|35>>
+    <associate|auto-71|<tuple|13.4|36>>
+    <associate|auto-72|<tuple|13.4|36>>
     <associate|auto-8|<tuple|5|3>>
     <associate|auto-9|<tuple|6|3>>
-    <associate|bib-B|<tuple|B|35>>
-    <associate|bib-BGH|<tuple|BGH|35>>
-    <associate|bib-D|<tuple|D|35>>
-    <associate|bib-DOV|<tuple|DOV|35>>
-    <associate|bib-DZ|<tuple|DZ|35>>
-    <associate|bib-F|<tuple|F|35>>
-    <associate|bib-K|<tuple|K|36>>
-    <associate|bib-MQR|<tuple|MQR|36>>
-    <associate|bib-S|<tuple|S|36>>
+    <associate|bib-B|<tuple|B|36>>
+    <associate|bib-BGH|<tuple|BGH|36>>
+    <associate|bib-D|<tuple|D|36>>
+    <associate|bib-DOV|<tuple|DOV|36>>
+    <associate|bib-DZ|<tuple|DZ|36>>
+    <associate|bib-F|<tuple|F|36>>
+    <associate|bib-K|<tuple|K|37>>
+    <associate|bib-MQR|<tuple|MQR|37>>
+    <associate|bib-S|<tuple|S|37>>
     <associate|cor:kin|<tuple|8.1|20>>
-    <associate|cor:noisy|<tuple|13.2|34>>
+    <associate|cor:noisy|<tuple|13.2|35>>
     <associate|eq:J|<tuple|1.2|1>>
-    <associate|eq:Ssmooth|<tuple|10.7|25>>
+    <associate|eq:Ssmooth|<tuple|10.7|26>>
     <associate|eq:alltargets|<tuple|4.4|10>>
     <associate|eq:approx|<tuple|5.3|12>>
-    <associate|eq:association|<tuple|12.2|29>>
-    <associate|eq:bad|<tuple|4.5|10>>
+    <associate|eq:association|<tuple|12.2|30>>
+    <associate|eq:bad|<tuple|4.5|11>>
     <associate|eq:bgh|<tuple|2.4|4>>
     <associate|eq:bridge|<tuple|4.1|9>>
     <associate|eq:burg|<tuple|1.4|2>>
-    <associate|eq:coarseadj|<tuple|10.5|24>>
-    <associate|eq:coeff|<tuple|7.3|17>>
-    <associate|eq:commutator|<tuple|11.3|26>>
-    <associate|eq:cone|<tuple|4.3|9>>
+    <associate|eq:coarseadj|<tuple|10.5|25>>
+    <associate|eq:coeff|<tuple|7.3|18>>
+    <associate|eq:commutator|<tuple|11.3|27>>
+    <associate|eq:cone|<tuple|4.3|10>>
     <associate|eq:converge|<tuple|1.3|2>>
-    <associate|eq:countcost|<tuple|3.3|8>>
+    <associate|eq:countcost|<tuple|3.3|9>>
     <associate|eq:cov|<tuple|2.7|6>>
-    <associate|eq:covtime|<tuple|6.7|15>>
-    <associate|eq:dominant|<tuple|9.5|22>>
+    <associate|eq:covtime|<tuple|6.7|16>>
+    <associate|eq:dominant|<tuple|9.5|23>>
     <associate|eq:efron|<tuple|4.2|9>>
     <associate|eq:energy|<tuple|6.4|15>>
-    <associate|eq:form|<tuple|9.1|21>>
+    <associate|eq:form|<tuple|9.1|22>>
     <associate|eq:g|<tuple|8.2|20>>
-    <associate|eq:gain|<tuple|5.7|13>>
-    <associate|eq:gausskern|<tuple|11.4|26>>
-    <associate|eq:generator|<tuple|7.5|18>>
-    <associate|eq:grad|<tuple|5.2|11>>
-    <associate|eq:inc|<tuple|9.3|21>>
-    <associate|eq:kY|<tuple|10.1|23>>
-    <associate|eq:kernels|<tuple|11.1|26>>
+    <associate|eq:gain|<tuple|5.7|14>>
+    <associate|eq:gausskern|<tuple|11.4|27>>
+    <associate|eq:generator|<tuple|7.5|19>>
+    <associate|eq:grad|<tuple|5.2|12>>
+    <associate|eq:inc|<tuple|9.3|22>>
+    <associate|eq:kY|<tuple|10.1|24>>
+    <associate|eq:kernels|<tuple|11.1|27>>
     <associate|eq:kinlim|<tuple|8.1|20>>
     <associate|eq:lambda|<tuple|7.4|18>>
     <associate|eq:local|<tuple|5.1|11>>
-    <associate|eq:localcond|<tuple|12.3|29>>
+    <associate|eq:localcond|<tuple|12.3|30>>
     <associate|eq:log|<tuple|3.2|8>>
-    <associate|eq:mass|<tuple|9.2|21>>
-    <associate|eq:maxmult|<tuple|10.6|24>>
+    <associate|eq:mass|<tuple|9.2|22>>
+    <associate|eq:maxmult|<tuple|10.6|25>>
     <associate|eq:md|<tuple|6.2|14>>
     <associate|eq:mod|<tuple|6.5|15>>
-    <associate|eq:mon|<tuple|13.1|32>>
-    <associate|eq:noisy|<tuple|13.6|34>>
+    <associate|eq:mon|<tuple|13.1|33>>
+    <associate|eq:noisy|<tuple|13.6|35>>
     <associate|eq:offset|<tuple|5.4|12>>
     <associate|eq:oneleg|<tuple|5.6|13>>
-    <associate|eq:overlap|<tuple|12.1|29>>
+    <associate|eq:overlap|<tuple|12.1|30>>
     <associate|eq:parabola|<tuple|2.1|4>>
-    <associate|eq:pastcomp|<tuple|13.5|34>>
-    <associate|eq:prescribed|<tuple|12.4|30>>
-    <associate|eq:product|<tuple|10.8|25>>
-    <associate|eq:proj|<tuple|7.2|17>>
-    <associate|eq:pvar|<tuple|6.9|16>>
+    <associate|eq:pastcomp|<tuple|13.5|35>>
+    <associate|eq:prescribed|<tuple|12.4|31>>
+    <associate|eq:product|<tuple|10.8|26>>
+    <associate|eq:proj|<tuple|7.2|18>>
+    <associate|eq:pvar|<tuple|6.9|17>>
     <associate|eq:quad|<tuple|2.2|4>>
-    <associate|eq:qv|<tuple|13.4|33>>
+    <associate|eq:qv|<tuple|13.4|34>>
     <associate|eq:raw|<tuple|6.1|14>>
     <associate|eq:resp|<tuple|5.5|12>>
     <associate|eq:rev|<tuple|2.6|5>>
     <associate|eq:scale|<tuple|2.5|5>>
     <associate|eq:scalecurrent|<tuple|6.6|15>>
-    <associate|eq:score|<tuple|11.2|26>>
+    <associate|eq:score|<tuple|11.2|27>>
     <associate|eq:shell|<tuple|1.5|3>>
     <associate|eq:slice|<tuple|2.3|4>>
     <associate|eq:slope|<tuple|2.8|6>>
     <associate|eq:smeasure|<tuple|6.8|16>>
-    <associate|eq:smoothedform|<tuple|10.3|23>>
-    <associate|eq:space|<tuple|6.3|14>>
-    <associate|eq:star|<tuple|10.2|23>>
-    <associate|eq:starbound|<tuple|10.4|23>>
+    <associate|eq:smoothedform|<tuple|10.3|24>>
+    <associate|eq:space|<tuple|6.3|15>>
+    <associate|eq:star|<tuple|10.2|24>>
+    <associate|eq:starbound|<tuple|10.4|24>>
     <associate|eq:strict|<tuple|3.1|7>>
-    <associate|eq:testbridge|<tuple|7.6|18>>
-    <associate|eq:testedpath|<tuple|13.2|32>>
-    <associate|eq:testedrate|<tuple|13.3|33>>
+    <associate|eq:testbridge|<tuple|7.6|19>>
+    <associate|eq:testedpath|<tuple|13.2|33>>
+    <associate|eq:testedrate|<tuple|13.3|34>>
     <associate|eq:tilt|<tuple|7.1|17>>
-    <associate|eq:twosheet|<tuple|4.6|10>>
+    <associate|eq:twosheet|<tuple|4.6|11>>
     <associate|eq:var|<tuple|1.1|1>>
-    <associate|eq:variance|<tuple|11.5|27>>
-    <associate|eq:varrate|<tuple|6.10|16>>
-    <associate|eq:weakgen|<tuple|9.4|21>>
-    <associate|lem:association|<tuple|12.2|29>>
-    <associate|lem:cone|<tuple|4.2|9>>
+    <associate|eq:variance|<tuple|11.5|28>>
+    <associate|eq:varrate|<tuple|6.10|17>>
+    <associate|eq:weakgen|<tuple|9.4|22>>
+    <associate|lem:association|<tuple|12.2|30>>
+    <associate|lem:cone|<tuple|4.2|10>>
     <associate|lem:count|<tuple|3.1|7>>
     <associate|lem:cov|<tuple|2.3|6>>
-    <associate|lem:gausskern|<tuple|11.2|26>>
+    <associate|lem:gausskern|<tuple|11.2|27>>
     <associate|lem:loc|<tuple|2.2|6>>
-    <associate|lem:localproj|<tuple|7.1|17>>
+    <associate|lem:localproj|<tuple|7.1|18>>
     <associate|lem:oneleg|<tuple|5.3|13>>
     <associate|lem:poly|<tuple|5.1|12>>
-    <associate|lem:prescribed|<tuple|12.3|30>>
-    <associate|lem:product|<tuple|10.2|25>>
-    <associate|lem:propagate|<tuple|5.2|12>>
-    <associate|lem:replace|<tuple|3.2|7>>
+    <associate|lem:prescribed|<tuple|12.3|31>>
+    <associate|lem:product|<tuple|10.2|26>>
+    <associate|lem:propagate|<tuple|5.2|13>>
+    <associate|lem:replace|<tuple|3.2|8>>
     <associate|lem:rev|<tuple|2.1|5>>
-    <associate|lem:space|<tuple|6.1|14>>
-    <associate|lem:twodirections|<tuple|9.2|22>>
-    <associate|lem:uniform|<tuple|10.1|23>>
+    <associate|lem:space|<tuple|6.1|15>>
+    <associate|lem:twodirections|<tuple|9.2|23>>
+    <associate|lem:uniform|<tuple|10.1|24>>
     <associate|prop:bridge|<tuple|4.1|9>>
-    <associate|prop:commutator|<tuple|11.1|26>>
-    <associate|prop:generator|<tuple|7.2|18>>
+    <associate|prop:commutator|<tuple|11.1|27>>
+    <associate|prop:generator|<tuple|7.2|19>>
     <associate|prop:log|<tuple|3.3|8>>
-    <associate|prop:overlap|<tuple|12.1|29>>
+    <associate|prop:overlap|<tuple|12.1|30>>
     <associate|prop:time|<tuple|6.2|15>>
     <associate|sec:combine|<tuple|5|11>>
-    <associate|sec:commute|<tuple|11|26>>
+    <associate|sec:commute|<tuple|11|27>>
     <associate|sec:direct|<tuple|9|21>>
-    <associate|sec:first|<tuple|3|6>>
+    <associate|sec:first|<tuple|3|7>>
     <associate|sec:identify|<tuple|7|17>>
     <associate|sec:inputs|<tuple|2|4>>
-    <associate|sec:kinetic|<tuple|8|19>>
+    <associate|sec:kinetic|<tuple|8|20>>
     <associate|sec:main|<tuple|1|1>>
-    <associate|sec:overlap|<tuple|12|29>>
+    <associate|sec:overlap|<tuple|12|30>>
     <associate|sec:pair|<tuple|10|23>>
-    <associate|sec:pathlaw|<tuple|13|32>>
+    <associate|sec:pathlaw|<tuple|13|33>>
     <associate|sec:time|<tuple|6|14>>
     <associate|sec:two|<tuple|4|9>>
     <associate|thm:current|<tuple|1.1|2>>
-    <associate|thm:direct|<tuple|9.1|21>>
+    <associate|thm:direct|<tuple|9.1|22>>
     <associate|thm:introsel|<tuple|1.2|2>>
-    <associate|thm:path|<tuple|13.1|32>>
+    <associate|thm:path|<tuple|13.1|33>>
   </collection>
 </references>
 

@@ -294,7 +294,10 @@
   from<nbsp><cite|GGH>, equations<nbsp>(7.1)\U(7.2), Lemma<nbsp>7.5,
   Theorem<nbsp>7.4 and Section<nbsp>7.2. For unbounded intervals take
   increasing windows. A continuous admissible path has compact graph on the
-  time interval between its endpoints, so this gives the full restriction.
+  time interval between its endpoints, so this gives the full restriction. In
+  fact the windows suffice eventually on each compact set of ordered interior
+  pairs. A bounded window gives a uniform lower bound, while the parabolic
+  estimate through a distant point tends uniformly to <math|-\<infty\>>.
   Write <math|L<rsub|<around|[|a,b|]>>> for the whole strip, including its
   boundary times by continuity.
 
@@ -312,10 +315,20 @@
   Corollary<nbsp>8, or<nbsp><cite|L>, Corollary<nbsp>1.2. On any fixed
   spatial subinterval the same argument with tests in its interior and the
   local inverse of<nbsp><cite|L>, Theorem<nbsp>1.1, recovers the restricted
-  landscape from the local path of spatial differences. We need this stronger
-  fact only in Section<nbsp><reference|sec:class>. The process
+  landscape from the local path of spatial differences. The process
   <math|-X<rsub|T-t>> has the same law by<nbsp><cite|C>, Lemma<nbsp>2.1. It
   too has an independent driving landscape at its start.
+
+  We use the local inverse twice. In Section<nbsp><reference|sec:class> it
+  identifies the information in a short rectangle. In
+  Lemma<nbsp><reference|lem:localmass> it recovers the forward restriction
+  from a history obtained by running backwards. This second use
+  gives<nbsp><eqref|eq:aggregate> and hence<nbsp><eqref|eq:localTV>. The
+  latter estimate enters the overlap argument in
+  Section<nbsp><reference|sec:overlap>, the spanning argument in
+  Section<nbsp><reference|sec:span> for Theorem<nbsp><reference|thm:linear>,
+  and through them the recovery results of
+  Sections<nbsp><reference|sec:means> and<nbsp><reference|sec:second>.
 
   All square integrable martingales in<nbsp><eqref|eq:fil> have continuous
   versions and absolutely continuous brackets in time by<nbsp><cite|J>,
@@ -1936,14 +1949,14 @@
     </equation>
 
     Write <math|D<rsub|0>=<around|[|a-\<delta\>,a+\<delta\>|]>> and
-    <math|D<rsub|1>> for the two closed exterior intervals in <math|D>,
-    including the two shared endpoints. For fixed <math|\<delta\>>, outside
-    an event of probability smaller than any power of <math|h>, <math|H> and
-    <math|<wide|H|~>> agree on <math|D<rsub|1>> and<nbsp><eqref|eq:short>
-    holds. Indeed use<nbsp><eqref|eq:moved> and the tails of
-    <math|A<rsub|a><rsup|\<ast\>>,D<rsub|1>,D<rsub|2>> in its proof, where
-    the last two symbols there denote parabolic constants. The error on the
-    discarded event is negligible in norm by the moment bounds
+    <math|D<rsub|<math-up|out>>> for the union of the two closed exterior
+    intervals in <math|D>, including the two shared endpoints. For fixed
+    <math|\<delta\>>, outside an event of probability smaller than any power
+    of <math|h>, <math|H> and <math|<wide|H|~>> agree on
+    <math|D<rsub|<math-up|out>>> and<nbsp><eqref|eq:short> holds. Indeed
+    use<nbsp><eqref|eq:moved> and the tails of <math|A<rsub|a><rsup|\<ast\>>>
+    and the parabolic constants <math|D<rsub|1>,D<rsub|2>> in its proof. The
+    error on the discarded event is negligible in norm by the moment bounds
     following<nbsp><eqref|eq:short>.
 
     For the Brownian slice in<nbsp><eqref|eq:k> subtract its value at
@@ -1953,7 +1966,7 @@
     <math|D<rsub|0>>. Put
 
     <\equation*>
-      b<rsub|1>=max<rsub|D<rsub|0>><around|(|H+B|)>,<space|2em>b<rsub|2>=max<rsub|D<rsub|0>><around|(|<wide|H|~>+B|)>,<space|2em>c=max<rsub|D<rsub|1>><around|(|H+B|)>.
+      b<rsub|1>=max<rsub|D<rsub|0>><around|(|H+B|)>,<space|2em>b<rsub|2>=max<rsub|D<rsub|0>><around|(|<wide|H|~>+B|)>,<space|2em>c=max<rsub|D<rsub|<math-up|out>>><around|(|H+B|)>.
     </equation*>
 
     The two maxima outside the core are identical. Therefore the change of
@@ -2790,14 +2803,15 @@
     <math|L<rsub|J,i>>. Indeed run the reversed evolution from
     <math|-X<rsub|s>>. The spatial differences through time on <math|J> give
     <math|X<rsub|0>> on <math|<wide|J|\<bar\>>> and the forward restricted
-    landscape up to <math|s> by the local inverse of
-    Section<nbsp><reference|sec:proj>. The reversed landscape is independent
-    of <math|X<rsub|s>>, and the fresh strip is independent of both. Replace
-    the exterior of <math|X<rsub|s>> outside <math|<around|[|-m,m|]>> by two
-    independent Brownian continuations, keeping the other two arguments,
-    obtaining <math|D<rprime|'><rsub|i>>. The conditional expectation of
-    <math|D<rprime|'><rsub|i>> given <math|<around|(|X<rsub|s>,L<rsub|i>|)>>
-    uses only the smaller observation in<nbsp><eqref|eq:aggregate>.
+    landscape up to <math|s> by Theorem<nbsp>1.1 of<nbsp><cite|L>, as
+    explained in Section<nbsp><reference|sec:proj>. The reversed landscape is
+    independent of <math|X<rsub|s>>, and the fresh strip is independent of
+    both. Replace the exterior of <math|X<rsub|s>> outside
+    <math|<around|[|-m,m|]>> by two independent Brownian continuations,
+    keeping the other two arguments, obtaining <math|D<rprime|'><rsub|i>>.
+    The conditional expectation of <math|D<rprime|'><rsub|i>> given
+    <math|<around|(|X<rsub|s>,L<rsub|i>|)>> uses only the smaller observation
+    in<nbsp><eqref|eq:aggregate>.
 
     The pair <math|<around|(|D<rsub|i>,D<rprime|'><rsub|i>|)>> is
     exchangeable and equal off the symmetric event that one of the two
@@ -3396,7 +3410,7 @@
   </equation>
 
   Use finite linear combinations as well. The rows are in
-  <math|\<cal-H\>=L<rsup|2><around|(|\<zeta\>|)>>
+  <math|\<cal-V\>=L<rsup|2><around|(|\<zeta\>|)>>
   by<nbsp><eqref|eq:lambdaMass>. The two state functions belong to every
   finite <math|L<rsup|p><around|(|\<gamma\>|)>>. They have continuous
   versions on <math|E>. Indeed use a common landscape for a converging
@@ -3522,7 +3536,7 @@
   We can consequently work in the Hilbert space formed by the symbols
   <math|b<rsub|a,y>> with bounded state multipliers,
   using<nbsp><eqref|eq:fullGram>, taking the quotient by zero norm and
-  completing. This space is isometric onto <math|\<cal-H\>> by the spanning
+  completing. This space is isometric onto <math|\<cal-V\>> by the spanning
   assertion in Section<nbsp><reference|sec:span>. For any vector <math|v> in
   this description we know its squared fibre norm as a function of <math|f>,
   by testing with bounded state multipliers. For each rational <math|y> we
@@ -3553,7 +3567,7 @@
 
   <\lemma>
     <label|lem:cone>For any open interval <math|J>, a vector
-    <math|v\<in\>\<cal-H\>> is nonnegative on <math|J> almost everywhere for
+    <math|v\<in\>\<cal-V\>> is nonnegative on <math|J> almost everywhere for
     <math|\<zeta\>> if and only if <math|T<rsub|l,I><around|(|v|)>\<to\>0>
     for every compact interval <math|I\<subset\>J> with rational endpoints.
   </lemma>
@@ -3590,7 +3604,7 @@
 
     Use the squared norm summing over all <math|y\<in\>l*\<bbb-Z\>> and
     integrating in <math|s\<in\><around|[|1,2|]>> and <math|F> under
-    <math|\<gamma\>>. In this norm, for every <math|u\<in\>\<cal-H\>>,
+    <math|\<gamma\>>. In this norm, for every <math|u\<in\>\<cal-V\>>,
 
     <\equation>
       <around|\<langle\>|u<rsub|->,L<rprime|'><rsub|l,y,s>|\<rangle\>><rsub|F>-<around*|(|<around|\<langle\>|u,L<rprime|'><rsub|l,y,s>|\<rangle\>><rsub|F>|)><rsub|<space|-0.17em>->\<longrightarrow\>0.<label|eq:moveSign>
@@ -3655,7 +3669,7 @@
     spatial coordinate is needed.
 
     <paragraph|Positive sums of local forecasts>On <math|<around|[|a,b|]>>
-    take the closed convex cone in <math|L<rsup|2><around|(|<around|[|a,b|]>,\<cal-H\>|)>>
+    take the closed convex cone in <math|L<rsup|2><around|(|<around|[|a,b|]>,\<cal-V\>|)>>
     generated by the rows
 
     <\equation*>
@@ -3890,7 +3904,7 @@
     test by approximation together with its first derivative. Freeze
     <math|a<rsub|v>> on successive time steps and telescope. The stochastic
     terms converge by the isometry and continuity of the rows in <math|v> in
-    <math|\<cal-H\>>. The time derivative terms converge in mean square by
+    <math|\<cal-V\>>. The time derivative terms converge in mean square by
     continuity into <math|L<rsup|2><around|(|\<gamma\>|)>> and mean square
     continuity of evaluation along <math|X> on this compact family.
 
@@ -4060,35 +4074,35 @@
     <associate|auto-44|<tuple|4|28>>
     <associate|auto-45|<tuple|5|28>>
     <associate|auto-46|<tuple|6|28>>
-    <associate|auto-47|<tuple|7|28>>
+    <associate|auto-47|<tuple|7|29>>
     <associate|auto-48|<tuple|12.1|29>>
     <associate|auto-49|<tuple|13|29>>
     <associate|auto-5|<tuple|2|3>>
     <associate|auto-50|<tuple|13.1|30>>
     <associate|auto-51|<tuple|13.2|31>>
-    <associate|auto-52|<tuple|13.3|31>>
+    <associate|auto-52|<tuple|13.3|32>>
     <associate|auto-53|<tuple|14|32>>
-    <associate|auto-54|<tuple|1|32>>
+    <associate|auto-54|<tuple|1|33>>
     <associate|auto-55|<tuple|2|33>>
     <associate|auto-56|<tuple|15|34>>
     <associate|auto-57|<tuple|15.1|34>>
-    <associate|auto-58|<tuple|15.2|34>>
-    <associate|auto-59|<tuple|15.3|35>>
+    <associate|auto-58|<tuple|15.2|35>>
+    <associate|auto-59|<tuple|15.3|36>>
     <associate|auto-6|<tuple|1.3|4>>
     <associate|auto-60|<tuple|16|37>>
-    <associate|auto-61|<tuple|17|38>>
+    <associate|auto-61|<tuple|17|39>>
     <associate|auto-62|<tuple|17.1|39>>
-    <associate|auto-63|<tuple|17.2|40>>
-    <associate|auto-64|<tuple|1|41>>
+    <associate|auto-63|<tuple|17.2|41>>
+    <associate|auto-64|<tuple|1|42>>
     <associate|auto-65|<tuple|2|42>>
-    <associate|auto-66|<tuple|18|42>>
+    <associate|auto-66|<tuple|18|43>>
     <associate|auto-67|<tuple|3|43>>
-    <associate|auto-68|<tuple|4|43>>
-    <associate|auto-69|<tuple|5|43>>
+    <associate|auto-68|<tuple|4|44>>
+    <associate|auto-69|<tuple|5|44>>
     <associate|auto-7|<tuple|2|4>>
     <associate|auto-70|<tuple|6|44>>
-    <associate|auto-71|<tuple|7|44>>
-    <associate|auto-72|<tuple|8|44>>
+    <associate|auto-71|<tuple|7|45>>
+    <associate|auto-72|<tuple|8|45>>
     <associate|auto-73|<tuple|8|46>>
     <associate|auto-8|<tuple|2.1|4>>
     <associate|auto-9|<tuple|2.2|5>>
@@ -4110,14 +4124,14 @@
     <associate|eq:O|<tuple|11.4|26>>
     <associate|eq:OU|<tuple|4.1|9>>
     <associate|eq:Qlower|<tuple|15.7|36>>
-    <associate|eq:UI|<tuple|18.1|42>>
+    <associate|eq:UI|<tuple|18.1|43>>
     <associate|eq:Ycell|<tuple|6.2|14>>
     <associate|eq:Zext|<tuple|15.2|34>>
     <associate|eq:Zlower|<tuple|15.5|35>>
-    <associate|eq:Zupper|<tuple|15.4|34>>
+    <associate|eq:Zupper|<tuple|15.4|35>>
     <associate|eq:active|<tuple|7.1|17>>
-    <associate|eq:aggregate|<tuple|14.3|32>>
-    <associate|eq:avgGram|<tuple|17.4|39>>
+    <associate|eq:aggregate|<tuple|14.3|33>>
+    <associate|eq:avgGram|<tuple|17.4|40>>
     <associate|eq:barrier|<tuple|10.1|23>>
     <associate|eq:base|<tuple|6.1|14>>
     <associate|eq:bias|<tuple|4.4|10>>
@@ -4130,16 +4144,16 @@
     <associate|eq:continuity|<tuple|6.11|17>>
     <associate|eq:cost|<tuple|6.4|14>>
     <associate|eq:cscone|<tuple|17.9|41>>
-    <associate|eq:data|<tuple|17.1|38>>
+    <associate|eq:data|<tuple|17.1|39>>
     <associate|eq:dom|<tuple|6.9|17>>
     <associate|eq:equation|<tuple|1.6|3>>
     <associate|eq:es|<tuple|6.3|14>>
     <associate|eq:fil|<tuple|2.1|4>>
     <associate|eq:four|<tuple|3.5|8>>
     <associate|eq:frame|<tuple|16.2|37>>
-    <associate|eq:fullGram|<tuple|17.5|40>>
+    <associate|eq:fullGram|<tuple|17.5|41>>
     <associate|eq:gstate|<tuple|6.12|17>>
-    <associate|eq:heightpred|<tuple|13.3|29>>
+    <associate|eq:heightpred|<tuple|13.3|30>>
     <associate|eq:in1|<tuple|4.6|10>>
     <associate|eq:in2|<tuple|4.7|10>>
     <associate|eq:input|<tuple|3.3|7>>
@@ -4153,7 +4167,7 @@
     <associate|eq:lambdaMass|<tuple|13.8|30>>
     <associate|eq:lambdaStep|<tuple|13.7|30>>
     <associate|eq:linearG|<tuple|9.4|22>>
-    <associate|eq:linearQ|<tuple|18.3|42>>
+    <associate|eq:linearQ|<tuple|18.3|43>>
     <associate|eq:linearvol|<tuple|13.2|29>>
     <associate|eq:localTV|<tuple|14.2|32>>
     <associate|eq:localb|<tuple|7.2|18>>
@@ -4164,23 +4178,23 @@
     <associate|eq:lowerA|<tuple|15.3|34>>
     <associate|eq:matrix|<tuple|1.5|2>>
     <associate|eq:matrixU|<tuple|4.8|11>>
-    <associate|eq:meansGram|<tuple|17.3|39>>
+    <associate|eq:meansGram|<tuple|17.3|40>>
     <associate|eq:mix|<tuple|4.2|10>>
-    <associate|eq:moveSign|<tuple|17.10|41>>
+    <associate|eq:moveSign|<tuple|17.10|42>>
     <associate|eq:moved|<tuple|6.6|15>>
     <associate|eq:near|<tuple|3.1|7>>
-    <associate|eq:negative|<tuple|17.7|40>>
+    <associate|eq:negative|<tuple|17.7|41>>
     <associate|eq:norm|<tuple|8.1|19>>
     <associate|eq:normal|<tuple|16.1|37>>
     <associate|eq:obs|<tuple|11.6|26>>
     <associate|eq:overlap|<tuple|15.1|34>>
-    <associate|eq:overlapcell|<tuple|16.3|37>>
-    <associate|eq:overlaplim|<tuple|15.6|35>>
+    <associate|eq:overlapcell|<tuple|16.3|38>>
+    <associate|eq:overlaplim|<tuple|15.6|36>>
     <associate|eq:pairformula|<tuple|11.5|26>>
-    <associate|eq:pairrow|<tuple|17.6|40>>
+    <associate|eq:pairrow|<tuple|17.6|41>>
     <associate|eq:palm|<tuple|5.2|12>>
     <associate|eq:patch|<tuple|11.7|26>>
-    <associate|eq:pathGram|<tuple|18.2|42>>
+    <associate|eq:pathGram|<tuple|18.2|43>>
     <associate|eq:peak|<tuple|1.3|2>>
     <associate|eq:perp|<tuple|16.4|38>>
     <associate|eq:plusframe|<tuple|17.8|41>>
@@ -4194,7 +4208,7 @@
     <associate|eq:recoverF|<tuple|4.9|11>>
     <associate|eq:res|<tuple|1.4|2>>
     <associate|eq:resampled|<tuple|14.4|33>>
-    <associate|eq:rescale|<tuple|13.9|30>>
+    <associate|eq:rescale|<tuple|13.9|31>>
     <associate|eq:rho|<tuple|4.5|10>>
     <associate|eq:rowM|<tuple|13.5|30>>
     <associate|eq:scalar|<tuple|8.2|19>>
@@ -4205,16 +4219,16 @@
     <associate|eq:spatdom|<tuple|6.8|16>>
     <associate|eq:star|<tuple|4.3|10>>
     <associate|eq:stepM|<tuple|13.4|30>>
-    <associate|eq:sumrate|<tuple|18.5|43>>
+    <associate|eq:sumrate|<tuple|18.5|44>>
     <associate|eq:test|<tuple|8.3|19>>
     <associate|eq:tilt|<tuple|3.2|7>>
     <associate|eq:truncate|<tuple|15.8|36>>
     <associate|eq:tv|<tuple|2.4|5>>
-    <associate|eq:twoM|<tuple|13.11|31>>
+    <associate|eq:twoM|<tuple|13.11|32>>
     <associate|eq:twoScales|<tuple|15.10|36>>
     <associate|eq:uniform|<tuple|6.7|16>>
     <associate|eq:var|<tuple|1.1|1>>
-    <associate|eq:white|<tuple|12.1|27>>
+    <associate|eq:white|<tuple|12.1|28>>
     <associate|lem:barrier|<tuple|10.1|23>>
     <associate|lem:cellcost|<tuple|6.1|14>>
     <associate|lem:cone|<tuple|17.2|41>>
@@ -4225,8 +4239,8 @@
     <associate|lem:space|<tuple|2.1|5>>
     <associate|prop:active|<tuple|7.1|17>>
     <associate|prop:approx|<tuple|9.1|20>>
-    <associate|prop:linearobs|<tuple|13.2|31>>
-    <associate|prop:overlap|<tuple|15.1|35>>
+    <associate|prop:linearobs|<tuple|13.2|32>>
+    <associate|prop:overlap|<tuple|15.1|36>>
     <associate|prop:pair|<tuple|11.1|26>>
     <associate|prop:rank|<tuple|8.2|19>>
     <associate|prop:scalar|<tuple|8.1|19>>
@@ -4239,23 +4253,23 @@
     <associate|sec:integral|<tuple|11|24>>
     <associate|sec:intro|<tuple|1|1>>
     <associate|sec:linear|<tuple|13|29>>
-    <associate|sec:means|<tuple|17|38>>
+    <associate|sec:means|<tuple|17|39>>
     <associate|sec:measure|<tuple|5|11>>
     <associate|sec:overlap|<tuple|15|34>>
     <associate|sec:proj|<tuple|2|4>>
     <associate|sec:rank|<tuple|8|19>>
-    <associate|sec:second|<tuple|18|42>>
+    <associate|sec:second|<tuple|18|43>>
     <associate|sec:span|<tuple|16|37>>
     <associate|sec:two|<tuple|3|7>>
     <associate|sec:weight|<tuple|9|20>>
     <associate|sec:white|<tuple|12|27>>
-    <associate|thm:UI|<tuple|18.1|42>>
+    <associate|thm:UI|<tuple|18.1|43>>
     <associate|thm:clock|<tuple|1.1|2>>
     <associate|thm:frame|<tuple|16.1|37>>
     <associate|thm:linear|<tuple|13.1|29>>
     <associate|thm:means|<tuple|17.1|39>>
     <associate|thm:spatial|<tuple|1.2|2>>
-    <associate|thm:white|<tuple|12.1|27>>
+    <associate|thm:white|<tuple|12.1|28>>
   </collection>
 </references>
 
@@ -4355,6 +4369,8 @@
       J
 
       J
+
+      L
 
       J
 

@@ -660,9 +660,9 @@
   Its expected absolute second spatial moment is bounded uniformly in the
   times by the displacement estimate in that section. These facts
   give<nbsp><eqref|eq:response> by the chain rule before averaging the
-  auxiliary landscapes. The proof of (9.10) in<nbsp><cite|B> obtains the mass
-  estimate from positive lattice tangents. Here it holds directly on the
-  limiting history.
+  auxiliary landscapes. The proof of Theorem<nbsp>9.1 in<nbsp><cite|B>, just
+  after (9.10), obtains the mass estimate from positive lattice tangents.
+  Here it holds directly on the limiting history.
 
   <subsection|Readings of the path>
 
@@ -687,8 +687,10 @@
   They satisfy (9.1) and (9.15) of<nbsp><cite|B>. We will use
   <math|<big|sum><rsub|j>c<rsub|j><around|\<\|\|\>|\<psi\><rsub|j><rprime|'>|\<\|\|\>><rsub|1>\<less\>\<infty\>>
   and <math|<big|sum><rsub|j>c<rsub|j><rsup|2><around|\<\|\|\>|\<psi\><rsub|j><rsup|<around|(|k|)>>|\<\|\|\>><rsub|2><rsup|2>\<less\>\<infty\>>
-  for each <math|k>. At fixed <math|a\<gtr\>0> the endpoints
-  <math|\<xi\><rsub|j>=O<rsub|a><rsup|j>/<sqrt|a>=<sqrt|a>*L<rsub|j>+\<zeta\><rsub|j>>
+  for each <math|k>. At fixed <math|a\<gtr\>0> write
+  <math|\<cal-R\><rsub|a>=\<sigma\>*<around|(|O<rsub|a><rsup|j>:j\<geqslant\>1|)>>
+  for the field of endpoint readings. These endpoints, or equivalently
+  <math|\<xi\><rsub|j>=O<rsub|a><rsup|j>/<sqrt|a>=<sqrt|a>*L<rsub|j>+\<zeta\><rsub|j>>,
   suffice for conditioning path functions, since the independent Brownian
   bridges carry no further information. The <math|\<zeta\><rsub|j>> are
   independent standard normals. The ratios <math|O<rsub|a><rsup|j>/a> recover
@@ -736,16 +738,20 @@
     <around|\||A*<around|(|z,\<xi\>|)>|\|>\<leqslant\><around|(|1+<around|\||z|\|>|)><rsup|k>*A<rsub|0><around|(|\<xi\>|)>,<space|2em>A<rsub|0>\<geqslant\>0,<space|1em><around|\<\|\|\>|A<rsub|0><around|(|\<xi\>|)>|\<\|\|\>><rsub|2>\<leqslant\>1.<label|eq:dual>
   </equation>
 
-  Smooth bounded tests using finitely many channels suffice, with compact
-  truncations in velocity. Indeed first use the sign of <math|H> times the
-  weight and the <math|L<rsup|2>> dual factor of its weighted integral.
-  Truncate that factor and the velocity interval. Approximate the bounded
-  sign by bounded finite-coordinate functions, then by smooth functions of
-  the same bound in the finite measure with density
-  <math|<around|(|1+<around|\||z|\|>|)><rsup|k><around|\||H|\|>>. Approximate
-  the nonnegative factor in <math|L<rsup|2>> and normalise. The same duality
-  with no velocity variable tests ordinary <math|L<rsup|2>>. We use it first
-  on integrable finite-cutoff functions and then by completeness.
+  Smooth compactly supported tests in velocity and finitely many reading
+  coordinates suffice. Indeed, use the sign of <math|H> times the weight and
+  the <math|L<rsup|2>> dual factor of its weighted integral. Approximate the
+  nonnegative factor in <math|L<rsup|2>> by nonnegative smooth compact
+  cylinder functions and normalise. With that factor fixed, approximate the
+  sign by finite-coordinate functions, then by smooth compact ones of modulus
+  at most one, in the finite measure with density
+  <math|<around|(|1+<around|\||z|\|>|)><rsup|k><around|\||H|\|>A<rsub|0>>.
+  This uses truncation and ordinary finite-dimensional approximation. The
+  weight itself can be approximated from below by smooth positive functions,
+  using <math|<sqrt|z<rsup|2>+\<delta\><rsup|2>>-\<delta\>> in place of
+  <math|<around|\||z|\|>>. The same duality without velocity tests ordinary
+  <math|L<rsup|2>>. We use it first at finite cutoff and then by
+  completeness.
 
   <subsection|A conditional integration by parts bound>
 
@@ -756,16 +762,25 @@
   <\lemma>
     <label|lem:score>Write <math|w=u<rsub|t>>, and allow one extra scalar
     <math|W=u<rsub|v><around|(|\<theta\>|)>> with
-    <math|0\<leqslant\>v\<leqslant\>T>. Let <math|p<rsub|y>> be smooth
-    compact height shifts indexed by <math|y> in a bounded interval <math|I>
-    with a common compact support, and put
+    <math|0\<leqslant\>v\<leqslant\>T>. Let <math|p<rsub|y>> be a measurable
+    family of smooth compact height shifts indexed by <math|y> in a bounded
+    interval <math|I>, with a common compact support and
+    <math|sup<rsub|y><around|\<\|\|\>|p<rsub|y><rprime|'>|\<\|\|\>><rsub|2>\<less\>\<infty\>>.
+    Put
 
     <\equation*>
       d=sup<rsub|z> <big|int><rsub|I><around|\||p<rsub|y><around|(|z|)>|\|>\<mathd\>y.
     </equation*>
 
-    Let <math|B<rsub|y>*<around|(|w,W,\<xi\>|)>> be smooth finite-coordinate
-    functions with
+    Let <math|B<rsub|y>*<around|(|w,W,\<xi\>|)>> be measurable in <math|y>
+    and <math|C<rsup|1>> in a fixed finite list of variables
+    <math|w<around|(|\<eta\><rsub|i,y>|)>>, <math|W> and
+    <math|\<xi\><rsub|j>>, with measurable kernels
+    <math|y\<mapsto\>\<eta\><rsub|i,y>> uniformly bounded in <math|L<rsup|2>>
+    for each <math|i>. Require <math|B<rsub|y>> and all its first partial
+    derivatives to be bounded by a polynomial in the absolute slope
+    coordinates, including <math|<around|\||W|\|>>, uniformly in <math|y> and
+    the reading variables. Assume also the common envelope
 
     <\equation*>
       <around|\||B<rsub|y>|\|>+<around|\||\<partial\><rsub|W>*B<rsub|y>|\|>\<leqslant\>H*<around|(|w,W|)>*A<rsub|0><around|(|\<xi\>|)>,<space|2em>H\<in\>L<rsup|2>,<space|1em><around|\<\|\|\>|A<rsub|0><around|(|\<xi\>|)>|\<\|\|\>><rsub|2>\<leqslant\>1.
@@ -783,11 +798,9 @@
       <space|2em>\<leqslant\>\<sigma\><rsup|2>*d<space|0.17em><around|\<\|\|\>|H|\<\|\|\>><rsub|2><around*|(|<around|\<\|\|\>|\<theta\><rprime|'>|\<\|\|\>><rsub|1>+<sqrt|a>*<big|sum><rsub|j>c<rsub|j><around|\<\|\|\>|\<psi\><rsub|j><rprime|'>|\<\|\|\>><rsub|1>|)>.<label|eq:score>
     </equation>
 
-    Omit the first term in parentheses when <math|W> is absent. It suffices
-    here to consider smooth dependence on <math|y>, polynomial growth in the
-    slope variables and bounded smooth reading tests. The envelopes <math|H>
-    used below are polynomials in absolute values of the coordinates and
-    suprema of smooth Gaussian fields on compact sets.
+    Omit the first term in parentheses when <math|W> is absent. The
+    polynomial bounds may depend on the cutoff and on the smooth reading
+    test. Only the displayed envelope enters the estimate.
   </lemma>
 
   <\proof>
@@ -814,13 +827,19 @@
 
     The same argument applies to <math|W>. Apply Cauchy\USchwarz to <math|H>
     and the square root of the conditional second moment. This
-    proves<nbsp><eqref|eq:score>. The integration by parts can be performed
-    by differentiating the Gaussian translation identity. For the direct
-    derivative take smooth finite-coordinate functions with polynomial
-    bounds, as in the applications. For the other derivatives the preceding
-    Lipschitz bound on each slope coordinate gives integrable difference
-    quotients by the one-time moments. The estimate only uses the norms of
-    the indicated envelopes.
+    proves<nbsp><eqref|eq:score>.
+
+    To justify the integration by parts, differentiate the Gaussian
+    translation identity at zero in direction <math|p<rsub|y><rprime|'>>.
+    Each explicit coordinate changes at rate at most
+    <math|<around|\<\|\|\>|p<rsub|y><rprime|'>|\<\|\|\>><rsub|2><around|\<\|\|\>|\<eta\><rsub|i,y>|\<\|\|\>><rsub|2>>.
+    For the path coordinates use the difference quotient bound
+    after<nbsp><eqref|eq:tangent> and <math|<around|\<\|\|\>|p<rsub|y>|\<\|\|\>><rsub|\<infty\>>\<leqslant\>C<around|\<\|\|\>|p<rsub|y><rprime|'>|\<\|\|\>><rsub|2>>
+    on the common support. The polynomial derivative bounds and the Gaussian
+    moments of each coordinate thus give an integrable majorant on
+    probability times <math|I> for shifts of size at most one. After the
+    cancellation, no bound on the direct derivative remains
+    in<nbsp><eqref|eq:score>.
   </proof>
 
   We will use repeatedly that for <math|0\<less\>s\<leqslant\>1> and a fixed
@@ -871,8 +890,28 @@
     <math|C<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>\<varepsilon\><rsup|-1/2>*<sqrt|log
     <around|(|2+1/\<varepsilon\>|)>>> by<nbsp><eqref|eq:sup>, Hölder and the
     Gaussian moments of <math|W>. The <math|W> derivative of the primitive of
-    <math|A> costs only its value at <math|W>. This proves all three claims,
-    initially for smooth <math|f>, then by bounded approximation.
+    <math|A> costs only its value at <math|W>. This proves all three claims
+    for smooth compact reading tests and smooth <math|g>. Bounded measurable
+    <math|f> is allowed throughout.
+
+    To pass to general tests, fix both radii and put
+    <math|D=J<rsub|\<varepsilon\>><around|(|f|)>-J<rsub|\<varepsilon\><rprime|'>><around|(|f|)>>.
+    By Gaussian moments and Hölder,
+
+    <\equation*>
+      <around*|\<\|\|\>|<big|int><around|(|1+<around|\||z|\|>|)><rsup|k><around|\||D*\<chi\><around|(|W,z|)>|\|>\<mathd\>z|\<\|\|\>><rsub|2>\<leqslant\>C<rsub|k><around|\<\|\|\>|<around|\||D|\|><around|(|1+<around|\||W|\|>|)><rsup|k+1>|\<\|\|\>><rsub|2>\<less\>\<infty\>.
+    </equation*>
+
+    Thus <math|H<around|(|z|)>=\<cal-E\><rsub|a>*<around|[|D*\<chi\><around|(|W,z|)>|]>>
+    has finite <math|<around|\<\|\|\>|H|\<\|\|\>><rsub|2,k>>. Pairing it with
+    <math|A> gives precisely the expectation in<nbsp><eqref|eq:leg>. By the
+    duality after<nbsp><eqref|eq:dual>, the bound on smooth tests controls
+    the full norm and hence every measurable test there. For the scalar
+    bounds use <math|\<cal-E\><rsub|a>*D> and
+    <math|\<cal-E\><rsub|a>*<around|[|D*g<around|(|W|)>|]>> in ordinary
+    <math|L<rsup|2>>. Mollifying <math|g> preserves common polynomial bounds
+    on <math|g,g<rprime|'>> and gives convergence of <math|D*g<around|(|W|)>>
+    in <math|L<rsup|2>> at fixed radii.
   </proof>
 
   Summing over halved radii gives the same order of error to the limit. In
@@ -1715,22 +1754,32 @@
 
   Here the dot indicates the single white state at which the current is
   computed. The scalar product is understood bilinearly when using complex
-  tests. For later use, replacing the limit by radius <math|\<varepsilon\>>
-  costs <math|C<rsub|B,L>*<sqrt|\<varepsilon\>*log
-  <around|(|2+1/\<varepsilon\>|)>>> uniformly in <math|s>. Indeed,
-  apply<nbsp><eqref|eq:ibpresp> to one changed leg as in
-  Lemma<nbsp><reference|lem:leg>. When the derivative hits <math|Y>,
-  integration of the primitive costs <math|C*\<varepsilon\>> times the
-  response mass. When it hits a coordinate in <math|\<partial\><rsub|i>*f>,
-  the same argument uses the deterministic measure
-  <math|-\<phi\><rsub|j><rprime|'><around|(|x|)>\<mathd\>x>. The unchanged
-  leg contributes <math|C*\<varepsilon\><rsup|-1/2>*<sqrt|log
-  <around|(|2+1/\<varepsilon\>|)>>> in every fixed moment. This proof also
-  works with uniform polynomial bounds on the first two derivatives of
-  <math|f>. Smooth approximation and truncation
-  justify<nbsp><eqref|eq:ibpresp> with these multipliers. The resulting limit
-  agrees with the pairing in (7.5) of<nbsp><cite|B> by its Section<nbsp>7.2
-  and comparison of the two smoothing profiles.
+  tests. Suppose <math|Y<rsub|s>> satisfies<nbsp><eqref|eq:tv> and
+  <math|M=sup<rsub|s><around|\<\|\|\>|Y<rsub|s>|\<\|\|\>><rsub|\<infty\>>\<less\>\<infty\>>.
+  Uniformly in <math|s>,
+
+  <\equation*>
+    <around*|\||\<cal-B\><around|(|Y<rsub|s>,B|)>-<around|\<langle\>|Y<rsub|s>,A<rsub|\<varepsilon\>>*B|\<rangle\>>|\|>\<leqslant\>C<rsub|B>*<around|(|L+M|)>*<sqrt|\<varepsilon\>*log
+    <around|(|2+1/\<varepsilon\>|)>>,<space|2em>0\<less\>\<varepsilon\>\<leqslant\>1.
+  </equation*>
+
+  Indeed, compare two radii within a factor two by changing one leg at a time
+  as in Lemma<nbsp><reference|lem:leg>. Apply<nbsp><eqref|eq:ibpresp> to the
+  changed leg. Differentiating the unchanged leg cancels the covariance
+  subtraction. The primitive integrated against the response of
+  <math|Y<rsub|s>> costs <math|C*\<varepsilon\>*L>. When the derivative hits
+  a coordinate in <math|\<partial\><rsub|i>*f>, the response is the
+  deterministic measure <math|-\<phi\><rsub|j><rprime|'><around|(|x|)>\<mathd\>x>
+  and the undifferentiated <math|Y<rsub|s>> costs <math|M>. The unchanged leg
+  contributes <math|C*\<varepsilon\><rsup|-1/2>*<sqrt|log
+  <around|(|2+1/\<varepsilon\>|)>>> in every fixed moment. Summing over
+  dyadic radii proves existence and the bound. The same proof works with
+  uniform polynomial bounds on the first two derivatives of <math|f>, by
+  smooth approximation and truncation in<nbsp><eqref|eq:ibpresp>. In the
+  applications <math|M> is bounded by the supremum norm of the probe being
+  conditioned. By Section<nbsp>7.2 of<nbsp><cite|B> and comparison of the two
+  smoothing profiles, the limit agrees with the pairing defined in (7.4) and
+  used in (7.5) there.
 
   Here is the direct comparison from Theorem<nbsp>9.1 of<nbsp><cite|C>. If
   <math|s\<mapsto\>Y<rsub|s>> is weakly continuous in
@@ -1878,7 +1927,9 @@
     of finite variation over all velocities locally in time and space. Then
     the candidate has the finite-dimensional laws of the stationary fixed
     point. In particular it has the Markov property in its coordinate
-    filtration. The signed measure in<nbsp><eqref|eq:kin> is unique.
+    filtration. The signed measure in<nbsp><eqref|eq:kin> is unique on
+    <math|<around|(|0,T|)>\<times\>\<bbb-R\>\<times\>\<bbb-R\>>, the domain
+    of the tests.
   </theorem>
 
   <\proof>
@@ -1957,10 +2008,15 @@
     and that <math|m<rsub|a,\<theta\>>> is given there
     by<nbsp><eqref|eq:formula> with the candidate's centred square. It
     suffices that these identities hold after smooth compact space-time and
-    off-zero velocity testing against bounded functions of finite reading
-    lists, with the limit in<nbsp><eqref|eq:formula> in these scalar
-    pairings. Then the path law is the stationary fixed point. Its
-    velocity-integrable defect is unique up to null sets. No information at
+    off-zero velocity testing against bounded functions of finite lists of
+    endpoint readings, with the limit in<nbsp><eqref|eq:formula> in these
+    scalar pairings. Then the path law is the stationary fixed point.
+
+    The observed defect is unique up to null sets among
+    <math|\<cal-R\><rsub|a>>-measurable densities integrable in probability
+    and over all velocities locally in <math|<around|(|t,x|)>\<in\><around|(|0,T|)>\<times\>\<bbb-R\>>.
+    For general densities with this integrability the scalar tests determine
+    their conditional expectation given <math|\<cal-R\><rsub|a>>. No value at
     <math|v=0> is prescribed.
   </theorem>
 
@@ -2122,9 +2178,21 @@
     is compactly supported and nonzero. Thus <math|h=0> by Fourier
     uniqueness. The tested path equation now holds for every compact smooth
     <math|\<phi\>>, and Theorem<nbsp>13.1 of<nbsp><cite|C> identifies the
-    law. Two velocity-integrable primitives agreeing after differentiation
-    away from zero agree as densities by the normalisation argument of
-    Section<nbsp><reference|sec:finite>.
+    law.
+
+    For two defects take the conditional expectation of their difference
+    given <math|\<cal-R\><rsub|a>>. After testing its velocity derivative
+    away from zero, the result pairs to zero with every bounded finite
+    reading test, hence vanishes almost surely by the monotone class theorem.
+    Use a countable dense family of smooth compact tests on an exhaustion of
+    the open domain. Local integrability and Fubini then give a zero velocity
+    derivative on both half-lines for almost every realisation and space-time
+    point. Both constants vanish by velocity integrability, as in
+    Section<nbsp><reference|sec:finite>. The defect
+    from<nbsp><eqref|eq:formula> is itself
+    <math|\<cal-R\><rsub|a>>-measurable by<nbsp><eqref|eq:read>. An
+    independent centred sign times a smooth compact density away from zero
+    can be added to a general defect without changing any scalar pairing.
   </render-proof>
 
   <subsection|Selection by one velocity moment>
@@ -9331,91 +9399,91 @@
     <associate|auto-1|<tuple|1|1>>
     <associate|auto-10|<tuple|3|6>>
     <associate|auto-100|<tuple|12.3|55>>
-    <associate|auto-101|<tuple|12.4|55>>
-    <associate|auto-102|<tuple|1|56>>
-    <associate|auto-103|<tuple|2|56>>
+    <associate|auto-101|<tuple|12.4|56>>
+    <associate|auto-102|<tuple|1|57>>
+    <associate|auto-103|<tuple|2|57>>
     <associate|auto-104|<tuple|3|57>>
-    <associate|auto-105|<tuple|4|57>>
-    <associate|auto-106|<tuple|5|57>>
-    <associate|auto-107|<tuple|12.5|58>>
-    <associate|auto-108|<tuple|12.6|59>>
+    <associate|auto-105|<tuple|4|58>>
+    <associate|auto-106|<tuple|5|58>>
+    <associate|auto-107|<tuple|12.5|59>>
+    <associate|auto-108|<tuple|12.6|60>>
     <associate|auto-109|<tuple|12.7|61>>
     <associate|auto-11|<tuple|4|6>>
-    <associate|auto-110|<tuple|12.8|61>>
+    <associate|auto-110|<tuple|12.8|62>>
     <associate|auto-111|<tuple|1|62>>
-    <associate|auto-112|<tuple|2|62>>
+    <associate|auto-112|<tuple|2|63>>
     <associate|auto-113|<tuple|3|63>>
-    <associate|auto-114|<tuple|4|63>>
+    <associate|auto-114|<tuple|4|64>>
     <associate|auto-115|<tuple|5|64>>
-    <associate|auto-116|<tuple|6|64>>
+    <associate|auto-116|<tuple|6|65>>
     <associate|auto-117|<tuple|12.9|65>>
     <associate|auto-118|<tuple|1|66>>
     <associate|auto-119|<tuple|12.10|66>>
     <associate|auto-12|<tuple|5|6>>
     <associate|auto-120|<tuple|1|67>>
-    <associate|auto-121|<tuple|2|67>>
-    <associate|auto-122|<tuple|3|67>>
-    <associate|auto-123|<tuple|4|68>>
+    <associate|auto-121|<tuple|2|68>>
+    <associate|auto-122|<tuple|3|68>>
+    <associate|auto-123|<tuple|4|69>>
     <associate|auto-124|<tuple|5|69>>
-    <associate|auto-125|<tuple|6|69>>
+    <associate|auto-125|<tuple|6|70>>
     <associate|auto-126|<tuple|13|70>>
-    <associate|auto-127|<tuple|13.1|70>>
-    <associate|auto-128|<tuple|13.2|71>>
-    <associate|auto-129|<tuple|13.3|72>>
+    <associate|auto-127|<tuple|13.1|71>>
+    <associate|auto-128|<tuple|13.2|72>>
+    <associate|auto-129|<tuple|13.3|73>>
     <associate|auto-13|<tuple|6|7>>
-    <associate|auto-130|<tuple|13.4|73>>
-    <associate|auto-131|<tuple|1|74>>
+    <associate|auto-130|<tuple|13.4|74>>
+    <associate|auto-131|<tuple|1|75>>
     <associate|auto-132|<tuple|13.5|75>>
     <associate|auto-133|<tuple|13.6|76>>
-    <associate|auto-134|<tuple|1|76>>
+    <associate|auto-134|<tuple|1|77>>
     <associate|auto-135|<tuple|2|77>>
-    <associate|auto-136|<tuple|3|77>>
+    <associate|auto-136|<tuple|3|78>>
     <associate|auto-137|<tuple|4|78>>
-    <associate|auto-138|<tuple|5|78>>
+    <associate|auto-138|<tuple|5|79>>
     <associate|auto-139|<tuple|13.7|79>>
     <associate|auto-14|<tuple|7|7>>
     <associate|auto-140|<tuple|1|80>>
-    <associate|auto-141|<tuple|14|80>>
+    <associate|auto-141|<tuple|14|81>>
     <associate|auto-142|<tuple|14.1|81>>
     <associate|auto-143|<tuple|14.2|82>>
     <associate|auto-144|<tuple|14.3|83>>
-    <associate|auto-145|<tuple|14.4|83>>
-    <associate|auto-146|<tuple|15|85>>
-    <associate|auto-147|<tuple|15.1|85>>
+    <associate|auto-145|<tuple|14.4|84>>
+    <associate|auto-146|<tuple|15|86>>
+    <associate|auto-147|<tuple|15.1|86>>
     <associate|auto-148|<tuple|15.2|86>>
     <associate|auto-149|<tuple|15.3|87>>
     <associate|auto-15|<tuple|2|7>>
-    <associate|auto-150|<tuple|1|87>>
-    <associate|auto-151|<tuple|2|87>>
+    <associate|auto-150|<tuple|1|88>>
+    <associate|auto-151|<tuple|2|88>>
     <associate|auto-152|<tuple|3|88>>
-    <associate|auto-153|<tuple|4|88>>
+    <associate|auto-153|<tuple|4|89>>
     <associate|auto-154|<tuple|15.4|89>>
-    <associate|auto-155|<tuple|16|90>>
+    <associate|auto-155|<tuple|16|91>>
     <associate|auto-156|<tuple|16.1|91>>
     <associate|auto-157|<tuple|16.2|92>>
-    <associate|auto-158|<tuple|1|92>>
-    <associate|auto-159|<tuple|2|92>>
+    <associate|auto-158|<tuple|1|93>>
+    <associate|auto-159|<tuple|2|93>>
     <associate|auto-16|<tuple|2.1|7>>
-    <associate|auto-160|<tuple|3|93>>
-    <associate|auto-161|<tuple|16.3|93>>
+    <associate|auto-160|<tuple|3|94>>
+    <associate|auto-161|<tuple|16.3|94>>
     <associate|auto-162|<tuple|1|94>>
-    <associate|auto-163|<tuple|2|94>>
-    <associate|auto-164|<tuple|3|95>>
-    <associate|auto-165|<tuple|16.4|95>>
+    <associate|auto-163|<tuple|2|95>>
+    <associate|auto-164|<tuple|3|96>>
+    <associate|auto-165|<tuple|16.4|96>>
     <associate|auto-166|<tuple|1|96>>
-    <associate|auto-167|<tuple|2|96>>
-    <associate|auto-168|<tuple|3|97>>
-    <associate|auto-169|<tuple|17|97>>
+    <associate|auto-167|<tuple|2|97>>
+    <associate|auto-168|<tuple|3|98>>
+    <associate|auto-169|<tuple|17|98>>
     <associate|auto-17|<tuple|1|7>>
-    <associate|auto-170|<tuple|17.1|98>>
-    <associate|auto-171|<tuple|17.2|99>>
-    <associate|auto-172|<tuple|17.3|100>>
-    <associate|auto-173|<tuple|17.4|100>>
-    <associate|auto-174|<tuple|18|102>>
-    <associate|auto-175|<tuple|1|102>>
-    <associate|auto-176|<tuple|2|102>>
-    <associate|auto-177|<tuple|3|102>>
-    <associate|auto-178|<tuple|3|103>>
+    <associate|auto-170|<tuple|17.1|99>>
+    <associate|auto-171|<tuple|17.2|100>>
+    <associate|auto-172|<tuple|17.3|101>>
+    <associate|auto-173|<tuple|17.4|101>>
+    <associate|auto-174|<tuple|18|103>>
+    <associate|auto-175|<tuple|1|103>>
+    <associate|auto-176|<tuple|2|103>>
+    <associate|auto-177|<tuple|3|103>>
+    <associate|auto-178|<tuple|3|104>>
     <associate|auto-18|<tuple|2|8>>
     <associate|auto-19|<tuple|3|8>>
     <associate|auto-2|<tuple|1.1|2>>
@@ -9424,14 +9492,14 @@
     <associate|auto-22|<tuple|2.3|9>>
     <associate|auto-23|<tuple|3|11>>
     <associate|auto-24|<tuple|3.1|12>>
-    <associate|auto-25|<tuple|3.2|12>>
+    <associate|auto-25|<tuple|3.2|13>>
     <associate|auto-26|<tuple|1|13>>
     <associate|auto-27|<tuple|2|13>>
-    <associate|auto-28|<tuple|4|13>>
+    <associate|auto-28|<tuple|4|14>>
     <associate|auto-29|<tuple|4.1|14>>
     <associate|auto-3|<tuple|1|2>>
     <associate|auto-30|<tuple|4.2|15>>
-    <associate|auto-31|<tuple|4.3|15>>
+    <associate|auto-31|<tuple|4.3|16>>
     <associate|auto-32|<tuple|5|16>>
     <associate|auto-33|<tuple|5.1|16>>
     <associate|auto-34|<tuple|5.2|17>>
@@ -9444,49 +9512,49 @@
     <associate|auto-40|<tuple|1|22>>
     <associate|auto-41|<tuple|2|22>>
     <associate|auto-42|<tuple|6.4|22>>
-    <associate|auto-43|<tuple|6.5|24>>
+    <associate|auto-43|<tuple|6.5|25>>
     <associate|auto-44|<tuple|1|25>>
     <associate|auto-45|<tuple|2|25>>
-    <associate|auto-46|<tuple|3|25>>
+    <associate|auto-46|<tuple|3|26>>
     <associate|auto-47|<tuple|6.6|26>>
-    <associate|auto-48|<tuple|7|26>>
+    <associate|auto-48|<tuple|7|27>>
     <associate|auto-49|<tuple|7.1|27>>
     <associate|auto-5|<tuple|1|3>>
     <associate|auto-50|<tuple|7.2|28>>
     <associate|auto-51|<tuple|1|29>>
     <associate|auto-52|<tuple|7.3|29>>
     <associate|auto-53|<tuple|8|30>>
-    <associate|auto-54|<tuple|8.1|30>>
+    <associate|auto-54|<tuple|8.1|31>>
     <associate|auto-55|<tuple|1|31>>
-    <associate|auto-56|<tuple|2|31>>
+    <associate|auto-56|<tuple|2|32>>
     <associate|auto-57|<tuple|3|32>>
     <associate|auto-58|<tuple|4|32>>
     <associate|auto-59|<tuple|5|32>>
     <associate|auto-6|<tuple|1.3|4>>
     <associate|auto-60|<tuple|6|32>>
-    <associate|auto-61|<tuple|8.2|32>>
+    <associate|auto-61|<tuple|8.2|33>>
     <associate|auto-62|<tuple|8.3|33>>
     <associate|auto-63|<tuple|1|33>>
     <associate|auto-64|<tuple|2|34>>
     <associate|auto-65|<tuple|3|34>>
     <associate|auto-66|<tuple|8.4|34>>
     <associate|auto-67|<tuple|8.5|35>>
-    <associate|auto-68|<tuple|9|36>>
-    <associate|auto-69|<tuple|9.1|36>>
+    <associate|auto-68|<tuple|9|37>>
+    <associate|auto-69|<tuple|9.1|37>>
     <associate|auto-7|<tuple|1.4|5>>
     <associate|auto-70|<tuple|1|37>>
     <associate|auto-71|<tuple|2|37>>
     <associate|auto-72|<tuple|3|38>>
     <associate|auto-73|<tuple|9.2|38>>
     <associate|auto-74|<tuple|1|39>>
-    <associate|auto-75|<tuple|2|39>>
-    <associate|auto-76|<tuple|3|39>>
+    <associate|auto-75|<tuple|2|40>>
+    <associate|auto-76|<tuple|3|40>>
     <associate|auto-77|<tuple|4|40>>
     <associate|auto-78|<tuple|9.3|40>>
     <associate|auto-79|<tuple|1|41>>
     <associate|auto-8|<tuple|1|5>>
     <associate|auto-80|<tuple|2|42>>
-    <associate|auto-81|<tuple|3|42>>
+    <associate|auto-81|<tuple|3|43>>
     <associate|auto-82|<tuple|4|43>>
     <associate|auto-83|<tuple|10|43>>
     <associate|auto-84|<tuple|10.1|44>>
@@ -9496,38 +9564,38 @@
     <associate|auto-88|<tuple|4|46>>
     <associate|auto-89|<tuple|10.2|47>>
     <associate|auto-9|<tuple|2|5>>
-    <associate|auto-90|<tuple|1|47>>
+    <associate|auto-90|<tuple|1|48>>
     <associate|auto-91|<tuple|2|48>>
     <associate|auto-92|<tuple|10.3|48>>
     <associate|auto-93|<tuple|11|49>>
-    <associate|auto-94|<tuple|11.1|49>>
-    <associate|auto-95|<tuple|11.2|50>>
-    <associate|auto-96|<tuple|1|51>>
+    <associate|auto-94|<tuple|11.1|50>>
+    <associate|auto-95|<tuple|11.2|51>>
+    <associate|auto-96|<tuple|1|52>>
     <associate|auto-97|<tuple|12|52>>
-    <associate|auto-98|<tuple|12.1|52>>
-    <associate|auto-99|<tuple|12.2|53>>
-    <associate|bib-A|<tuple|A|103>>
-    <associate|bib-B|<tuple|B|103>>
-    <associate|bib-C|<tuple|C|103>>
-    <associate|bib-DOV|<tuple|DOV|103>>
-    <associate|bib-DV|<tuple|DV|103>>
-    <associate|bib-DZ|<tuple|DZ|103>>
-    <associate|bib-F|<tuple|F|103>>
-    <associate|bib-GGH|<tuple|GGH|103>>
-    <associate|bib-HP|<tuple|HP|103>>
-    <associate|bib-J|<tuple|J|103>>
-    <associate|bib-L|<tuple|L|103>>
-    <associate|bib-LPT|<tuple|LPT|103>>
-    <associate|bib-M|<tuple|M|103>>
-    <associate|bib-N|<tuple|N|103>>
-    <associate|bib-R|<tuple|R|103>>
-    <associate|bib-S|<tuple|S|103>>
-    <associate|bib-SV|<tuple|SV|103>>
-    <associate|bib-W|<tuple|W|103>>
+    <associate|auto-98|<tuple|12.1|53>>
+    <associate|auto-99|<tuple|12.2|54>>
+    <associate|bib-A|<tuple|A|104>>
+    <associate|bib-B|<tuple|B|104>>
+    <associate|bib-C|<tuple|C|104>>
+    <associate|bib-DOV|<tuple|DOV|104>>
+    <associate|bib-DV|<tuple|DV|104>>
+    <associate|bib-DZ|<tuple|DZ|104>>
+    <associate|bib-F|<tuple|F|104>>
+    <associate|bib-GGH|<tuple|GGH|104>>
+    <associate|bib-HP|<tuple|HP|104>>
+    <associate|bib-J|<tuple|J|104>>
+    <associate|bib-L|<tuple|L|104>>
+    <associate|bib-LPT|<tuple|LPT|104>>
+    <associate|bib-M|<tuple|M|104>>
+    <associate|bib-N|<tuple|N|104>>
+    <associate|bib-R|<tuple|R|104>>
+    <associate|bib-S|<tuple|S|104>>
+    <associate|bib-SV|<tuple|SV|104>>
+    <associate|bib-W|<tuple|W|104>>
     <associate|cor:acmarkov|<tuple|15.3|90>>
     <associate|cor:barekin|<tuple|8.3|34>>
     <associate|cor:endogenous|<tuple|12.6|61>>
-    <associate|cor:extension|<tuple|14.6|84>>
+    <associate|cor:extension|<tuple|14.6|85>>
     <associate|cor:intrinsic|<tuple|8.4|35>>
     <associate|cor:markov|<tuple|13.6|79>>
     <associate|cor:massonly|<tuple|13.5|79>>
@@ -9539,103 +9607,103 @@
     <associate|eq:F|<tuple|1.5|4>>
     <associate|eq:G|<tuple|1.6|4>>
     <associate|eq:Gfull|<tuple|9.9|39>>
-    <associate|eq:M|<tuple|3.6|11>>
-    <associate|eq:N|<tuple|12.1|52>>
+    <associate|eq:M|<tuple|3.6|12>>
+    <associate|eq:N|<tuple|12.1|53>>
     <associate|eq:Ncut|<tuple|10.17|48>>
     <associate|eq:Nfinite|<tuple|9.11|40>>
-    <associate|eq:Nmeasure|<tuple|9.6|38>>
-    <associate|eq:Nreverse|<tuple|15.1|85>>
-    <associate|eq:Qheight|<tuple|9.5|38>>
-    <associate|eq:Qmeasure|<tuple|9.4|38>>
+    <associate|eq:Nmeasure|<tuple|9.6|39>>
+    <associate|eq:Nreverse|<tuple|15.1|86>>
+    <associate|eq:Qheight|<tuple|9.5|39>>
+    <associate|eq:Qmeasure|<tuple|9.4|39>>
     <associate|eq:T|<tuple|5.1|16>>
-    <associate|eq:Tp|<tuple|5.2|16>>
+    <associate|eq:Tp|<tuple|5.2|17>>
     <associate|eq:Vhigh|<tuple|9.3|37>>
     <associate|eq:action|<tuple|12.14|59>>
-    <associate|eq:actual|<tuple|10.1|43>>
+    <associate|eq:actual|<tuple|10.1|44>>
     <associate|eq:allmoments|<tuple|13.9|76>>
-    <associate|eq:amps|<tuple|17.2|98>>
+    <associate|eq:amps|<tuple|17.2|99>>
     <associate|eq:band|<tuple|9.12|40>>
-    <associate|eq:bandchange|<tuple|12.29|68>>
-    <associate|eq:bandcost|<tuple|12.28|67>>
+    <associate|eq:bandchange|<tuple|12.29|69>>
+    <associate|eq:bandcost|<tuple|12.28|68>>
     <associate|eq:bandtest|<tuple|12.27|67>>
     <associate|eq:bandtime|<tuple|12.30|69>>
     <associate|eq:bare|<tuple|2.7|9>>
-    <associate|eq:basisread|<tuple|17.1|98>>
-    <associate|eq:bigcost|<tuple|16.8|94>>
-    <associate|eq:bit|<tuple|16.10|95>>
-    <associate|eq:bitpair|<tuple|16.11|96>>
+    <associate|eq:basisread|<tuple|17.1|99>>
+    <associate|eq:bigcost|<tuple|16.8|95>>
+    <associate|eq:bit|<tuple|16.10|96>>
+    <associate|eq:bitpair|<tuple|16.11|97>>
     <associate|eq:blocks|<tuple|13.12|77>>
-    <associate|eq:blockstat|<tuple|11.5|50>>
+    <associate|eq:blockstat|<tuple|11.5|51>>
     <associate|eq:boundary|<tuple|3.3|11>>
-    <associate|eq:brackets|<tuple|7.9|29>>
-    <associate|eq:bridgefeature|<tuple|13.1|70>>
+    <associate|eq:brackets|<tuple|7.9|30>>
+    <associate|eq:bridgefeature|<tuple|13.1|71>>
     <associate|eq:bspec|<tuple|9.15|42>>
     <associate|eq:calibrate|<tuple|12.16|61>>
     <associate|eq:call|<tuple|3.1|11>>
-    <associate|eq:candidateh|<tuple|12.5|55>>
-    <associate|eq:candidateinc|<tuple|12.6|55>>
+    <associate|eq:candidateh|<tuple|12.5|56>>
+    <associate|eq:candidateinc|<tuple|12.6|56>>
     <associate|eq:chain|<tuple|3.8|12>>
     <associate|eq:classical|<tuple|1.1|1>>
-    <associate|eq:cltsum|<tuple|7.4|27>>
-    <associate|eq:coef|<tuple|4.1|13>>
-    <associate|eq:comm|<tuple|5.3|16>>
+    <associate|eq:cltsum|<tuple|7.4|28>>
+    <associate|eq:coef|<tuple|4.1|14>>
+    <associate|eq:comm|<tuple|5.3|17>>
     <associate|eq:common|<tuple|14.3|84>>
     <associate|eq:compare|<tuple|6.5|20>>
     <associate|eq:correct|<tuple|10.2|44>>
-    <associate|eq:countbad|<tuple|16.4|92>>
-    <associate|eq:covinc|<tuple|7.7|28>>
-    <associate|eq:cross|<tuple|8.2|30>>
-    <associate|eq:cubic|<tuple|6.14|24>>
+    <associate|eq:countbad|<tuple|16.4|93>>
+    <associate|eq:covinc|<tuple|7.7|29>>
+    <associate|eq:cross|<tuple|8.2|31>>
+    <associate|eq:cubic|<tuple|6.14|25>>
     <associate|eq:cubrem|<tuple|6.15|25>>
     <associate|eq:current|<tuple|2.6|9>>
     <associate|eq:dN|<tuple|9.7|39>>
     <associate|eq:dbound|<tuple|11.3|50>>
-    <associate|eq:decode|<tuple|8.9|34>>
-    <associate|eq:density|<tuple|5.6|17>>
+    <associate|eq:decode|<tuple|8.9|35>>
+    <associate|eq:density|<tuple|5.6|18>>
     <associate|eq:densityfactor|<tuple|15.7|90>>
-    <associate|eq:deriv|<tuple|4.7|14>>
+    <associate|eq:deriv|<tuple|4.7|15>>
     <associate|eq:detect|<tuple|5.7|19>>
     <associate|eq:diffC|<tuple|9.2|37>>
-    <associate|eq:diffread|<tuple|17.3|99>>
-    <associate|eq:diffs|<tuple|11.1|49>>
+    <associate|eq:diffread|<tuple|17.3|100>>
+    <associate|eq:diffs|<tuple|11.1|50>>
     <associate|eq:domination|<tuple|12.11|57>>
     <associate|eq:driven|<tuple|9.8|39>>
     <associate|eq:dual|<tuple|2.9|9>>
-    <associate|eq:eqfinite|<tuple|3.5|11>>
-    <associate|eq:exp|<tuple|4.2|13>>
-    <associate|eq:exterior|<tuple|6.3|19>>
-    <associate|eq:fbm|<tuple|7.2|26>>
-    <associate|eq:first|<tuple|11.2|49>>
-    <associate|eq:flowbound|<tuple|4.8|14>>
+    <associate|eq:eqfinite|<tuple|3.5|12>>
+    <associate|eq:exp|<tuple|4.2|14>>
+    <associate|eq:exterior|<tuple|6.3|20>>
+    <associate|eq:fbm|<tuple|7.2|27>>
+    <associate|eq:first|<tuple|11.2|50>>
+    <associate|eq:flowbound|<tuple|4.8|15>>
     <associate|eq:formula|<tuple|3.4|11>>
-    <associate|eq:forward|<tuple|17.8|101>>
+    <associate|eq:forward|<tuple|17.8|102>>
     <associate|eq:fourthsharp|<tuple|9.16|42>>
     <associate|eq:freq|<tuple|13.7|75>>
     <associate|eq:gen|<tuple|6.4|20>>
-    <associate|eq:gridexcess|<tuple|13.8|75>>
-    <associate|eq:gridmod|<tuple|13.5|73>>
-    <associate|eq:hchannel|<tuple|12.25|66>>
+    <associate|eq:gridexcess|<tuple|13.8|76>>
+    <associate|eq:gridmod|<tuple|13.5|74>>
+    <associate|eq:hchannel|<tuple|12.25|67>>
     <associate|eq:heat|<tuple|4.5|14>>
     <associate|eq:heights|<tuple|12.7|56>>
-    <associate|eq:hell|<tuple|16.1|90>>
-    <associate|eq:hellend|<tuple|16.9|95>>
-    <associate|eq:high|<tuple|10.6|44>>
+    <associate|eq:hell|<tuple|16.1|91>>
+    <associate|eq:hellend|<tuple|16.9|96>>
+    <associate|eq:high|<tuple|10.6|45>>
     <associate|eq:highheat|<tuple|10.7|45>>
     <associate|eq:highlog|<tuple|10.10|45>>
     <associate|eq:highpair|<tuple|10.9|45>>
     <associate|eq:highpower|<tuple|10.11|46>>
     <associate|eq:ibpresp|<tuple|2.2|8>>
-    <associate|eq:innov|<tuple|17.5|99>>
+    <associate|eq:innov|<tuple|17.5|100>>
     <associate|eq:introN|<tuple|1.3|3>>
     <associate|eq:introfinite|<tuple|1.2|2>>
     <associate|eq:introrule|<tuple|1.4|3>>
-    <associate|eq:invert|<tuple|6.7|20>>
+    <associate|eq:invert|<tuple|6.7|21>>
     <associate|eq:kernel|<tuple|3.2|11>>
     <associate|eq:kin|<tuple|1.12|4>>
-    <associate|eq:kresponse|<tuple|7.6|28>>
-    <associate|eq:landscape|<tuple|12.3|53>>
+    <associate|eq:kresponse|<tuple|7.6|29>>
+    <associate|eq:landscape|<tuple|12.3|54>>
     <associate|eq:leg|<tuple|2.12|10>>
-    <associate|eq:liftcut|<tuple|10.18|48>>
+    <associate|eq:liftcut|<tuple|10.18|49>>
     <associate|eq:lifted|<tuple|9.10|39>>
     <associate|eq:limitdefect|<tuple|1.11|4>>
     <associate|eq:limsup|<tuple|7.8|29>>
@@ -9644,27 +9712,27 @@
     <associate|eq:lip|<tuple|6.1|19>>
     <associate|eq:localfields|<tuple|14.1|82>>
     <associate|eq:logaverage|<tuple|10.3|44>>
-    <associate|eq:logcov|<tuple|10.15|47>>
-    <associate|eq:logstate|<tuple|11.7|51>>
+    <associate|eq:logcov|<tuple|10.15|48>>
+    <associate|eq:logstate|<tuple|11.7|52>>
     <associate|eq:moments|<tuple|1.7|4>>
-    <associate|eq:nojump|<tuple|16.2|90>>
-    <associate|eq:nondeg|<tuple|17.6|100>>
+    <associate|eq:nojump|<tuple|16.2|91>>
+    <associate|eq:nondeg|<tuple|17.6|101>>
     <associate|eq:obstruction2|<tuple|10.16|48>>
     <associate|eq:offzero|<tuple|6.9|22>>
     <associate|eq:once|<tuple|6.8|22>>
-    <associate|eq:only|<tuple|6.13|23>>
-    <associate|eq:oppcov|<tuple|15.4|87>>
+    <associate|eq:only|<tuple|6.13|24>>
+    <associate|eq:oppcov|<tuple|15.4|88>>
     <associate|eq:opposite|<tuple|15.2|86>>
     <associate|eq:oppstep|<tuple|15.3|87>>
     <associate|eq:pair|<tuple|1.10|4>>
     <associate|eq:parity|<tuple|13.3|72>>
     <associate|eq:pathorder|<tuple|14.2|84>>
-    <associate|eq:physinnov|<tuple|12.2|52>>
-    <associate|eq:posterior|<tuple|17.7|100>>
-    <associate|eq:postsignal|<tuple|17.4|99>>
-    <associate|eq:powervar|<tuple|7.10|29>>
+    <associate|eq:physinnov|<tuple|12.2|53>>
+    <associate|eq:posterior|<tuple|17.7|101>>
+    <associate|eq:postsignal|<tuple|17.4|100>>
+    <associate|eq:powervar|<tuple|7.10|30>>
     <associate|eq:prim|<tuple|5.4|17>>
-    <associate|eq:projectM|<tuple|3.7|11>>
+    <associate|eq:projectM|<tuple|3.7|12>>
     <associate|eq:quasibounds|<tuple|16.7|94>>
     <associate|eq:rank|<tuple|4.4|14>>
     <associate|eq:rank3|<tuple|10.4|44>>
@@ -9682,24 +9750,24 @@
     <associate|eq:scaledclt|<tuple|7.5|28>>
     <associate|eq:score|<tuple|2.10|10>>
     <associate|eq:selchain|<tuple|6.6|20>>
-    <associate|eq:separation|<tuple|13.4|72>>
-    <associate|eq:shiftmean|<tuple|12.10|56>>
-    <associate|eq:shortopp|<tuple|15.5|87>>
+    <associate|eq:separation|<tuple|13.4|73>>
+    <associate|eq:shiftmean|<tuple|12.10|57>>
+    <associate|eq:shortopp|<tuple|15.5|88>>
     <associate|eq:signal|<tuple|13.11|77>>
-    <associate|eq:signal2|<tuple|13.13|77>>
-    <associate|eq:singlesign|<tuple|12.18|61>>
-    <associate|eq:slopecut|<tuple|10.19|48>>
-    <associate|eq:soft|<tuple|12.17|61>>
-    <associate|eq:softbound|<tuple|12.19|62>>
-    <associate|eq:softforecast|<tuple|12.23|64>>
+    <associate|eq:signal2|<tuple|13.13|78>>
+    <associate|eq:singlesign|<tuple|12.18|62>>
+    <associate|eq:slopecut|<tuple|10.19|49>>
+    <associate|eq:soft|<tuple|12.17|62>>
+    <associate|eq:softbound|<tuple|12.19|63>>
+    <associate|eq:softforecast|<tuple|12.23|65>>
     <associate|eq:softmeasure|<tuple|12.20|63>>
     <associate|eq:softmod|<tuple|12.21|63>>
     <associate|eq:softsquare|<tuple|12.22|64>>
-    <associate|eq:spectrum|<tuple|9.14|41>>
+    <associate|eq:spectrum|<tuple|9.14|42>>
     <associate|eq:spmix|<tuple|7.3|27>>
     <associate|eq:squaresmart|<tuple|15.6|89>>
     <associate|eq:stoch|<tuple|9.1|37>>
-    <associate|eq:stopped|<tuple|16.5|92>>
+    <associate|eq:stopped|<tuple|16.5|93>>
     <associate|eq:storder|<tuple|12.8|56>>
     <associate|eq:stream|<tuple|10.14|47>>
     <associate|eq:strip|<tuple|12.4|54>>
@@ -9708,12 +9776,12 @@
     <associate|eq:sumcross|<tuple|11.6|51>>
     <associate|eq:sup|<tuple|2.11|10>>
     <associate|eq:tangent|<tuple|2.4|8>>
-    <associate|eq:tangentlimit|<tuple|7.1|26>>
+    <associate|eq:tangentlimit|<tuple|7.1|27>>
     <associate|eq:terminal|<tuple|3.10|13>>
-    <associate|eq:terminalm|<tuple|8.6|32>>
+    <associate|eq:terminalm|<tuple|8.6|33>>
     <associate|eq:tested|<tuple|4.3|14>>
     <associate|eq:testnorm|<tuple|6.11|23>>
-    <associate|eq:tiltderiv|<tuple|11.4|50>>
+    <associate|eq:tiltderiv|<tuple|11.4|51>>
     <associate|eq:timebound|<tuple|2.1|7>>
     <associate|eq:timecov|<tuple|9.13|41>>
     <associate|eq:timeleg|<tuple|3.9|12>>
@@ -9721,99 +9789,99 @@
     <associate|eq:transfer|<tuple|13.6|74>>
     <associate|eq:translate|<tuple|4.9|15>>
     <associate|eq:tv|<tuple|6.2|19>>
-    <associate|eq:two|<tuple|8.1|30>>
+    <associate|eq:two|<tuple|8.1|31>>
     <associate|eq:twoterms|<tuple|6.12|23>>
-    <associate|eq:ujump|<tuple|16.6|93>>
+    <associate|eq:ujump|<tuple|16.6|94>>
     <associate|eq:unbiased|<tuple|12.13|59>>
     <associate|eq:uncond|<tuple|8.8|34>>
     <associate|eq:unused|<tuple|13.2|71>>
-    <associate|eq:velocitytrace|<tuple|6.10|22>>
-    <associate|eq:weaklift|<tuple|12.26|66>>
+    <associate|eq:velocitytrace|<tuple|6.10|23>>
+    <associate|eq:weaklift|<tuple|12.26|67>>
     <associate|eq:weakone|<tuple|12.24|65>>
     <associate|eq:wedgeprobe|<tuple|12.15|60>>
-    <associate|eq:wrongfamily|<tuple|13.10|76>>
+    <associate|eq:wrongfamily|<tuple|13.10|77>>
     <associate|eq:young|<tuple|8.7|33>>
     <associate|lem:chain|<tuple|3.2|12>>
     <associate|lem:contain|<tuple|16.3|92>>
     <associate|lem:dispfourier|<tuple|9.4|41>>
     <associate|lem:free|<tuple|13.2|71>>
-    <associate|lem:high|<tuple|10.2|44>>
+    <associate|lem:high|<tuple|10.2|45>>
     <associate|lem:history|<tuple|6.2|21>>
     <associate|lem:leg|<tuple|2.2|10>>
     <associate|lem:localac|<tuple|14.1|81>>
     <associate|lem:oppstep|<tuple|15.2|87>>
     <associate|lem:score|<tuple|2.1|9>>
-    <associate|lem:spclt|<tuple|7.3|27>>
+    <associate|lem:spclt|<tuple|7.3|28>>
     <associate|lem:spmix|<tuple|7.2|27>>
-    <associate|lem:tilt|<tuple|11.2|49>>
+    <associate|lem:tilt|<tuple|11.2|50>>
     <associate|lem:transfer|<tuple|13.3|74>>
     <associate|lem:translate|<tuple|4.2|15>>
-    <associate|lem:velocitytrace|<tuple|6.5|22>>
-    <associate|lem:weakhell|<tuple|16.2|91>>
+    <associate|lem:velocitytrace|<tuple|6.5|23>>
+    <associate|lem:weakhell|<tuple|16.2|92>>
     <associate|lem:zero|<tuple|5.2|18>>
-    <associate|prop:amps|<tuple|17.1|98>>
-    <associate|prop:brackets|<tuple|7.5|29>>
-    <associate|prop:complete|<tuple|12.1|52>>
-    <associate|prop:exp|<tuple|4.1|13>>
-    <associate|prop:liftr|<tuple|10.3|48>>
-    <associate|prop:nonstat|<tuple|14.2|81>>
-    <associate|prop:sign|<tuple|5.3|18>>
+    <associate|prop:amps|<tuple|17.1|99>>
+    <associate|prop:brackets|<tuple|7.5|30>>
+    <associate|prop:complete|<tuple|12.1|53>>
+    <associate|prop:exp|<tuple|4.1|14>>
+    <associate|prop:liftr|<tuple|10.3|49>>
+    <associate|prop:nonstat|<tuple|14.2|82>>
+    <associate|prop:sign|<tuple|5.3|19>>
     <associate|prop:smooth|<tuple|5.1|17>>
-    <associate|sec:bits|<tuple|16.4|95>>
-    <associate|sec:both|<tuple|15|85>>
-    <associate|sec:calibration|<tuple|12.5|58>>
-    <associate|sec:common|<tuple|14.4|83>>
-    <associate|sec:expansion|<tuple|4|13>>
+    <associate|sec:bits|<tuple|16.4|96>>
+    <associate|sec:both|<tuple|15|86>>
+    <associate|sec:calibration|<tuple|12.5|59>>
+    <associate|sec:common|<tuple|14.4|84>>
+    <associate|sec:expansion|<tuple|4|14>>
     <associate|sec:finite|<tuple|3|11>>
-    <associate|sec:hellinger|<tuple|16|90>>
+    <associate|sec:hellinger|<tuple|16|91>>
     <associate|sec:initial|<tuple|11|49>>
     <associate|sec:inputs|<tuple|2|7>>
     <associate|sec:limit|<tuple|5|16>>
-    <associate|sec:local|<tuple|14|80>>
+    <associate|sec:local|<tuple|14|81>>
     <associate|sec:markovchange|<tuple|13.7|79>>
     <associate|sec:massalone|<tuple|13.6|76>>
-    <associate|sec:measures|<tuple|9|36>>
+    <associate|sec:measures|<tuple|9|37>>
     <associate|sec:noise|<tuple|12|52>>
     <associate|sec:nonunique|<tuple|13|70>>
     <associate|sec:obstruction|<tuple|8|30>>
-    <associate|sec:onesign|<tuple|12.8|61>>
-    <associate|sec:order|<tuple|12.4|55>>
+    <associate|sec:onesign|<tuple|12.8|62>>
+    <associate|sec:order|<tuple|12.4|56>>
     <associate|sec:overview|<tuple|1|1>>
     <associate|sec:physicalscale|<tuple|10|43>>
-    <associate|sec:precision|<tuple|17|97>>
-    <associate|sec:rough|<tuple|7|26>>
-    <associate|sec:scope|<tuple|18|102>>
+    <associate|sec:precision|<tuple|17|98>>
+    <associate|sec:rough|<tuple|7|27>>
+    <associate|sec:scope|<tuple|18|103>>
     <associate|sec:selection|<tuple|6|19>>
     <associate|sec:weaklift|<tuple|12.10|66>>
     <associate|sec:weakone|<tuple|12.9|65>>
     <associate|thm:actual|<tuple|10.1|44>>
-    <associate|thm:bits|<tuple|16.4|95>>
+    <associate|thm:bits|<tuple|16.4|96>>
     <associate|thm:calibrate|<tuple|12.4|59>>
-    <associate|thm:cubic|<tuple|6.6|24>>
+    <associate|thm:cubic|<tuple|6.6|25>>
     <associate|thm:energycriterion|<tuple|9.3|40>>
-    <associate|thm:field|<tuple|12.5|59>>
+    <associate|thm:field|<tuple|12.5|60>>
     <associate|thm:finite|<tuple|3.1|11>>
-    <associate|thm:flow|<tuple|14.5|83>>
-    <associate|thm:hell|<tuple|16.1|90>>
+    <associate|thm:flow|<tuple|14.5|84>>
+    <associate|thm:hell|<tuple|16.1|91>>
     <associate|thm:initial|<tuple|11.1|49>>
     <associate|thm:kin|<tuple|1.1|4>>
     <associate|thm:lifted|<tuple|9.2|39>>
     <associate|thm:local|<tuple|14.3|82>>
     <associate|thm:massonly|<tuple|13.4|76>>
     <associate|thm:noise|<tuple|12.2|54>>
-    <associate|thm:obstruction|<tuple|8.5|35>>
+    <associate|thm:obstruction|<tuple|8.5|36>>
     <associate|thm:one|<tuple|6.4|22>>
     <associate|thm:onesign|<tuple|12.7|62>>
     <associate|thm:opposite|<tuple|15.1|86>>
-    <associate|thm:order|<tuple|12.3|56>>
-    <associate|thm:precision|<tuple|17.2|99>>
-    <associate|thm:recover|<tuple|8.1|30>>
+    <associate|thm:order|<tuple|12.3|57>>
+    <associate|thm:precision|<tuple|17.2|100>>
+    <associate|thm:recover|<tuple|8.1|31>>
     <associate|thm:rough|<tuple|7.4|29>>
     <associate|thm:sel1|<tuple|6.1|20>>
-    <associate|thm:sel2|<tuple|6.3|21>>
+    <associate|thm:sel2|<tuple|6.3|22>>
     <associate|thm:splice|<tuple|13.1|70>>
     <associate|thm:stoch|<tuple|9.1|37>>
-    <associate|thm:tangent|<tuple|7.1|26>>
+    <associate|thm:tangent|<tuple|7.1|27>>
     <associate|thm:var|<tuple|8.2|33>>
     <associate|thm:weaklift|<tuple|12.9|67>>
   </collection>
