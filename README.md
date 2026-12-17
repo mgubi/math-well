@@ -37,3 +37,4 @@ English versions by Sheenagh Pugh, Kai Arste and Peter D. Hertz are collected [o
 | --- | --- | --- |
 | [polaron-brownian-control](polaron-brownian-control/) | The Coulomb polaron through Brownian control: infinite-volume law, strong-coupling limit, sharp effective mass | 23 October 2026 |
 | [kpz-fixed-point](kpz-fixed-point/) | The KPZ fixed point from stochastic Burgers observables, with an introduction and nine companion notes on its current, its noise and uniqueness | 17 December 2026 |
+| [quantum-wave](quantum-wave/) | The quantum wave equation on the circle via implicit midpoint steps, compactness and the lattice limit | 17 December 2026 |
