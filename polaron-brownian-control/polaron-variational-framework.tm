@@ -1,12 +1,8 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-  </hide-preamble>
-
   <doc-data|<doc-title|The Coulomb polaron through Brownian
   control>|<doc-subtitle|Infinite volume, the Pekar path-law limit, and
   effective mass>|<doc-date|23 October 2026 \U research draft>>
@@ -51,31 +47,31 @@
   before they are used in the mass arguments. Constants in the boundary
   estimates may depend on the fixed coupling.
 
-  <surround||<new-page>|<\table-of-contents|toc>
-    <with|par-left|3tab|Tools and scope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+  <\table-of-contents|toc>
+    <with|par-left|2tab|Tools and scope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-1>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|1<space|2spc>Model,
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Model,
     normalization, and the two limits> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-2><vspace|0.5fn>
+    <no-break><pageref|auto-2><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|2<space|2spc>Overview:
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>Overview:
     main results and proof ideas> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-3><vspace|0.5fn>
+    <no-break><pageref|auto-3><vspace|0.2fn>
 
     <with|par-left|1tab|2.1<space|2spc>The main results
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-4>>
 
-    <with|par-left|3tab|Infinite volume at fixed coupling
+    <with|par-left|2tab|Infinite volume at fixed coupling
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-5>>
 
-    <with|par-left|3tab|Strong coupling on fixed windows
+    <with|par-left|2tab|Strong coupling on fixed windows
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-6>>
 
-    <with|par-left|3tab|Diffusion and mass
+    <with|par-left|2tab|Diffusion and mass
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-7>>
 
@@ -95,9 +91,9 @@
     results <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-11>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|3<space|2spc>Previous
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Previous
     work and the role of this approach> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-12><vspace|0.5fn>
+    <no-break><pageref|auto-12><vspace|0.2fn>
 
     <with|par-left|1tab|3.1<space|2spc>Pekar energy, profile, and path
     measures <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -111,10 +107,10 @@
     known <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-15>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|4<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
     corrector and finite-volume variational bounds>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.5fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
 
     <with|par-left|1tab|4.1<space|2spc>A bounded-gradient resolvent
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -132,10 +128,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-20>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|5<space|2spc>Free
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Free
     energy and stationary increment laws>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.5fn>
+    <no-break><pageref|auto-21><vspace|0.2fn>
 
     <with|par-left|1tab|5.1<space|2spc>Existence and elementary bounds
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -153,9 +149,9 @@
     averages <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-25>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|6<space|2spc>Finite-horizon
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Finite-horizon
     cloud control and forgetting> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.5fn>
+    <no-break><pageref|auto-26><vspace|0.2fn>
 
     <with|par-left|1tab|6.1<space|2spc>Initial clouds, conditional values,
     and local control <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -165,10 +161,10 @@
     coupling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-28>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|7<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>The
     infinite-volume limit and its uniqueness>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29><vspace|0.5fn>
+    <no-break><pageref|auto-29><vspace|0.2fn>
 
     <with|par-left|1tab|7.1<space|2spc>Boundary stability and construction
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -178,10 +174,10 @@
     maximizer <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-31>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|8<space|2spc>Coulomb
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Coulomb
     characterization of the infinite-volume law>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-32><vspace|0.5fn>
+    <no-break><pageref|auto-32><vspace|0.2fn>
 
     <with|par-left|1tab|8.1<space|2spc>Conditional densities and moment
     bounds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -199,15 +195,15 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-36>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|9<space|2spc>Gaussian
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Gaussian
     domination and reflection positivity>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-37><vspace|0.5fn>
+    <no-break><pageref|auto-37><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|10<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>The
     Pekar variational problem and its diffusion>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-38><vspace|0.5fn>
+    <no-break><pageref|auto-38><vspace|0.2fn>
 
     <with|par-left|1tab|10.1<space|2spc>Coulomb energy and the variational
     target <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -217,10 +213,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-40>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|11<space|2spc>Kac
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Kac
     scaling and stationary cloud identities>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-41><vspace|0.5fn>
+    <no-break><pageref|auto-41><vspace|0.2fn>
 
     <with|par-left|1tab|11.1<space|2spc>Rescaled corrector bounds
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -234,28 +230,28 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-44>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|12<space|2spc>A
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>A
     spectral-gap-free estimate for a frozen Coulomb cloud>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-45><vspace|0.5fn>
+    <no-break><pageref|auto-45><vspace|0.2fn>
 
-    <with|par-left|3tab|1. A universal Kato estimate
+    <with|par-left|2tab|1. A universal Kato estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-46>>
 
-    <with|par-left|3tab|2. Short-time smoothing
+    <with|par-left|2tab|2. Short-time smoothing
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-47>>
 
-    <with|par-left|3tab|3. The only global spectral input
+    <with|par-left|2tab|3. The only global spectral input
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-48>>
 
-    <with|par-left|3tab|4. An elementary bound on potential level sets
+    <with|par-left|2tab|4. An elementary bound on potential level sets
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-49>>
 
-    <with|par-left|3tab|5. Duhamel splitting
+    <with|par-left|2tab|5. Duhamel splitting
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-50>>
 
@@ -271,10 +267,10 @@
     Kac cloud <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-53>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|13<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>The
     block identity and quantitative free-energy limit>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-54><vspace|0.5fn>
+    <no-break><pageref|auto-54><vspace|0.2fn>
 
     <with|par-left|1tab|13.1<space|2spc>Two explicit nonnegative deficits
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -288,9 +284,9 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-57>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|14<space|2spc>Strong-coupling
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Strong-coupling
     convergence of path laws> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-58><vspace|0.5fn>
+    <no-break><pageref|auto-58><vspace|0.2fn>
 
     <with|par-left|1tab|14.1<space|2spc>From the cloud deficit to a
     Pekar-shaped potential <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -316,10 +312,10 @@
     limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-64>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|15<space|2spc>Long-time
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Long-time
     diffusion and probabilistic effective mass>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-65><vspace|0.5fn>
+    <no-break><pageref|auto-65><vspace|0.2fn>
 
     <with|par-left|1tab|15.1<space|2spc>Uniform prediction bounds and a
     bounded corrector <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -333,9 +329,9 @@
     target <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-68>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|16<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>The
     sharp mass upper bound> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-69><vspace|0.5fn>
+    <no-break><pageref|auto-69><vspace|0.2fn>
 
     <with|par-left|1tab|16.1<space|2spc>Pekar increment densities
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -353,10 +349,10 @@
     sharp upper bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-73>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|17<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>The
     confinement input for the sharp lower bound>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-74><vspace|0.5fn>
+    <no-break><pageref|auto-74><vspace|0.2fn>
 
     <with|par-left|1tab|17.1<space|2spc>An exact positive Gaussian expansion
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -370,16 +366,16 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-77>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|18<space|2spc>The
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>The
     sharp lower coefficient and the mass formula>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-78><vspace|0.5fn>
+    <no-break><pageref|auto-78><vspace|0.2fn>
 
     <with|par-left|1tab|18.1<space|2spc>Polarization profiles and the
     two-sided cloud <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-79>>
 
-    <with|par-left|3tab|The translation metric
+    <with|par-left|2tab|The translation metric
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-80>>
 
@@ -395,37 +391,37 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-83>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|19<space|2spc>Conclusions
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Conclusions
     and open problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-84><vspace|0.5fn>
+    <no-break><pageref|auto-84><vspace|0.2fn>
 
-    <with|par-left|3tab|The mass conclusion is intrinsic to path space
+    <with|par-left|2tab|The mass conclusion is intrinsic to path space
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-85>>
 
-    <with|par-left|3tab|Questions beyond the main theorems
+    <with|par-left|2tab|Questions beyond the main theorems
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-86>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     A<space|2spc>Almost maximizers and path-space
     <with|mode|math|\<Gamma\>>-convergence>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-87><vspace|0.5fn>
+    <no-break><pageref|auto-87><vspace|0.2fn>
 
-    <with|par-left|3tab|Side result: variational reformulation
+    <with|par-left|2tab|Side result: variational reformulation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-88>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     B<space|2spc>The functional central limit theorem at fixed coupling>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-89><vspace|0.5fn>
+    <no-break><pageref|auto-89><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     C<space|2spc>Entropy costs and alternative mass formulations>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-90><vspace|0.5fn>
+    <no-break><pageref|auto-90><vspace|0.2fn>
 
     <with|par-left|1tab|C.1<space|2spc>Side result: a quadratic entropy-cost
     limit for the mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -435,14 +431,14 @@
     strong-coupling mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-92>>
 
-    <with|par-left|3tab|Consequence for the higher-order formulation
+    <with|par-left|2tab|Consequence for the higher-order formulation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-93>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     D<space|2spc>Further response identities and trial calculations>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-94><vspace|0.5fn>
+    <no-break><pageref|auto-94><vspace|0.2fn>
 
     <with|par-left|1tab|D.1<space|2spc>A finite-window diffusivity bound
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -452,7 +448,7 @@
     mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-96>>
 
-    <with|par-left|3tab|Side result within the mass analysis
+    <with|par-left|2tab|Side result within the mass analysis
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-97>>
 
@@ -472,10 +468,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-101>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     E<space|2spc>Variational currents and quartic mass order>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-102><vspace|0.5fn>
+    <no-break><pageref|auto-102><vspace|0.2fn>
 
     <with|par-left|1tab|E.1<space|2spc>The generating function of the
     Gaussian mixture <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -489,7 +485,7 @@
     bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-105>>
 
-    <with|par-left|3tab|Intermediate bound
+    <with|par-left|2tab|Intermediate bound
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-106>>
 
@@ -497,11 +493,11 @@
     confining BD competitor <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-107>>
 
-    <with|par-left|3tab|Intermediate bound with reusable ingredients
+    <with|par-left|2tab|Intermediate bound with reusable ingredients
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-108>>
 
-    <with|par-left|3tab|What the quadratic proof does and does not require
+    <with|par-left|2tab|What the quadratic proof does and does not require
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-109>>
 
@@ -509,7 +505,7 @@
     controlled exploration <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-110>>
 
-    <with|par-left|3tab|Limitation of the current construction
+    <with|par-left|2tab|Limitation of the current construction
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-111>>
 
@@ -517,10 +513,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-112>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     F<space|2spc>Momentum tilts and curvature of the Fourier pressure>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-113><vspace|0.5fn>
+    <no-break><pageref|auto-113><vspace|0.2fn>
 
     <with|par-left|1tab|F.1<space|2spc>Free boundaries and continuity in
     coupling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -538,7 +534,7 @@
     the Fourier pressure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-117>>
 
-    <with|par-left|3tab|Entropy interpretation and the estimate that is no
+    <with|par-left|2tab|Entropy interpretation and the estimate that is no
     longer needed <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-118>>
 
@@ -550,15 +546,15 @@
     Hamiltonian <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-120>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     G<space|2spc>Side result: an adaptive current and a logarithmic
     improvement> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-121><vspace|0.5fn>
+    <no-break><pageref|auto-121><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     H<space|2spc>Supplementary centre dynamics and escape estimates>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-122><vspace|0.5fn>
+    <no-break><pageref|auto-122><vspace|0.2fn>
 
     <with|par-left|1tab|H.1<space|2spc>A centre coordinate and the candidate
     lower-bound mechanism <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -576,24 +572,24 @@
     bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-126>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     I<space|2spc>Alternative field tests and variational extensions>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-127><vspace|0.5fn>
+    <no-break><pageref|auto-127><vspace|0.2fn>
 
     <with|par-left|1tab|I.1<space|2spc>A reversible field test for the sharp
     coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-128>>
 
-    <with|par-left|3tab|An exact Gaussian extension at finite cutoffs
+    <with|par-left|2tab|An exact Gaussian extension at finite cutoffs
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-129>>
 
-    <with|par-left|3tab|The local optimization at the Pekar orbit
+    <with|par-left|2tab|The local optimization at the Pekar orbit
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-130>>
 
-    <with|par-left|3tab|The remaining estimate is not supplied by
+    <with|par-left|2tab|The remaining estimate is not supplied by
     concentration alone <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-131>>
 
@@ -601,7 +597,7 @@
     gluing and field concentration <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-132>>
 
-    <with|par-left|3tab|Why the preceding Hilbert-norm tail cannot be uniform
+    <with|par-left|2tab|Why the preceding Hilbert-norm tail cannot be uniform
     in all modes <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-133>>
 
@@ -609,7 +605,7 @@
     actual mean field <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-134>>
 
-    <with|par-left|3tab|What this closes, and the remaining estimate
+    <with|par-left|2tab|What this closes, and the remaining estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-135>>
 
@@ -617,23 +613,23 @@
     optimal extension <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-136>>
 
-    <with|par-left|3tab|The displacement-entropy formulation
+    <with|par-left|2tab|The displacement-entropy formulation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-137>>
 
-    <with|par-left|3tab|The corrector formulation
+    <with|par-left|2tab|The corrector formulation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-138>>
 
-    <with|par-left|3tab|An explicit optimization of a transition layer
+    <with|par-left|2tab|An explicit optimization of a transition layer
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-139>>
 
-    <with|par-left|3tab|An exact higher-order limit with an
+    <with|par-left|2tab|An exact higher-order limit with an
     exceptional-region cost <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-140>>
 
-    <with|par-left|3tab|The resulting target for the actual polaron
+    <with|par-left|2tab|The resulting target for the actual polaron
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-141>>
 
@@ -641,7 +637,7 @@
     the centres <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-142>>
 
-    <with|par-left|3tab|The narrowed recovery problem
+    <with|par-left|2tab|The narrowed recovery problem
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-143>>
 
@@ -649,14 +645,14 @@
     unresolved shape error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-144>>
 
-    <with|par-left|3tab|A wider averaging parameter controls large relative
+    <with|par-left|2tab|A wider averaging parameter controls large relative
     positions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-145>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     J<space|2spc>Mesoscopic position averages and dynamical recovery>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-146><vspace|0.5fn>
+    <no-break><pageref|auto-146><vspace|0.2fn>
 
     <with|par-left|1tab|J.1<space|2spc>A centre which is defined on every
     configuration <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -683,10 +679,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-152>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     K<space|2spc>Alternative entropy estimates and window-pressure
     identification> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-153><vspace|0.5fn>
+    <no-break><pageref|auto-153><vspace|0.2fn>
 
     <with|par-left|1tab|K.1<space|2spc>The two-corrector estimate
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -704,10 +700,10 @@
     law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-157>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     L<space|2spc>Variational uniqueness for the increment specification>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-158><vspace|0.5fn>
+    <no-break><pageref|auto-158><vspace|0.2fn>
 
     <with|par-left|1tab|L.1<space|2spc>Occupation potentials and boundary
     control <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -721,10 +717,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-161>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     M<space|2spc>Small-coupling refinements>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-162><vspace|0.5fn>
+    <no-break><pageref|auto-162><vspace|0.2fn>
 
     <with|par-left|1tab|M.1<space|2spc>A second corrector and a pointwise
     drift bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -738,15 +734,15 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-165>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     N<space|2spc>Fixed-horizon stability of frozen-cloud laws>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-166><vspace|0.5fn>
+    <no-break><pageref|auto-166><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     O<space|2spc>Additional variational consequences>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-167><vspace|0.5fn>
+    <no-break><pageref|auto-167><vspace|0.2fn>
 
     <with|par-left|1tab|O.1<space|2spc>What follows without profile
     uniqueness <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -760,15 +756,15 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-170>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     P<space|2spc>A formal cloud HJB formulation>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-171><vspace|0.5fn>
+    <no-break><pageref|auto-171><vspace|0.2fn>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     Q<space|2spc>Detailed open questions and alternative formulations>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-172><vspace|0.5fn>
+    <no-break><pageref|auto-172><vspace|0.2fn>
 
     <with|par-left|1tab|Q.1<space|2spc>Remainders and alternative sharp
     variational constructions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -794,10 +790,10 @@
     interactions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-178>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|Appendix
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|Appendix
     R<space|2spc>Editorial and mathematical clarifications>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-179><vspace|0.5fn>
+    <no-break><pageref|auto-179><vspace|0.2fn>
 
     <with|par-left|1tab|R.1<space|2spc>Audit of the current result hierarchy
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -815,31 +811,31 @@
     audit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-183>>
 
-    <with|par-left|3tab|Diffusion, correctors, and positivity of the mass
+    <with|par-left|2tab|Diffusion, correctors, and positivity of the mass
     coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-184>>
 
-    <with|par-left|3tab|Frozen-cloud normalization and the strong-coupling
+    <with|par-left|2tab|Frozen-cloud normalization and the strong-coupling
     energy error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-185>>
 
-    <with|par-left|3tab|Pekar compactness and classification of maximizing
+    <with|par-left|2tab|Pekar compactness and classification of maximizing
     profiles <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-186>>
 
-    <with|par-left|3tab|Cloud forgetting and uniqueness in infinite volume
+    <with|par-left|2tab|Cloud forgetting and uniqueness in infinite volume
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-187>>
 
-    <with|par-left|3tab|Conditional entropy and the Pekar path law
+    <with|par-left|2tab|Conditional entropy and the Pekar path law
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-188>>
 
-    <with|par-left|3tab|Exceptional-energy ledger for the sharp coefficient
+    <with|par-left|2tab|Exceptional-energy ledger for the sharp coefficient
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-189>>
 
-    <with|par-left|3tab|Dependencies and domains
+    <with|par-left|2tab|Dependencies and domains
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-190>>
 
@@ -863,10 +859,10 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-195>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|References>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-196><vspace|0.5fn>
-  </table-of-contents>>
+    <no-break><pageref|auto-196><vspace|0.2fn>
+  </table-of-contents>
 
   <section|Model, normalization, and the two limits><label|sec:model>
 
@@ -962,10 +958,10 @@
   <math|<frac|1|2>*\<Delta\>+\<nabla\>*log \<psi\>\<cdot\>\<nabla\>>, and
   write <math|Q<rsub|\<ast\>>> for its increment law. The conclusions are
 
-  <\align*>
-    <tformat|<table|<row|<cell|0\<leqslant\>g<around|(|\<alpha\>|)>-\<alpha\><rsup|2>*g<rsub|0>>|<cell|\<leqslant\>C*\<alpha\>,>>|<row|<cell|<math-up|Law><rsub|Q<rsub|\<alpha\>>><around|(|<around|(|\<alpha\>*<around|(|X<rsub|t/\<alpha\><rsup|2>>-X<rsub|0>|)>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>>|<cell|\<longrightarrow\><around|(|Q<rsub|\<ast\>>|)><rsub|<around|[|0,A|]>>*<space|1em><text|in
-    total variation, for every fixed >A\<less\>\<infty\>.>>>>
-  </align*>
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|0\<leqslant\>g<around|(|\<alpha\>|)>-\<alpha\><rsup|2>*g<rsub|0>>|<cell|\<leqslant\>C*\<alpha\>,>>|<row|<cell|<math-up|Law><rsub|Q<rsub|\<alpha\>>><around|(|<around|(|\<alpha\>*<around|(|X<rsub|t/\<alpha\><rsup|2>>-X<rsub|0>|)>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>>|<cell|\<longrightarrow\><around|(|Q<rsub|\<ast\>>|)><rsub|<around|[|0,A|]>>*<space|1em><text|in
+    total variation, for every fixed >A\<less\>\<infty\>.>>>>>
+  </equation*>
 
   These are Proposition<nbsp><reference|prop:no-log-rate> and
   Theorem<nbsp><reference|thm:path-identification>.
@@ -1102,60 +1098,57 @@
   is not used as a theorem. Section-level status notes and theorem comments
   distinguish these roles.
 
-  <\padded-center>
-    <\with|par-mode|left>
-      <tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|1|-1|1|-1|cell-tsep|0.25em>|<cwith|1|-1|1|-1|cell-bsep|0.25em>|<cwith|1|1|1|-1|cell-tborder|1ln>|<cwith|1|1|1|-1|cell-bborder|0.5ln>|<cwith|-1|-1|1|-1|cell-bborder|1ln>|<cwith|1|-1|1|1|cell-width|0.3par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.7par>|<cwith|1|-1|2|2|cell-hmode|exact>|<table|<row|<\cell>
-        <with|font-series|bold|Objective>
-      </cell>|<\cell>
-        <with|font-series|bold|Necessary route and optional additions>
-      </cell>>|<row|<\cell>
-        Infinite-volume law
-      </cell>|<\cell>
-        Control and entropy, cloud forgetting, boundary stability, and
-        uniqueness. The subsequent Coulomb characterizations give additional
-        descriptions of that law.
-      </cell>>|<row|<\cell>
-        Strong-coupling path law
-      </cell>|<\cell>
-        Stationary variational principle, Pekar analysis, Kac identities,
-        frozen-cloud estimate, block deficits, and conditional-window
-        identification. Long-time diffusion and mass estimates are not
-        needed.
-      </cell>>|<row|<\cell>
-        Sharp mass coefficient
-      </cell>|<\cell>
-        Fixed-coupling diffusion (Section<nbsp><reference|sec:effective-mass>);
-        response upper bound (Section<nbsp><reference|sec:strong-mass>); BD
-        pair confinement (Section<nbsp><reference|sec:mass-confinement>);
-        actual-law field bound, quantitative cloud control, and broad-anchor
-        recovery (Section<nbsp><reference|sec:sharp-coefficient-program>).
-      </cell>>|<row|<\cell>
-        Other path-law results
-      </cell>|<\cell>
-        Almost-maximizer stability and the <math|\<Gamma\>> formulation
-        (Appendix<nbsp><reference|app:path-Gamma>); the fixed-coupling
-        functional central limit theorem (Appendix<nbsp><reference|app:fixed-coupling-CLT>).
-      </cell>>|<row|<\cell>
-        Optional mass results
-      </cell>|<\cell>
-        Fourier-pressure curvature (Appendix<nbsp><reference|app:momentum-identification>);
-        entropy formulations (Appendix<nbsp><reference|app:mass-entropy>);
-        response refinements and trial curvature
-        (Appendix<nbsp><reference|app:mass-response>); current constructions
-        (Appendices<nbsp><reference|sec:mass-increment-mgf> and
-        <reference|app:adaptive-current>); alternative centre and field
-        arguments (Appendices<nbsp><reference|app:centre-dynamics> and
-        <reference|app:alternative-field-tests>).
-      </cell>>|<row|<\cell>
-        Centre-process consequences
-      </cell>|<\cell>
-        Slow-translation costs, Brownian centre limits, and path-law entropy
-        <math|\<Gamma\>>-limits follow the sharp mass theorem
-        (Appendix<nbsp><reference|app:centre-process>). Remaining questions
-        are collected in Section<nbsp><reference|sec:open-problems>.
-      </cell>>>>>
-    </with>
-  </padded-center>
+  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|1|cell-width|0.288par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.672par>|<cwith|1|-1|2|2|cell-hmode|exact>|<table|<row|<\cell>
+    <with|par-mode|left|Objective>
+  </cell>|<\cell>
+    <with|par-mode|left|Necessary route and optional additions>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Infinite-volume law>
+  </cell>|<\cell>
+    <with|par-mode|left|Control and entropy, cloud forgetting, boundary
+    stability, and uniqueness. The subsequent Coulomb characterizations give
+    additional descriptions of that law.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Strong-coupling path law>
+  </cell>|<\cell>
+    <with|par-mode|left|Stationary variational principle, Pekar analysis, Kac
+    identities, frozen-cloud estimate, block deficits, and conditional-window
+    identification. Long-time diffusion and mass estimates are not needed.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Sharp mass coefficient>
+  </cell>|<\cell>
+    <with|par-mode|left|Fixed-coupling diffusion
+    (Section<nbsp><reference|sec:effective-mass>); response upper bound
+    (Section<nbsp><reference|sec:strong-mass>); BD pair confinement
+    (Section<nbsp><reference|sec:mass-confinement>); actual-law field bound,
+    quantitative cloud control, and broad-anchor recovery
+    (Section<nbsp><reference|sec:sharp-coefficient-program>).>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Other path-law results>
+  </cell>|<\cell>
+    <with|par-mode|left|Almost-maximizer stability and the <math|\<Gamma\>>
+    formulation (Appendix<nbsp><reference|app:path-Gamma>); the
+    fixed-coupling functional central limit theorem
+    (Appendix<nbsp><reference|app:fixed-coupling-CLT>).>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Optional mass results>
+  </cell>|<\cell>
+    <with|par-mode|left|Fourier-pressure curvature
+    (Appendix<nbsp><reference|app:momentum-identification>); entropy
+    formulations (Appendix<nbsp><reference|app:mass-entropy>); response
+    refinements and trial curvature (Appendix<nbsp><reference|app:mass-response>);
+    current constructions (Appendices<nbsp><reference|sec:mass-increment-mgf>
+    and <reference|app:adaptive-current>); alternative centre and field
+    arguments (Appendices<nbsp><reference|app:centre-dynamics> and
+    <reference|app:alternative-field-tests>).>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Centre-process consequences>
+  </cell>|<\cell>
+    <with|par-mode|left|Slow-translation costs, Brownian centre limits, and
+    path-law entropy <math|\<Gamma\>>-limits follow the sharp mass theorem
+    (Appendix<nbsp><reference|app:centre-process>). Remaining questions are
+    collected in Section<nbsp><reference|sec:open-problems>.>
+  </cell>>>>>>
 
   No result in an appendix is a premise of the two primary path-law limit
   proofs or of the sharp mass proof. Supporting estimates needed by those
@@ -1331,9 +1324,9 @@
     is a controlled Brownian increment, then, with a martingale term
     <math|M<rsub|s,T>>,
 
-    <\align>
-      <tformat|<table|<row|<cell|<big|int><rsub|s><rsup|T>e<rsup|-<around|(|t-s|)>>*\<varphi\>*<around|(|X<rsub|t>-X<rsub|s>|)>\<mathd\>t>|<cell|=<sqrt|2>-e<rsup|-<around|(|T-s|)>>*f*<around|(|X<rsub|T>-X<rsub|s>|)>>>|<row|<cell|>|<cell|<space|1em>+<big|int><rsub|s><rsup|T>e<rsup|-<around|(|t-s|)>>*\<nabla\>*f*<around|(|X<rsub|t>-X<rsub|s>|)>\<cdot\>u<rsub|t>\<mathd\>t+M<rsub|s,T>.<eq-number><label|eq:corrector>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<big|int><rsub|s><rsup|T>e<rsup|-<around|(|t-s|)>>*\<varphi\>*<around|(|X<rsub|t>-X<rsub|s>|)>\<mathd\>t>|<cell|=<sqrt|2>-e<rsup|-<around|(|T-s|)>>*f*<around|(|X<rsub|T>-X<rsub|s>|)>>>|<row|<cell|>|<cell|<space|1em>+<big|int><rsub|s><rsup|T>e<rsup|-<around|(|t-s|)>>*\<nabla\>*f*<around|(|X<rsub|t>-X<rsub|s>|)>\<cdot\>u<rsub|t>\<mathd\>t+M<rsub|s,T>.>>>>><label|eq:corrector>
+    </equation>
   </lemma>
 
   <\proof>
@@ -2771,9 +2764,9 @@
   Since <math|k> is adapted, this gives the same conditional equation as the
   density-martingale/Clark\UOcone calculation:
 
-  <\align>
-    <tformat|<table|<row|<cell|u<rsub|t><rsup|T>>|<cell|=\<alpha\>*\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around|[|D<rsub|t>*V<rsub|T>\<mid\>\<cal-F\><rsub|t>|]>,<eq-number><label|eq:finite-drift>>>|<row|<cell|D<rsub|t>*V<rsub|T>>|<cell|=<big|int><rsub|-T><rsup|t><big|int><rsub|t><rsup|T>e<rsup|-<around|(|r-s|)>>*\<nabla\>*\<varphi\>*<around|(|X<rsub|r>-X<rsub|s>|)>\<mathd\>r\<mathd\>s.>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|u<rsub|t><rsup|T>>|<cell|=\<alpha\>*\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around|[|D<rsub|t>*V<rsub|T>\<mid\>\<cal-F\><rsub|t>|]>,>>|<row|<cell|D<rsub|t>*V<rsub|T>>|<cell|=<big|int><rsub|-T><rsup|t><big|int><rsub|t><rsup|T>e<rsup|-<around|(|r-s|)>>*\<nabla\>*\<varphi\>*<around|(|X<rsub|r>-X<rsub|s>|)>\<mathd\>r\<mathd\>s.>>>>><label|eq:finite-drift>
+  </equation>
 
   Only pairs straddling <math|t> contribute. Their kernel mass is
 
@@ -2859,9 +2852,9 @@
   vector field <math|\<eta\>> in the interior and a smooth cylindrical
   increment functional <math|F>,
 
-  <\align>
-    <tformat|<table|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around|[|\<partial\><rsub|\<eta\>>*F|]>>|<cell|=\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around*|[|F*<around*|(|-<big|int><wide|\<eta\>|\<ddot\>><rsub|t>\<cdot\>X<rsub|t>\<mathd\>t-\<alpha\>*\<partial\><rsub|\<eta\>>*V<rsub|T>|)>|]>,<eq-number><label|eq:ibp>>>|<row|<cell|\<partial\><rsub|\<eta\>>*V<rsub|T>>|<cell|=<big|int><rsub|-T><rsup|T><big|int><rsub|s><rsup|T>e<rsup|-<around|(|r-s|)>>*\<nabla\>*\<varphi\>*<around|(|X<rsub|r>-X<rsub|s>|)>\<cdot\><around|(|\<eta\><rsub|r>-\<eta\><rsub|s>|)>\<mathd\>r\<mathd\>s.>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around|[|\<partial\><rsub|\<eta\>>*F|]>>|<cell|=\<bbb-E\><rsub|\<bbb-P\><rsub|\<alpha\>,T>>*<around*|[|F*<around*|(|-<big|int><wide|\<eta\>|\<ddot\>><rsub|t>\<cdot\>X<rsub|t>\<mathd\>t-\<alpha\>*\<partial\><rsub|\<eta\>>*V<rsub|T>|)>|]>,>>|<row|<cell|\<partial\><rsub|\<eta\>>*V<rsub|T>>|<cell|=<big|int><rsub|-T><rsup|T><big|int><rsub|s><rsup|T>e<rsup|-<around|(|r-s|)>>*\<nabla\>*\<varphi\>*<around|(|X<rsub|r>-X<rsub|s>|)>\<cdot\><around|(|\<eta\><rsub|r>-\<eta\><rsub|s>|)>\<mathd\>r\<mathd\>s.>>>>><label|eq:ibp>
+  </equation>
 
   For fixed finite <math|T> this holds also for Coulomb. Indeed,
   <math|<around|\||\<eta\><rsub|r>-\<eta\><rsub|s>|\|>\<leqslant\><around|\<\|\|\>|<wide|\<eta\>|\<dot\>>|\<\|\|\>><rsub|\<infty\>><around|\||r-s|\|>>,
@@ -3485,7 +3478,9 @@
     pairwise cross energies. The localization identity, with its positive
     error in the original functional, therefore gives
 
-    <align|<tformat|<table|<row|<cell|\<cal-P\><around|(|v<rsub|n>|)>>|<cell|\<leqslant\>\<cal-P\><around|(|v<rsub|1,n>|)>+\<cal-P\><around|(|v<rsub|2,n>|)>+C*\<eta\>+o<rsub|n><around|(|1|)>>>|<row|<cell|>|<cell|\<leqslant\>g<rsub|0>*<around|(|m<rsub|1,n><rsup|3>+m<rsub|2,n><rsup|3>|)>+C*\<eta\>+o<rsub|n><around|(|1|)>.<eq-number><label|eq:Pekar-dichotomy-bound>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-P\><around|(|v<rsub|n>|)>>|<cell|\<leqslant\>\<cal-P\><around|(|v<rsub|1,n>|)>+\<cal-P\><around|(|v<rsub|2,n>|)>+C*\<eta\>+o<rsub|n><around|(|1|)>>>|<row|<cell|>|<cell|\<leqslant\>g<rsub|0>*<around|(|m<rsub|1,n><rsup|3>+m<rsub|2,n><rsup|3>|)>+C*\<eta\>+o<rsub|n><around|(|1|)>.>>>>><label|eq:Pekar-dichotomy-bound>
+    </equation>
 
     Here the third kinetic contribution is dropped with its negative sign;
     its self energy is at most <math|C*\<eta\><rsup|3/2>+o<rsub|n><around|(|1|)>>,
@@ -3620,7 +3615,7 @@
   </theorem>
 
   <\proof>
-    <with|font-series|bold|1. Equality under reflection forces an ordering.>
+    <strong|1. Equality under reflection forces an ordering.>
 
     Let <math|v> be a nonnegative maximizer and put <math|\<rho\>=v<rsup|2>>.
     Fix an open half-space <math|H> and let <math|\<sigma\>> be reflection
@@ -3673,7 +3668,7 @@
     by continuity, so no simultaneous almost-everywhere assertion over
     uncountably many planes is required.
 
-    <with|font-series|bold|2. Median planes have to be symmetry planes.>
+    <strong|2. Median planes have to be symmetry planes.>
 
     For each coordinate direction choose a plane dividing the probability
     density <math|\<rho\>> into equal masses. Such a plane exists by
@@ -3697,8 +3692,7 @@
     maximizer by a rearranged competitor and then assume that equality
     identifies the original function.
 
-    <with|font-series|bold|3. Radial equations and their only scaling
-    freedom.>
+    <strong|3. Radial equations and their only scaling freedom.>
 
     Translate <math|c> to zero. Write <math|V=2*\<varphi\>\<ast\>v<rsup|2>>,
     let <math|\<lambda\>=3*g<rsub|0>>, and set
@@ -3747,8 +3741,7 @@
     of <math|q>; it does not keep the eigenvalue fixed while normalizing
     <math|p<around|(|0|)>>.
 
-    <with|font-series|bold|4. Two different initial values cannot both
-    decay.>
+    <strong|4. Two different initial values cannot both decay.>
 
     Take two profiles arising from maximizers, translate each to its radial
     centre, and apply this central-value normalization separately. The
@@ -3779,7 +3772,9 @@
     <math|q<rsub|2>-q<rsub|1>\<gtr\>0> initially. On any interval where these
     inequalities hold, integration of the displayed identities gives
 
-    <align|<tformat|<table|<row|<cell|<around|(|q<rsub|2>-q<rsub|1>|)><rprime|'><around|(|r|)>>|<cell|=r<rsup|-2>*<big|int><rsub|0><rsup|r>s<rsup|2>*<around|(|p<rsub|2><around|(|s|)><rsup|2>-p<rsub|1><around|(|s|)><rsup|2>|)>\<mathd\>s\<gtr\>0,>>|<row|<cell|W<around|(|r|)>>|<cell|=<big|int><rsub|0><rsup|r>s<rsup|2>*<around|(|q<rsub|2><around|(|s|)>-q<rsub|1><around|(|s|)>|)>*p<rsub|1><around|(|s|)>*p<rsub|2><around|(|s|)>\<mathd\>s\<gtr\>0,>>|<row|<cell|<around|(|p<rsub|2>/p<rsub|1>|)><rprime|'><around|(|r|)>>|<cell|=<frac|W<around|(|r|)>|r<rsup|2>*p<rsub|1><around|(|r|)><rsup|2>>\<gtr\>0.<eq-number><label|eq:radial-order-propagation>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|(|q<rsub|2>-q<rsub|1>|)><rprime|'><around|(|r|)>>|<cell|=r<rsup|-2>*<big|int><rsub|0><rsup|r>s<rsup|2>*<around|(|p<rsub|2><around|(|s|)><rsup|2>-p<rsub|1><around|(|s|)><rsup|2>|)>\<mathd\>s\<gtr\>0,>>|<row|<cell|W<around|(|r|)>>|<cell|=<big|int><rsub|0><rsup|r>s<rsup|2>*<around|(|q<rsub|2><around|(|s|)>-q<rsub|1><around|(|s|)>|)>*p<rsub|1><around|(|s|)>*p<rsub|2><around|(|s|)>\<mathd\>s\<gtr\>0,>>|<row|<cell|<around|(|p<rsub|2>/p<rsub|1>|)><rprime|'><around|(|r|)>>|<cell|=<frac|W<around|(|r|)>|r<rsup|2>*p<rsub|1><around|(|r|)><rsup|2>>\<gtr\>0.>>>>><label|eq:radial-order-propagation>
+    </equation>
 
     If there were a first finite failure radius, continuity would give
     <math|q<rsub|2>-q<rsub|1>\<geqslant\>\<delta\>> there, while the ratio,
@@ -3814,7 +3809,9 @@
     using <math|w<rprime|'>\<to\>0> and the established exponential bound,
     gives
 
-    <align|<tformat|<table|<row|<cell|0\<less\>w<around|(|r|)>>|<cell|\<leqslant\>w<around|(|R|)>*e<rsup|-<sqrt|c<rsub|1>>*<around|(|r-R|)>>,>>|<row|<cell|<around|\||w<rprime|'><around|(|r|)>|\|>>|<cell|=<big|int><rsub|r><rsup|\<infty\>>q<around|(|s|)>*w<around|(|s|)>\<mathd\>s\<leqslant\><frac|c<rsub|2>*w<around|(|R|)>|<sqrt|c<rsub|1>>>*e<rsup|-<sqrt|c<rsub|1>>*<around|(|r-R|)>>.<eq-number><label|eq:radial-decay-for-Wronskian>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|0\<less\>w<around|(|r|)>>|<cell|\<leqslant\>w<around|(|R|)>*e<rsup|-<sqrt|c<rsub|1>>*<around|(|r-R|)>>,>>|<row|<cell|<around|\||w<rprime|'><around|(|r|)>|\|>>|<cell|=<big|int><rsub|r><rsup|\<infty\>>q<around|(|s|)>*w<around|(|s|)>\<mathd\>s\<leqslant\><frac|c<rsub|2>*w<around|(|R|)>|<sqrt|c<rsub|1>>>*e<rsup|-<sqrt|c<rsub|1>>*<around|(|r-R|)>>.>>>>><label|eq:radial-decay-for-Wronskian>
+    </equation>
 
     Apply these estimates to each solution separately. Consequently
     <math|W=w<rsub|2><rprime|'>*w<rsub|1>-w<rsub|1><rprime|'>*w<rsub|2>\<to\>0>,
@@ -3836,7 +3833,7 @@
     uniqueness then extends equality to all <math|r\<gtr\>0>. We have proved
     uniqueness after normalizing the central value.
 
-    <with|font-series|bold|5. Unit mass fixes the scale.>
+    <strong|5. Unit mass fixes the scale.>
 
     For the original normalized profiles,
     <math|<big|int><rsub|\<bbb-R\><rsup|3>>p<rsup|2>=16*\<pi\>>. Scaling by
@@ -3846,7 +3843,7 @@
     radial profiles. Together with the median-plane argument this proves
     uniqueness modulo translations.
 
-    <with|font-series|bold|6. Sign and phase of an arbitrary maximizer.>
+    <strong|6. Sign and phase of an arbitrary maximizer.>
 
     For real or complex <math|v\<in\>H<rsup|1>>, the modulus has the same
     mass and Coulomb energy and satisfies
@@ -4193,9 +4190,9 @@
     <paragraph|2. Short-time smoothing> For <math|f\<in\>L<rsup|2>>,
     Cauchy\USchwarz and the heat kernel bound give
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||<around|(|e<rsup|s<rsub|0>*H>*f|)><around|(|x|)>|\|>>|<cell|\<leqslant\><around*|(|\<bbb-E\><rsub|x>*e<rsup|2*<big|int><rsub|0><rsup|s<rsub|0>>W<around|(|B<rsub|r>|)>\<mathd\>r>|)><rsup|1/2><around*|(|\<bbb-E\><rsub|x><around|\||f<around|(|B<rsub|s<rsub|0>>|)>|\|><rsup|2>|)><rsup|1/2>>>|<row|<cell|>|<cell|\<leqslant\><sqrt|2>*<around|(|2*\<pi\>*s<rsub|0>|)><rsup|-3/4><around|\<\|\|\>|f|\<\|\|\>><rsub|2>.<eq-number>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||<around|(|e<rsup|s<rsub|0>*H>*f|)><around|(|x|)>|\|>>|<cell|\<leqslant\><around*|(|\<bbb-E\><rsub|x>*e<rsup|2*<big|int><rsub|0><rsup|s<rsub|0>>W<around|(|B<rsub|r>|)>\<mathd\>r>|)><rsup|1/2><around*|(|\<bbb-E\><rsub|x><around|\||f<around|(|B<rsub|s<rsub|0>>|)>|\|><rsup|2>|)><rsup|1/2>>>|<row|<cell|>|<cell|\<leqslant\><sqrt|2>*<around|(|2*\<pi\>*s<rsub|0>|)><rsup|-3/4><around|\<\|\|\>|f|\<\|\|\>><rsub|2>.>>>>>
+    </equation>
 
     Hence
 
@@ -4235,10 +4232,10 @@
     <math|P=W*<with|math-font-family|bf|1><rsub|A>>. Layer cake
     and<nbsp><eqref|eq:weak-L3> give
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\<\|\|\>|P|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><big|int><rsub|0><rsup|\<infty\>>2*s*min
-      <around|(|<around|\||A|\|>,c<rsub|\<ast\>>*s<rsup|-3>|)>\<mathd\>s=3<around|\||A|\|><rsup|1/3>c<rsub|\<ast\>><rsup|2/3>>>|<row|<cell|>|<cell|\<leqslant\><frac|6*c<rsub|\<ast\>>|\<lambda\>>=<frac|216*\<pi\>|\<lambda\>>.<eq-number><label|eq:P-L2>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\<\|\|\>|P|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\><big|int><rsub|0><rsup|\<infty\>>2*s*min
+      <around|(|<around|\||A|\|>,c<rsub|\<ast\>>*s<rsup|-3>|)>\<mathd\>s=3<around|\||A|\|><rsup|1/3>c<rsub|\<ast\>><rsup|2/3>>>|<row|<cell|>|<cell|\<leqslant\><frac|6*c<rsub|\<ast\>>|\<lambda\>>=<frac|216*\<pi\>|\<lambda\>>.>>>>><label|eq:P-L2>
+    </equation>
 
     <paragraph|5. Duhamel splitting> Write
 
@@ -4310,9 +4307,9 @@
     Splitting<nbsp><eqref|eq:duhamel> according to
     <math|s=t-r\<less\>s<rsub|0>> or <math|s\<geqslant\>s<rsub|0>> gives
 
-    <\align>
-      <tformat|<table|<row|<cell|u*<around|(|t,x|)>>|<cell|\<leqslant\>1+4*<sqrt|2*s<rsub|0>>+12*<sqrt|6*\<pi\>>*K<rsub|0>*\<lambda\><rsup|-3/2>>>|<row|<cell|>|<cell|=1+<frac|<sqrt|\<pi\>>|4>+12*<sqrt|6*\<pi\>>*K<rsub|0>*\<lambda\><rsup|-3/2>.<eq-number>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|u*<around|(|t,x|)>>|<cell|\<leqslant\>1+4*<sqrt|2*s<rsub|0>>+12*<sqrt|6*\<pi\>>*K<rsub|0>*\<lambda\><rsup|-3/2>>>|<row|<cell|>|<cell|=1+<frac|<sqrt|\<pi\>>|4>+12*<sqrt|6*\<pi\>>*K<rsub|0>*\<lambda\><rsup|-3/2>.>>>>>
+    </equation>
 
     This proves<nbsp><eqref|eq:semigroup-bound>. The preceding semigroup
     constants satisfy <math|K<rsub|0>=64*<sqrt|2>/\<pi\><rsup|3/2>> and
@@ -4408,9 +4405,9 @@
   <math|R<rsub|t>\<leqslant\>2*<big|int><around|\||z|\|>\<mu\><rsub|t><around|(|\<mathd\>z|)>>.
   Hence, for <math|0\<less\>\<varepsilon\>\<leqslant\>1>,
 
-  <\align>
-    <tformat|<table|<row|<cell|\<bbb-E\><rsub|Q>*R<rsub|t>>|<cell|\<leqslant\>2*<big|int><rsub|0><rsup|\<infty\>>\<varepsilon\>*e<rsup|-\<varepsilon\>*r>*<sqrt|6*r+8*r<rsup|2>>\<mathd\>r\<leqslant\><frac|C|\<varepsilon\>>.<eq-number><label|eq:mean-radius>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<bbb-E\><rsub|Q>*R<rsub|t>>|<cell|\<leqslant\>2*<big|int><rsub|0><rsup|\<infty\>>\<varepsilon\>*e<rsup|-\<varepsilon\>*r>*<sqrt|6*r+8*r<rsup|2>>\<mathd\>r\<leqslant\><frac|C|\<varepsilon\>>.>>>>><label|eq:mean-radius>
+  </equation>
 
   Combining<nbsp><eqref|eq:K-radius>, Jensen's inequality,
   and<nbsp><eqref|eq:mean-radius>, one obtains
@@ -4473,17 +4470,17 @@
     increment law <math|Q> with <math|h<around|(|Q|)>\<less\>\<infty\>> and
     every <math|L\<gtr\>0>,
 
-    <\align>
-      <tformat|<table|<row|<cell|F<rsub|\<varepsilon\>><around|(|Q|)>-g<rsub|0>+\<bbb-E\><rsub|Q>*\<delta\><rsub|<math-up|Pek>><around|(|\<mu\>|)>+\<bbb-E\><rsub|Q>*\<eta\><rsub|\<varepsilon\>,L>=<frac|1|L>*\<bbb-E\><rsub|Q>*K<rsub|L>*<around|(|W<rsub|\<mu\>>,0|)>+2*<around*|(|e<rsub|\<varepsilon\>><around|(|Q|)>-<wide|C|\<bar\>><rsub|Q><around|(|L|)>|)>.<eq-number><label|eq:block-identity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|F<rsub|\<varepsilon\>><around|(|Q|)>-g<rsub|0>+\<bbb-E\><rsub|Q>*\<delta\><rsub|<math-up|Pek>><around|(|\<mu\>|)>+\<bbb-E\><rsub|Q>*\<eta\><rsub|\<varepsilon\>,L>=<frac|1|L>*\<bbb-E\><rsub|Q>*K<rsub|L>*<around|(|W<rsub|\<mu\>>,0|)>+2*<around*|(|e<rsub|\<varepsilon\>><around|(|Q|)>-<wide|C|\<bar\>><rsub|Q><around|(|L|)>|)>.>>>>><label|eq:block-identity>
+    </equation>
 
     Consequently, if <math|h<around|(|Q|)>\<leqslant\>2> and
     <math|0\<less\>\<varepsilon\>\<leqslant\>1>,
 
-    <\align>
-      <tformat|<table|<row|<cell|F<rsub|\<varepsilon\>><around|(|Q|)>-g<rsub|0>+\<bbb-E\><rsub|Q>*\<delta\><rsub|<math-up|Pek>><around|(|\<mu\>|)>+\<bbb-E\><rsub|Q>*\<eta\><rsub|\<varepsilon\>,L>>|<cell|\<leqslant\><frac|C+<tfrac|3|2>log
-      <around|(|1+C/\<varepsilon\>|)>|L>>>|<row|<cell|>|<cell|<space|1em>+2\<mathe\><space|0.17em>\<varepsilon\>*<around|(|<sqrt|2*L>+2*L|)>.<eq-number><label|eq:master>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|F<rsub|\<varepsilon\>><around|(|Q|)>-g<rsub|0>+\<bbb-E\><rsub|Q>*\<delta\><rsub|<math-up|Pek>><around|(|\<mu\>|)>+\<bbb-E\><rsub|Q>*\<eta\><rsub|\<varepsilon\>,L>>|<cell|\<leqslant\><frac|C+<tfrac|3|2>log
+      <around|(|1+C/\<varepsilon\>|)>|L>>>|<row|<cell|>|<cell|<space|1em>+2\<mathe\><space|0.17em>\<varepsilon\>*<around|(|<sqrt|2*L>+2*L|)>.>>>>><label|eq:master>
+    </equation>
   </theorem>
 
   <\proof>
@@ -4525,10 +4522,10 @@
     subtraction of this log-density. Equivalently, for almost every fixed
     past the change-of-density identity is
 
-    <\align*>
-      <tformat|<table|<row|<cell|<math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\>R<rsub|\<mu\>,L>|)>=<math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\>\<bbb-W\><rsub|L>|)>-\<bbb-E\><rsub|Q<rsub|L><rsup|\<omega\>>>*<big|int><rsub|0><rsup|L>W<rsub|\<mu\>><around|(|y<rsub|t>|)>\<mathd\>t+log
-      Z<rsub|L><around|(|\<mu\>|)>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\>R<rsub|\<mu\>,L>|)>=<math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\>\<bbb-W\><rsub|L>|)>-\<bbb-E\><rsub|Q<rsub|L><rsup|\<omega\>>>*<big|int><rsub|0><rsup|L>W<rsub|\<mu\>><around|(|y<rsub|t>|)>\<mathd\>t+log
+      Z<rsub|L><around|(|\<mu\>|)>.>>>>>
+    </equation*>
 
     Average over the past and use<nbsp><eqref|eq:conditional-entropy-input>,
     <math|\<bbb-E\>*<big|int><rsub|0><rsup|L>W<rsub|\<mu\>><around|(|Y<rsub|t>|)>\<mathd\>t=2*L*<wide|C|\<bar\>><rsub|Q><around|(|L|)>>,
@@ -4988,10 +4985,12 @@
     Conditional Jensen on this exceptional event gives, when
     <math|p<rsub|\<varepsilon\>>\<gtr\>0>,
 
-    <align|<tformat|<table|<row|<cell|\<bbb-E\>*<around|[|<with|math-font-family|bf|1><rsub|E<rsub|\<varepsilon\>>>*log
-    X|]>>|<cell|\<leqslant\>p<rsub|\<varepsilon\>>*log
-    <around*|(|<frac|\<bbb-E\>*<around|[|X*<with|math-font-family|bf|1><rsub|E<rsub|\<varepsilon\>>>|]>|p<rsub|\<varepsilon\>>>|)>>>|<row|<cell|>|<cell|\<leqslant\>p<rsub|\<varepsilon\>>*log
-    <around*|(|<frac|\<mathe\>+C/\<varepsilon\>|p<rsub|\<varepsilon\>>>|)>.<eq-number><label|eq:exceptional-cloud-log-radius>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<bbb-E\>*<around|[|<with|math-font-family|bf|1><rsub|E<rsub|\<varepsilon\>>>*log
+      X|]>>|<cell|\<leqslant\>p<rsub|\<varepsilon\>>*log
+      <around*|(|<frac|\<bbb-E\>*<around|[|X*<with|math-font-family|bf|1><rsub|E<rsub|\<varepsilon\>>>|]>|p<rsub|\<varepsilon\>>>|)>>>|<row|<cell|>|<cell|\<leqslant\>p<rsub|\<varepsilon\>>*log
+      <around*|(|<frac|\<mathe\>+C/\<varepsilon\>|p<rsub|\<varepsilon\>>>|)>.>>>>><label|eq:exceptional-cloud-log-radius>
+    </equation>
 
     For <math|p<rsub|\<varepsilon\>>=0> both the expectation and the
     right-hand side, interpreted by continuity, are zero. The function
@@ -5240,9 +5239,9 @@
     so that <math|<around|\<\|\|\>|e<rsup|\<sigma\>*<around|(|H-\<lambda\>|)>>*\<Pi\><rsup|\<perp\>>|\<\|\|\>><rsub|2\<to\>2>\<leqslant\>e<rsup|-\<gamma\><rsub|\<ast\>>*\<sigma\>/2>>.
     Then
 
-    <\align*>
-      <tformat|<table|<row|<cell|u<rsub|\<mu\>><around|(|t|)>>|<cell|=c<rsub|\<mu\>><around|(|t|)>*\<psi\><rsub|\<mu\>>+e<rsup|t*\<cal-B\>>*1+<big|int><rsub|0><rsup|t>e<rsup|\<sigma\>*<around|(|H-\<lambda\>|)>>*\<Pi\><rsup|\<perp\>>*g<rsub|t-\<sigma\>>\<mathd\>\<sigma\>,>>|<row|<cell|c<rsub|\<mu\>><around|(|t|)>>|<cell|=<big|int><rsub|0><rsup|t><around|\<langle\>|\<psi\><rsub|\<mu\>>,g<rsub|r>|\<rangle\>>\<mathd\>r.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|u<rsub|\<mu\>><around|(|t|)>>|<cell|=c<rsub|\<mu\>><around|(|t|)>*\<psi\><rsub|\<mu\>>+e<rsup|t*\<cal-B\>>*1+<big|int><rsub|0><rsup|t>e<rsup|\<sigma\>*<around|(|H-\<lambda\>|)>>*\<Pi\><rsup|\<perp\>>*g<rsub|t-\<sigma\>>\<mathd\>\<sigma\>,>>|<row|<cell|c<rsub|\<mu\>><around|(|t|)>>|<cell|=<big|int><rsub|0><rsup|t><around|\<langle\>|\<psi\><rsub|\<mu\>>,g<rsub|r>|\<rangle\>>\<mathd\>r.>>>>>
+    </equation*>
 
     The terms are bounded as follows.
 
@@ -5284,10 +5283,10 @@
 
     we have
 
-    <\align*>
-      <tformat|<table|<row|<cell|<frac|\<mathd\>K<rsup|\<mu\>><rsub|s>*<around|(|y,\<cdot\>|)>|\<mathd\><math-ss|Pek><rsup|\<ell\>><rsub|y>><around|(|w|)>>|<cell|=exp
-      <around*|(|<big|int><rsub|0><rsup|\<ell\>>V*<around|(|y+w<rsub|t>|)>\<mathd\>t-<around|(|\<lambda\>-\<lambda\><rsub|\<ast\>>|)>*\<ell\>|)>*<frac|q*<around|(|s-\<ell\>,y+w<rsub|\<ell\>>|)>|q*<around|(|s,y|)>>,>>|<row|<cell|q*<around|(|s,z|)>>|<cell|=<frac|u<rsub|\<mu\>>*<around|(|s,z|)>|\<psi\><around|(|z|)>>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<frac|\<mathd\>K<rsup|\<mu\>><rsub|s>*<around|(|y,\<cdot\>|)>|\<mathd\><math-ss|Pek><rsup|\<ell\>><rsub|y>><around|(|w|)>>|<cell|=exp
+      <around*|(|<big|int><rsub|0><rsup|\<ell\>>V*<around|(|y+w<rsub|t>|)>\<mathd\>t-<around|(|\<lambda\>-\<lambda\><rsub|\<ast\>>|)>*\<ell\>|)>*<frac|q*<around|(|s-\<ell\>,y+w<rsub|\<ell\>>|)>|q*<around|(|s,y|)>>,>>|<row|<cell|q*<around|(|s,z|)>>|<cell|=<frac|u<rsub|\<mu\>>*<around|(|s,z|)>|\<psi\><around|(|z|)>>.>>>>>
+    </equation*>
 
     Fix <math|R<rprime|'>\<geqslant\>R> and let
     <math|m<rsub|R<rprime|'>>=min<rsub|B<rsub|R<rprime|'>>> \<psi\>\<gtr\>0>.
@@ -5417,7 +5416,9 @@
     for every <math|j>. Let <math|F*<around|(|z,w|)>> be measurable with
     <math|<around|\||F|\|>\<leqslant\>1>. By Pinsker's inequality and Jensen,
 
-    <align|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><rsub|\<Gamma\><rsup|\<ell\>><rsub|\<varepsilon\>>>*F-<frac|1|m>*<big|sum><rsub|j\<less\>m>\<bbb-E\>*<big|int>F*<around|(|Z<rsub|j*\<ell\>>,w|)>*K<rsup|\<nu\><rsub|0>><rsub|L-j*\<ell\>>*<around|(|Y<rsub|j*\<ell\>>,\<mathd\>w|)>|\|>>>|<row|<cell|>|<cell|<space|15mm>\<leqslant\><frac|1|m>*<big|sum><rsub|j\<less\>m><sqrt|2*\<bbb-E\>*H<rsub|j>>\<leqslant\>2*<sqrt|\<ell\>*b<rsub|\<varepsilon\>>>.<eq-number><label|eq:conditional-window-Pinsker>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<around*|\||\<bbb-E\><rsub|\<Gamma\><rsup|\<ell\>><rsub|\<varepsilon\>>>*F-<frac|1|m>*<big|sum><rsub|j\<less\>m>\<bbb-E\>*<big|int>F*<around|(|Z<rsub|j*\<ell\>>,w|)>*K<rsup|\<nu\><rsub|0>><rsub|L-j*\<ell\>>*<around|(|Y<rsub|j*\<ell\>>,\<mathd\>w|)>|\|>>>|<row|<cell|>|<cell|<space|15mm>\<leqslant\><frac|1|m>*<big|sum><rsub|j\<less\>m><sqrt|2*\<bbb-E\>*H<rsub|j>>\<leqslant\>2*<sqrt|\<ell\>*b<rsub|\<varepsilon\>>>.>>>>><label|eq:conditional-window-Pinsker>
+    </equation>
 
     Here <math|Z<rsub|j*\<ell\>>> is measurable with respect to the
     conditioning sigma field. This permits a test function of both
@@ -5464,7 +5465,9 @@
     <math|sup<rsub|A><around|\||P<around|(|A|)>-R<around|(|A|)>|\|>>, the
     preceding comparisons give the explicit bound
 
-    <align|<tformat|<table|<row|<cell|>|<cell|<around*|\<\|\|\>|\<Gamma\><rsup|\<ell\>><rsub|\<varepsilon\>>-<big|int>\<rho\><rsub|\<varepsilon\>><around|(|\<mathd\>z|)>*\<delta\><rsub|z>\<otimes\><math-ss|Pek><rsub|z><rsup|\<ell\>>|\<\|\|\>><rsub|<math-up|TV>>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><sqrt|\<ell\>*b<rsub|\<varepsilon\>>>+<frac|2*<around|(|M+2*\<ell\>|)>|L>+\<kappa\>+Q<rsub|\<varepsilon\>>*<around|(|d<around|(|\<nu\><rsub|0>|)>\<gtr\>\<eta\>|)>+\<rho\><rsub|\<varepsilon\>><around|(|B<rsup|c><rsub|R/2>|)>+q<rsub|\<varepsilon\>>*<around|(|R/2|)>+\<varpi\><rsub|R><around|(|u|)>+q<rsub|\<varepsilon\>><around|(|u|)>.<eq-number><label|eq:path-identification-error-ledger>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<around*|\<\|\|\>|\<Gamma\><rsup|\<ell\>><rsub|\<varepsilon\>>-<big|int>\<rho\><rsub|\<varepsilon\>><around|(|\<mathd\>z|)>*\<delta\><rsub|z>\<otimes\><math-ss|Pek><rsub|z><rsup|\<ell\>>|\<\|\|\>><rsub|<math-up|TV>>>>|<row|<cell|>|<cell|<space|1em>\<leqslant\><sqrt|\<ell\>*b<rsub|\<varepsilon\>>>+<frac|2*<around|(|M+2*\<ell\>|)>|L>+\<kappa\>+Q<rsub|\<varepsilon\>>*<around|(|d<around|(|\<nu\><rsub|0>|)>\<gtr\>\<eta\>|)>+\<rho\><rsub|\<varepsilon\>><around|(|B<rsup|c><rsub|R/2>|)>+q<rsub|\<varepsilon\>>*<around|(|R/2|)>+\<varpi\><rsub|R><around|(|u|)>+q<rsub|\<varepsilon\>><around|(|u|)>.>>>>><label|eq:path-identification-error-ledger>
+    </equation>
 
     Here all bad events are bounded inside an average, so their probabilities
     are not multiplied by the number <math|m> of windows. First take
@@ -5500,8 +5503,10 @@
     <math|\<ell\>=S>, by <math|d<rsub|\<varepsilon\>><rsup|S>>. For every
     bounded Lipschitz <math|f>,
 
-    <align|<tformat|<table|<row|<cell|<around|\||<around|\<langle\>|\<rho\><rsub|\<varepsilon\>>-\<rho\><rsub|\<varepsilon\>>*P<rsub|S>,f|\<rangle\>>|\|>>|<cell|\<leqslant\>2<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>d<rsub|\<varepsilon\>><rsup|S>>>|<row|<cell|>|<cell|<space|1em>+\<bbb-E\>*min
-    <around|{|2<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>,<math-up|Lip><around|(|f|)><around|\||a<rsub|S>-a<rsub|0>|\|>|}>\<longrightarrow\>0.<eq-number><label|eq:approximate-Pekar-invariance>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||<around|\<langle\>|\<rho\><rsub|\<varepsilon\>>-\<rho\><rsub|\<varepsilon\>>*P<rsub|S>,f|\<rangle\>>|\|>>|<cell|\<leqslant\>2<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>d<rsub|\<varepsilon\>><rsup|S>>>|<row|<cell|>|<cell|<space|1em>+\<bbb-E\>*min
+      <around|{|2<around|\<\|\|\>|f|\<\|\|\>><rsub|\<infty\>>,<math-up|Lip><around|(|f|)><around|\||a<rsub|S>-a<rsub|0>|\|>|}>\<longrightarrow\>0.>>>>><label|eq:approximate-Pekar-invariance>
+    </equation>
 
     This uses a bounded quantity converging to zero in probability; no moment
     bound for the centre displacement is required. A small random spatial
@@ -5563,21 +5568,24 @@
 
   <subsection|The iterated finite-volume path-law limit>
 
-  <\theorem>
-    <dueto|The full iterated path-law limit><label|thm:full-polaron-limit>Let
-    <math|T<rsub|->,T<rsub|+>\<to\>\<infty\>> independently. At every fixed
-    <math|\<alpha\>\<gtr\>0>, the finite-volume laws
-    <math|P<rsub|\<alpha\>,<around|[|-T<rsub|->,T<rsub|+>|]>>> converge
-    locally in total variation to <math|Q<rsub|\<alpha\>>>. For every
-    <math|A\<less\>\<infty\>>,
+  <\key-result>
+    <\theorem>
+      <dueto|The full iterated path-law limit><label|thm:full-polaron-limit>Let
+      <math|T<rsub|->,T<rsub|+>\<to\>\<infty\>> independently. At every fixed
+      <math|\<alpha\>\<gtr\>0>, the finite-volume laws
+      <math|P<rsub|\<alpha\>,<around|[|-T<rsub|->,T<rsub|+>|]>>> converge
+      locally in total variation to <math|Q<rsub|\<alpha\>>>. For every
+      <math|A\<less\>\<infty\>>,
 
-    <\equation*>
-      lim<rsub|\<alpha\>\<to\>\<infty\>> <space|0.27em>lim<rsub|T<rsub|->,T<rsub|+>\<to\>\<infty\>><math-up|Law><rsub|P<rsub|\<alpha\>,<around|[|-T<rsub|->,T<rsub|+>|]>>><around*|(|<around|(|\<alpha\>*<around|(|X<rsub|t/\<alpha\><rsup|2>>-X<rsub|0>|)>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>=<math-up|Law><rsub|P<rsub|\<psi\>>><around*|(|<around|(|Z<rsub|t>-Z<rsub|0>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>,
-    </equation*>
+      <\equation*>
+        lim<rsub|\<alpha\>\<to\>\<infty\>>
+        <space|0.27em>lim<rsub|T<rsub|->,T<rsub|+>\<to\>\<infty\>><math-up|Law><rsub|P<rsub|\<alpha\>,<around|[|-T<rsub|->,T<rsub|+>|]>>><around*|(|<around|(|\<alpha\>*<around|(|X<rsub|t/\<alpha\><rsup|2>>-X<rsub|0>|)>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>=<math-up|Law><rsub|P<rsub|\<psi\>>><around*|(|<around|(|Z<rsub|t>-Z<rsub|0>|)><rsub|0\<leqslant\>t\<leqslant\>A>|)>,
+      </equation*>
 
-    where both window limits are in total variation on
-    <math|C*<around|(|<around|[|0,A|]>;\<bbb-R\><rsup|3>|)>>.
-  </theorem>
+      where both window limits are in total variation on
+      <math|C*<around|(|<around|[|0,A|]>;\<bbb-R\><rsup|3>|)>>.
+    </theorem>
+  </key-result>
 
   <\proof>
     The inner convergence and the maximizing property are
@@ -6111,12 +6119,12 @@
   </theorem>
 
   <\proof>
-    <with|font-series|bold|1. Finite-volume Fisher information.> Use the
-    regularized Gibbs law on a finite interval <math|I>, anchored at its left
-    endpoint. Let <math|e> be a unit vector and let
-    <math|\<eta\>:I\<to\>\<bbb-R\>> be absolutely continuous, vanish at that
-    endpoint, and have square-integrable derivative. A displacement of the
-    path by <math|a*\<eta\>*e> has logarithmic score
+    <strong|1. Finite-volume Fisher information.> Use the regularized Gibbs
+    law on a finite interval <math|I>, anchored at its left endpoint. Let
+    <math|e> be a unit vector and let <math|\<eta\>:I\<to\>\<bbb-R\>> be
+    absolutely continuous, vanish at that endpoint, and have
+    square-integrable derivative. A displacement of the path by
+    <math|a*\<eta\>*e> has logarithmic score
 
     <\equation*>
       S<rsub|\<eta\>>=<big|int><rsub|I>\<eta\><rprime|'><around|(|t|)>*e\<cdot\>\<mathd\>X<rsub|t>-\<alpha\>*\<partial\><rsub|\<eta\>*e>*V<rsub|I,\<delta\>>,
@@ -6149,7 +6157,7 @@
       <label|eq:score-variance>\<bbb-E\>*F<rsup|2>*<space|0.17em>\<bbb-E\>*S<rsub|\<eta\>><rsup|2>\<geqslant\>1.
     </equation>
 
-    <with|font-series|bold|2. A long ramp in a bulk window.> Take
+    <strong|2. A long ramp in a bulk window.> Take
     <math|I=<around|[|-a<rsub|N>,N+a<rsub|N>|]>>, where
     <math|a<rsub|N>\<to\>\<infty\>> and <math|a<rsub|N>=o<around|(|N|)>>, for
     example <math|a<rsub|N>=<sqrt|N>>. Let <math|\<eta\>=0> before time zero,
@@ -6209,14 +6217,13 @@
     <math|\<sigma\><rsub|\<alpha\>,\<delta\>><rsup|2>*\<cal-A\><rsub|\<alpha\>,\<delta\>>\<geqslant\>1>,
     which is<nbsp><eqref|eq:actual-mass-response>.
 
-    <with|font-series|bold|3. Removing the regularization.> For fixed
-    <math|\<alpha\>>, local total variation convergence
-    <math|Q<rsub|\<alpha\>,\<delta\>>\<to\>Q<rsub|\<alpha\>>> follows by a
-    three-step approximation: use a large finite interval and the boundary
-    bound, pass its regularized Gibbs density to the Coulomb density, and
-    then use the boundary bound again. Those bounds are uniform in
-    <math|\<delta\>>. Gaussian domination gives uniform integrability of each
-    fixed increment covariance. The prediction and moment estimates used
+    <strong|3. Removing the regularization.> For fixed <math|\<alpha\>>,
+    local total variation convergence <math|Q<rsub|\<alpha\>,\<delta\>>\<to\>Q<rsub|\<alpha\>>>
+    follows by a three-step approximation: use a large finite interval and
+    the boundary bound, pass its regularized Gibbs density to the Coulomb
+    density, and then use the boundary bound again. Those bounds are uniform
+    in <math|\<delta\>>. Gaussian domination gives uniform integrability of
+    each fixed increment covariance. The prediction and moment estimates used
     in<nbsp><eqref|eq:green-kubo> are also uniform in <math|\<delta\>> at
     fixed <math|\<alpha\>>, so the covariance series have a common summable
     tail. Termwise convergence and that tail bound prove
@@ -6277,9 +6284,9 @@
     interior and exterior positions in the same spatial coordinates, the
     entire conditional reward is
 
-    <\align*>
-      <tformat|<table|<row|<cell|U<rsub|J><around|(|\<omega\>|)>>|<cell|=<big|int><rsub|a><rsup|b><around*|[|e<rsup|-<around|(|t-a|)>>*<around|(|\<varphi\><rsub|\<delta\>>\<ast\>\<nu\><rsup|<math-up|L>>|)><around|(|\<omega\><rsub|t>|)>+e<rsup|-<around|(|b-t|)>>*<around|(|\<varphi\><rsub|\<delta\>>\<ast\>\<nu\><rsup|<math-up|R>>|)><around|(|\<omega\><rsub|t>|)>|]>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>+<big|int><rsub|a\<less\>s\<less\>t\<less\>b>e<rsup|-<around|(|t-s|)>>*\<varphi\><rsub|\<delta\>>*<around|(|\<omega\><rsub|t>-\<omega\><rsub|s>|)>\<mathd\>s\<mathd\>t.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|U<rsub|J><around|(|\<omega\>|)>>|<cell|=<big|int><rsub|a><rsup|b><around*|[|e<rsup|-<around|(|t-a|)>>*<around|(|\<varphi\><rsub|\<delta\>>\<ast\>\<nu\><rsup|<math-up|L>>|)><around|(|\<omega\><rsub|t>|)>+e<rsup|-<around|(|b-t|)>>*<around|(|\<varphi\><rsub|\<delta\>>\<ast\>\<nu\><rsup|<math-up|R>>|)><around|(|\<omega\><rsub|t>|)>|]>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>+<big|int><rsub|a\<less\>s\<less\>t\<less\>b>e<rsup|-<around|(|t-s|)>>*\<varphi\><rsub|\<delta\>>*<around|(|\<omega\><rsub|t>-\<omega\><rsub|s>|)>\<mathd\>s\<mathd\>t.>>>>>
+    </equation*>
 
     Terms involving only exterior times have cancelled from the conditional
     density. Every remaining term is nonnegative; no bound on the exterior
@@ -6371,9 +6378,9 @@
     <math|H=\<ell\>/2>. The one-body and within-half time integrals are,
     respectively,
 
-    <\align*>
-      <tformat|<table|<row|<cell|<big|int><rsub|0><rsup|H><around|[|u*<around|(|1-u/H|)>|]><rsup|-\<gamma\>>\<mathd\>u>|<cell|=H<rsup|1-\<gamma\>>*<big|int><rsub|0><rsup|1><around|[|v*<around|(|1-v|)>|]><rsup|-\<gamma\>>\<mathd\>v,>>|<row|<cell|<big|int><rsub|0><rsup|H><around|(|H-h|)>*<around|[|h*<around|(|1-h/H|)>|]><rsup|-\<gamma\>>\<mathd\>h>|<cell|=H<rsup|2-\<gamma\>>*<big|int><rsub|0><rsup|1>v<rsup|-\<gamma\>>*<around|(|1-v|)><rsup|1-\<gamma\>>\<mathd\>v.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<big|int><rsub|0><rsup|H><around|[|u*<around|(|1-u/H|)>|]><rsup|-\<gamma\>>\<mathd\>u>|<cell|=H<rsup|1-\<gamma\>>*<big|int><rsub|0><rsup|1><around|[|v*<around|(|1-v|)>|]><rsup|-\<gamma\>>\<mathd\>v,>>|<row|<cell|<big|int><rsub|0><rsup|H><around|(|H-h|)>*<around|[|h*<around|(|1-h/H|)>|]><rsup|-\<gamma\>>\<mathd\>h>|<cell|=H<rsup|2-\<gamma\>>*<big|int><rsub|0><rsup|1>v<rsup|-\<gamma\>>*<around|(|1-v|)><rsup|1-\<gamma\>>\<mathd\>v.>>>>>
+    </equation*>
 
     Both unit-interval integrals are finite. Across the independent halves
     the variance is the sum of the two point variances; bounding its negative
@@ -6428,7 +6435,7 @@
   </theorem>
 
   <\proof>
-    <with|font-series|bold|1. The Coulomb response coefficient.>
+    <strong|1. The Coulomb response coefficient.>
 
     At fixed <math|\<alpha\>,r\<gtr\>0>, local total variation convergence
     <math|Q<rsub|\<alpha\>,\<delta\>>\<to\>Q<rsub|\<alpha\>>> gives
@@ -6468,8 +6475,8 @@
     and the response theorem gives <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<leqslant\>\<cal-A\><rsub|\<alpha\>>>.
     The same bound already yields <math|\<cal-A\><rsub|\<alpha\>>\<leqslant\>C*<around|(|1+\<alpha\><rsup|4>|)>>.
 
-    <with|font-series|bold|2. The upper bound uses only contact monotonicity
-    and fixed times.> Put <math|\<varepsilon\>=\<alpha\><rsup|-2>> and let
+    <strong|2. The upper bound uses only contact monotonicity and fixed
+    times.> Put <math|\<varepsilon\>=\<alpha\><rsup|-2>> and let
     <math|q<rsub|\<varepsilon\>>*<around|(|t,z|)>> denote the density of
     <math|Y<rsub|t>=\<alpha\>*<around|(|X<rsub|t/\<alpha\><rsup|2>>-X<rsub|0>|)>>
     under the actual law. The density scaling is exactly
@@ -6534,7 +6541,9 @@
     <math|<big|int><rsub|x><rsup|\<infty\>>e<rsup|-r>*r<rsup|2>\<mathd\>r=e<rsup|-x>*<around|(|x<rsup|2>+2*x+2|)>>
     give
 
-    <align|<tformat|<table|<row|<cell|<frac|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>|\<alpha\><rsup|4>>>|<cell|\<leqslant\><frac|\<cal-A\><rsub|\<alpha\>>|\<alpha\><rsup|4>>>>|<row|<cell|>|<cell|\<leqslant\>\<varepsilon\><rsup|2>+C*\<varepsilon\><rsup|3>*<around|(|A<rsup|3>+A<rsup|3/2>|)>+<frac|4*\<pi\>|3>*q<rsub|\<varepsilon\>>*<around|(|A,0|)>*e<rsup|-\<varepsilon\>*A>*<around*|(|<around|(|\<varepsilon\>*A|)><rsup|2>+2*\<varepsilon\>*A+2|)>.<eq-number><label|eq:upper-mass-finite-epsilon>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<frac|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>|\<alpha\><rsup|4>>>|<cell|\<leqslant\><frac|\<cal-A\><rsub|\<alpha\>>|\<alpha\><rsup|4>>>>|<row|<cell|>|<cell|\<leqslant\>\<varepsilon\><rsup|2>+C*\<varepsilon\><rsup|3>*<around|(|A<rsup|3>+A<rsup|3/2>|)>+<frac|4*\<pi\>|3>*q<rsub|\<varepsilon\>>*<around|(|A,0|)>*e<rsup|-\<varepsilon\>*A>*<around*|(|<around|(|\<varepsilon\>*A|)><rsup|2>+2*\<varepsilon\>*A+2|)>.>>>>><label|eq:upper-mass-finite-epsilon>
+    </equation>
 
     First send <math|\<varepsilon\>*\<downarrow\>*0> at fixed <math|A>. This
     proves
@@ -6739,9 +6748,10 @@
     <math|<big|int><rsub|0><rsup|1>w<rsup|2>\<mathd\>w=1/3>, the bounded BD
     formula therefore yields
 
-    <\align*>
-      <tformat|<table|<row|<cell|log \<bbb-E\><rsub|\<bbb-W\>>*e<rsup|F>>|<cell|\<geqslant\>M*<around*|(|1-<frac|a<rsup|2>|2*\<kappa\>>|)>-<frac|9|4>*\<kappa\>>>|<row|<cell|>|<cell|\<geqslant\><around|(|1-\<eta\>|)>*M,>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|log
+      \<bbb-E\><rsub|\<bbb-W\>>*e<rsup|F>>|<cell|\<geqslant\>M*<around*|(|1-<frac|a<rsup|2>|2*\<kappa\>>|)>-<frac|9|4>*\<kappa\>>>|<row|<cell|>|<cell|\<geqslant\><around|(|1-\<eta\>|)>*M,>>>>>
+    </equation*>
 
     provided <math|L\<geqslant\>9/<around|(|2*\<gamma\>*A*\<eta\><rsup|2>|)>>.
     The drift is admissible since its displayed expected energy is finite.
@@ -6762,9 +6772,9 @@
     Markov inequality and <math|\<bbb-E\>*e<rsup|\<theta\>*N>=exp
     <around|{|m*<around|(|e<rsup|\<theta\>>-1|)>|}>> give, uniformly here,
 
-    <\align*>
-      <tformat|<table|<row|<cell|m\<geqslant\><around|(|1-2*\<eta\>|)>*M>|<cell|<space|0.27em>\<Longrightarrow\>\<bbb-P\>*<around|{|N\<less\><around|(|1-3*\<eta\>|)>*M|}>\<leqslant\>e<rsup|-c<rsub|0>*\<eta\><rsup|2>*M>,>>|<row|<cell|m\<leqslant\><around|(|1-4*\<eta\>|)>*M>|<cell|<space|0.27em>\<Longrightarrow\>\<bbb-P\>*<around|{|N\<geqslant\><around|(|1-3*\<eta\>|)>*M|}>\<leqslant\>e<rsup|-c<rsub|0>*\<eta\><rsup|2>*M>,>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|m\<geqslant\><around|(|1-2*\<eta\>|)>*M>|<cell|<space|0.27em>\<Longrightarrow\>\<bbb-P\>*<around|{|N\<less\><around|(|1-3*\<eta\>|)>*M|}>\<leqslant\>e<rsup|-c<rsub|0>*\<eta\><rsup|2>*M>,>>|<row|<cell|m\<leqslant\><around|(|1-4*\<eta\>|)>*M>|<cell|<space|0.27em>\<Longrightarrow\>\<bbb-P\>*<around|{|N\<geqslant\><around|(|1-3*\<eta\>|)>*M|}>\<leqslant\>e<rsup|-c<rsub|0>*\<eta\><rsup|2>*M>,>>>>>
+    </equation*>
 
     for a numerical <math|c<rsub|0>\<gtr\>0>. These follow, for example, by
     using the lower-tail bound <math|e<rsup|-x<rsup|2>/<around|(|2*m|)>>> and
@@ -6854,9 +6864,9 @@
   bounds in Lemma<nbsp><reference|lem:profile-global-regularity>. For the
   actual path define the contrast process
 
-  <\align>
-    <tformat|<table|<row|<cell|H<rsub|t><around|(|c|)>>|<cell|=M<rsub|t><around|(|c|)>+Z<rsub|t><around|(|c|)>,>>|<row|<cell|M<rsub|t><around|(|c|)>>|<cell|=<frac|\<varepsilon\>|2>*<big|int><rsub|\<bbb-R\>>e<rsup|-\<varepsilon\><around|\||t-s|\|>>*U<rsub|c><around|(|Y<rsub|s>|)>\<mathd\>s,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|t><around|(|c|)>*Z<rsub|s><around|(|d|)>|]>>|<cell|=<frac|\<varepsilon\>|4>*e<rsup|-\<varepsilon\><around|\||t-s|\|>>*<around|\<langle\>|f<rsub|c>,f<rsub|d>|\<rangle\>>.<eq-number><label|eq:actual-contrast-process>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|H<rsub|t><around|(|c|)>>|<cell|=M<rsub|t><around|(|c|)>+Z<rsub|t><around|(|c|)>,>>|<row|<cell|M<rsub|t><around|(|c|)>>|<cell|=<frac|\<varepsilon\>|2>*<big|int><rsub|\<bbb-R\>>e<rsup|-\<varepsilon\><around|\||t-s|\|>>*U<rsub|c><around|(|Y<rsub|s>|)>\<mathd\>s,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|t><around|(|c|)>*Z<rsub|s><around|(|d|)>|]>>|<cell|=<frac|\<varepsilon\>|4>*e<rsup|-\<varepsilon\><around|\||t-s|\|>>*<around|\<langle\>|f<rsub|c>,f<rsub|d>|\<rangle\>>.>>>>><label|eq:actual-contrast-process>
+  </equation>
 
   The centred Gaussian process <math|Z> is independent of the path. It has
   continuous time paths and locally smooth spatial versions. This defines all
@@ -6924,11 +6934,11 @@
   this notation does not require an <math|L<rsup|2>>-valued field <math|F>.
   For <math|\<tau\>\<geqslant\>1> define the broad-anchor test by
 
-  <\align>
-    <tformat|<table|<row|<cell|\<nu\><rsub|\<beta\>,\<tau\>,x,F><around|(|\<mathd\>c|)>>|<cell|=<frac|exp
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|\<nu\><rsub|\<beta\>,\<tau\>,x,F><around|(|\<mathd\>c|)>>|<cell|=<frac|exp
     <around|{|\<beta\>*H<rsub|F><around|(|c|)>-<around|\||c-x|\|><rsup|2>/<around|(|2*\<tau\><rsup|2>|)>|}>\<mathd\>c|<big|int>exp
-    <around|{|\<beta\>*H<rsub|F><around|(|z|)>-<around|\||z-x|\|><rsup|2>/<around|(|2*\<tau\><rsup|2>|)>|}>\<mathd\>z>,>>|<row|<cell|\<Phi\><rsub|\<beta\>,\<tau\>,e><around|(|x,F|)>>|<cell|=e\<cdot\><around*|(|<big|int>c*<space|0.17em>\<nu\><rsub|\<beta\>,\<tau\>,x,F><around|(|\<mathd\>c|)>-x|)>.<eq-number><label|eq:broad-anchor-test>>>>>
-  </align>
+    <around|{|\<beta\>*H<rsub|F><around|(|z|)>-<around|\||z-x|\|><rsup|2>/<around|(|2*\<tau\><rsup|2>|)>|}>\<mathd\>z>,>>|<row|<cell|\<Phi\><rsub|\<beta\>,\<tau\>,e><around|(|x,F|)>>|<cell|=e\<cdot\><around*|(|<big|int>c*<space|0.17em>\<nu\><rsub|\<beta\>,\<tau\>,x,F><around|(|\<mathd\>c|)>-x|)>.>>>>><label|eq:broad-anchor-test>
+  </equation>
 
   Its exact derivatives are
 
@@ -7335,9 +7345,9 @@
     and <math|r<rsub|\<varepsilon\>,\<delta\>>=<big|int><rsub|0><rsup|\<infty\>>\<varepsilon\><rsup|2>*t*e<rsup|-\<varepsilon\>*t>*a<rsub|\<delta\>><around|(|t|)>\<mathd\>t>.
     Integration of the cosine gives
 
-    <\align*>
-      <tformat|<table|<row|<cell|e<rsub|\<varepsilon\>,\<delta\>>-r<rsub|\<varepsilon\>,\<delta\>>>|<cell|=<big|int><frac|2*\<varepsilon\><rsup|2>*\<omega\><rsup|2>|<around|(|\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)><rsup|2>>*<space|0.17em>\<mu\><rsub|\<delta\>><around|(|\<mathd\>\<omega\>|)>,>>|<row|<cell|e<rsub|2*\<varepsilon\>,\<delta\>>-e<rsub|\<varepsilon\>,\<delta\>>>|<cell|=<big|int><frac|3*\<varepsilon\><rsup|2>*\<omega\><rsup|2>|<around|(|4*\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)>*<around|(|\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)>>*<space|0.17em>\<mu\><rsub|\<delta\>><around|(|\<mathd\>\<omega\>|)>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|e<rsub|\<varepsilon\>,\<delta\>>-r<rsub|\<varepsilon\>,\<delta\>>>|<cell|=<big|int><frac|2*\<varepsilon\><rsup|2>*\<omega\><rsup|2>|<around|(|\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)><rsup|2>>*<space|0.17em>\<mu\><rsub|\<delta\>><around|(|\<mathd\>\<omega\>|)>,>>|<row|<cell|e<rsub|2*\<varepsilon\>,\<delta\>>-e<rsub|\<varepsilon\>,\<delta\>>>|<cell|=<big|int><frac|3*\<varepsilon\><rsup|2>*\<omega\><rsup|2>|<around|(|4*\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)>*<around|(|\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)>>*<space|0.17em>\<mu\><rsub|\<delta\>><around|(|\<mathd\>\<omega\>|)>.>>>>>
+    </equation*>
 
     Since <math|4*\<varepsilon\><rsup|2>+\<omega\><rsup|2>\<leqslant\>4*<around|(|\<varepsilon\><rsup|2>+\<omega\><rsup|2>|)>>,
 
@@ -7744,9 +7754,9 @@
     <math|<around|(|E<rsub|0>\<cup\>E<rsub|1>|)><rsup|c>>. Put
     <math|p=\<kappa\>*<sqrt|A*B/3>\<gtr\>6>. The preceding estimates give
 
-    <\align>
-      <tformat|<table|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|0>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|-2>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/\<varepsilon\>>,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|1>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|p-2>*L<rsub|\<varepsilon\>><rsup|2>,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|2>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|-5>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/<around|(|2*<sqrt|\<varepsilon\>>|)>>.<eq-number><label|eq:main-exceptional-energy-bounds>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|0>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|-2>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/\<varepsilon\>>,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|1>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|p-2>*L<rsub|\<varepsilon\>><rsup|2>,>>|<row|<cell|\<bbb-E\>*<around|[|Z<rsub|\<varepsilon\>><rsup|<math-up|br>>*<with|math-font-family|bf|1><rsub|E<rsub|2>>|]>>|<cell|\<leqslant\>C*\<varepsilon\><rsup|-5>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/<around|(|2*<sqrt|\<varepsilon\>>|)>>.>>>>><label|eq:main-exceptional-energy-bounds>
+    </equation>
 
     For the third line, apply Cauchy\USchwarz conditionally on the entire
     particle path:
@@ -8526,9 +8536,9 @@
 
     Continuity at zero and the uniform density bound imply
 
-    <\align*>
-      <tformat|<table|<row|<cell|U<rsub|t><around|(|0|)>-U<rsub|t><around|(|z|)>>|<cell|=<frac|2*\<pi\>|3>*f<rsub|t><around|(|0|)><around|\||z|\|><rsup|2>+o<rsub|t><around|(|<around|\||z|\|><rsup|2>|)>,>>|<row|<cell|0\<leqslant\>U<rsub|t><around|(|0|)>-U<rsub|t><around|(|z|)>>|<cell|\<leqslant\><frac|2*\<pi\>|3><around|\<\|\|\>|f<rsub|t>|\<\|\|\>><rsub|\<infty\>><around|\||z|\|><rsup|2>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|U<rsub|t><around|(|0|)>-U<rsub|t><around|(|z|)>>|<cell|=<frac|2*\<pi\>|3>*f<rsub|t><around|(|0|)><around|\||z|\|><rsup|2>+o<rsub|t><around|(|<around|\||z|\|><rsup|2>|)>,>>|<row|<cell|0\<leqslant\>U<rsub|t><around|(|0|)>-U<rsub|t><around|(|z|)>>|<cell|\<leqslant\><frac|2*\<pi\>|3><around|\<\|\|\>|f<rsub|t>|\<\|\|\>><rsub|\<infty\>><around|\||z|\|><rsup|2>.>>>>>
+    </equation*>
 
     The energies are finite; near time zero the bounded-potential Gaussian
     kernel also gives <math|U<rsub|t><around|(|0|)>\<leqslant\>C*t<rsup|-1/2>>.
@@ -9069,9 +9079,9 @@
     <math|<around|(|0,\<infty\>|)><rsup|2>>. Monotone convergence and the
     changes of variables <math|v=u*<sqrt|r>> give
 
-    <\align*>
-      <tformat|<table|<row|<cell|J<rsub|\<varepsilon\>>>|<cell|=\<gamma\>*\<varepsilon\>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*r<rsup|2>*<big|int><rsub|0><rsup|\<infty\>><frac|u<rsup|2>|<around|(|1+u<rsup|2>*r|)><rsup|5/2>>\<mathd\>u\<mathd\>r>>|<row|<cell|>|<cell|=<frac|\<gamma\>*\<varepsilon\>|3>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*<sqrt|r>\<mathd\>r=<frac|1|3*<sqrt|2*\<varepsilon\>>>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|J<rsub|\<varepsilon\>>>|<cell|=\<gamma\>*\<varepsilon\>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*r<rsup|2>*<big|int><rsub|0><rsup|\<infty\>><frac|u<rsup|2>|<around|(|1+u<rsup|2>*r|)><rsup|5/2>>\<mathd\>u\<mathd\>r>>|<row|<cell|>|<cell|=<frac|\<gamma\>*\<varepsilon\>|3>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*<sqrt|r>\<mathd\>r=<frac|1|3*<sqrt|2*\<varepsilon\>>>.>>>>>
+    </equation*>
 
     Here <math|<big|int><rsub|0><rsup|\<infty\>>v<rsup|2>*<around|(|1+v<rsup|2>|)><rsup|-5/2>\<mathd\>v=1/3>,
     as seen by putting <math|w=v/<sqrt|1+v<rsup|2>>>; the remaining Gaussian
@@ -9273,9 +9283,9 @@
     valid for every current with the edges held fixed. On the exceptional
     path event use zero current. Taking the joint expectation therefore gives
 
-    <\align>
-      <tformat|<table|<row|<cell|<frac|\<bbb-E\><rsub|\<Pi\>>*R<rsub|\<omega\>>*<around|(|0,T|)>|T>>|<cell|\<leqslant\><frac|4|T>+<frac|16*n|q*T>+<frac|4*n|a<rsup|2>*T>+n*e<rsup|-q/48>+C*<around|(|n+1|)>*e<rsup|-c*\<alpha\><rsup|2>>>>|<row|<cell|>|<cell|\<leqslant\>C<rprime|'>*\<alpha\><rsup|-2>.<eq-number><label|eq:quadratic-finite-resistance>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<frac|\<bbb-E\><rsub|\<Pi\>>*R<rsub|\<omega\>>*<around|(|0,T|)>|T>>|<cell|\<leqslant\><frac|4|T>+<frac|16*n|q*T>+<frac|4*n|a<rsup|2>*T>+n*e<rsup|-q/48>+C*<around|(|n+1|)>*e<rsup|-c*\<alpha\><rsup|2>>>>|<row|<cell|>|<cell|\<leqslant\>C<rprime|'>*\<alpha\><rsup|-2>.>>>>><label|eq:quadratic-finite-resistance>
+    </equation>
 
     The constants are uniform in the finite volume and cutoff.
 
@@ -9408,9 +9418,9 @@
     from these new admissible pairs exactly as in the proof of
     Lemma<nbsp><reference|lem:one-chain>. In particular,
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||V<rsub|k><rsup|<around|(|\<ell\>|)>>|\|>>|<cell|\<gtr\>1/4,<space|2em><around|\||U<rsub|k><rsup|<around|(|\<ell\>|)>>\<cap\><around|[|t,t+x|]>|\|>\<geqslant\>x/2*<space|1em><around|(|t\<in\>V<rsub|k><rsup|<around|(|\<ell\>|)>>,<space|0.27em>0\<less\>x\<leqslant\>1/3|)>,>>|<row|<cell|<around|\||G<rsub|k><rsup|<around|(|\<ell\>|)>><around|(|s|)>\<cap\>V<rsub|k+1><rsup|<around|(|\<ell\>|)>>|\|>>|<cell|\<geqslant\>1/8*<space|1em><around|(|s\<in\>U<rsub|k><rsup|<around|(|\<ell\>|)>>|)>.<eq-number><label|eq:many-chain-geometry>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||V<rsub|k><rsup|<around|(|\<ell\>|)>>|\|>>|<cell|\<gtr\>1/4,<space|2em><around|\||U<rsub|k><rsup|<around|(|\<ell\>|)>>\<cap\><around|[|t,t+x|]>|\|>\<geqslant\>x/2*<space|1em><around|(|t\<in\>V<rsub|k><rsup|<around|(|\<ell\>|)>>,<space|0.27em>0\<less\>x\<leqslant\>1/3|)>,>>|<row|<cell|<around|\||G<rsub|k><rsup|<around|(|\<ell\>|)>><around|(|s|)>\<cap\>V<rsub|k+1><rsup|<around|(|\<ell\>|)>>|\|>>|<cell|\<geqslant\>1/8*<space|1em><around|(|s\<in\>U<rsub|k><rsup|<around|(|\<ell\>|)>>|)>.>>>>><label|eq:many-chain-geometry>
+    </equation>
 
     These sets remain fixed during the round.
 
@@ -9606,9 +9616,9 @@
     exceeds <math|T>. The resulting block current <math|j> satisfies,
     uniformly in the exterior volume and cutoff,
 
-    <\align>
-      <tformat|<table|<row|<cell|<frac|\<bbb-E\>*\<frak-E\><rsub|\<omega\>><around|(|j|)>|T>>|<cell|\<leqslant\><frac|4|T>+<frac|C*n|T*N<rsup|2>>+<frac|4*n|T*N*a<rsup|2>>+C*<around|(|n+1|)>*<around|(|N+1|)>*e<rsup|-c*q>+C*<around|(|n+1|)>*e<rsup|-c*\<alpha\><rsup|2>>>>|<row|<cell|>|<cell|\<leqslant\>C<rprime|'>*\<alpha\><rsup|-4>.<eq-number><label|eq:quartic-block-current>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<frac|\<bbb-E\>*\<frak-E\><rsub|\<omega\>><around|(|j|)>|T>>|<cell|\<leqslant\><frac|4|T>+<frac|C*n|T*N<rsup|2>>+<frac|4*n|T*N*a<rsup|2>>+C*<around|(|n+1|)>*<around|(|N+1|)>*e<rsup|-c*q>+C*<around|(|n+1|)>*e<rsup|-c*\<alpha\><rsup|2>>>>|<row|<cell|>|<cell|\<leqslant\>C<rprime|'>*\<alpha\><rsup|-4>.>>>>><label|eq:quartic-block-current>
+    </equation>
 
     The first three terms have order <math|\<alpha\><rsup|-4>>; the remaining
     terms are polynomial factors times decaying exponentials in
@@ -10421,9 +10431,9 @@
     is <math|<around|(|K*h|)><around|(|t|)>>. Its conditional variance and
     its edge resistance cost, averaged per unit time, add up to
 
-    <\align*>
-      <tformat|<table|<row|<cell|>|<cell|<big|int><rsub|L><around|(|r+u<rsup|-2>|)>*w*<around|(|r,u|)><rsup|2>*\<bbb-E\><around*|\||<big|int><rsub|0><rsup|r>h<around|(|t|)>\<mathd\>t|\|><rsup|2>\<mathd\>\<mu\><rsub|\<alpha\>>>>|<row|<cell|>|<cell|<space|25mm>=\<bbb-E\>*<around|[|h<around|(|0|)>*<around|(|K*h|)><around|(|0|)>|]>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|<big|int><rsub|L><around|(|r+u<rsup|-2>|)>*w*<around|(|r,u|)><rsup|2>*\<bbb-E\><around*|\||<big|int><rsub|0><rsup|r>h<around|(|t|)>\<mathd\>t|\|><rsup|2>\<mathd\>\<mu\><rsub|\<alpha\>>>>|<row|<cell|>|<cell|<space|25mm>=\<bbb-E\>*<around|[|h<around|(|0|)>*<around|(|K*h|)><around|(|0|)>|]>.>>>>>
+    </equation*>
 
     The equality follows by integrating the second-moment function of
     <math|h> over the two times in <math|<around|[|0,r|]>>. Thus the total
@@ -10450,13 +10460,13 @@
     Equations<nbsp><eqref|eq:main-current-estimates>,<nbsp><eqref|eq:main-residual-spectrum>,
     and<nbsp><eqref|eq:auxiliary-multiplier> now imply
 
-    <\align*>
-      <tformat|<table|<row|<cell|\<cal-D\><around|(|h|)>>|<cell|\<leqslant\><frac|C|\<alpha\>*log
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-D\><around|(|h|)>>|<cell|\<leqslant\><frac|C|\<alpha\>*log
       U>+<frac|C*U<rsup|2>|\<alpha\><around|(|log
       U|)><rsup|2>>*<big|int><rsub|\<bbb-R\>><frac|\<mathd\>k|1+k<rsup|2>+c*\<alpha\>>>>|<row|<cell|>|<cell|\<leqslant\><frac|C|\<alpha\>*log
       U>+<frac|C*U<rsup|2>|\<alpha\><rsup|3/2><around|(|log
-      U|)><rsup|2>>.>>>>
-    </align*>
+      U|)><rsup|2>>.>>>>>
+    </equation*>
 
     <em|3. Admissible finite-volume currents and the order of limits.> We
     make the stationary resolvent construction explicit, so that it does not
@@ -10824,10 +10834,10 @@
     By Lemma<nbsp><reference|lem:bounded-Pekar-drift> its drift is bounded.
     The conditional entropy\Udrift identity and Girsanov therefore give
 
-    <\align>
-      <tformat|<table|<row|<cell|<frac|1|2*L>*\<bbb-E\>*<big|int><rsub|0><rsup|L><around|\||b<rsub|t><rsup|\<varepsilon\>>-b<rsub|\<psi\>>*<around|(|Y<rsub|t>-a<rsub|0>|)>|\|><rsup|2>\<mathd\>t>|<cell|=<frac|1|L>*\<bbb-E\><math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\><math-ss|Pek><rsub|-a<rsub|0>><rsup|L>|)>>>|<row|<cell|>|<cell|=h<around|(|Q<rsub|\<varepsilon\>>|)>+\<lambda\><rsub|\<ast\>>-<frac|1|L>*\<bbb-E\>*<big|int><rsub|0><rsup|L>V*<around|(|Y<rsub|t>-a<rsub|0>|)>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>-<frac|1|L>*\<bbb-E\>*log
-      <frac|\<psi\>*<around|(|Y<rsub|L>-a<rsub|0>|)>|\<psi\>*<around|(|-a<rsub|0>|)>>.<eq-number><label|eq:frozen-Pekar-drift-identity>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<frac|1|2*L>*\<bbb-E\>*<big|int><rsub|0><rsup|L><around|\||b<rsub|t><rsup|\<varepsilon\>>-b<rsub|\<psi\>>*<around|(|Y<rsub|t>-a<rsub|0>|)>|\|><rsup|2>\<mathd\>t>|<cell|=<frac|1|L>*\<bbb-E\><math-up|Ent><around|(|Q<rsub|L><rsup|\<omega\>>\<mid\><math-ss|Pek><rsub|-a<rsub|0>><rsup|L>|)>>>|<row|<cell|>|<cell|=h<around|(|Q<rsub|\<varepsilon\>>|)>+\<lambda\><rsub|\<ast\>>-<frac|1|L>*\<bbb-E\>*<big|int><rsub|0><rsup|L>V*<around|(|Y<rsub|t>-a<rsub|0>|)>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>-<frac|1|L>*\<bbb-E\>*log
+      <frac|\<psi\>*<around|(|Y<rsub|L>-a<rsub|0>|)>|\<psi\>*<around|(|-a<rsub|0>|)>>.>>>>><label|eq:frozen-Pekar-drift-identity>
+    </equation>
 
     For clarity, the first equality follows by writing the logarithmic
     reference density as <math|<big|int>b<rsub|\<psi\>>*<around|(|Y<rsub|t>-a<rsub|0>|)>\<cdot\>\<mathd\>Y<rsub|t>-<frac|1|2>*<big|int><around|\||b<rsub|\<psi\>>*<around|(|Y<rsub|t>-a<rsub|0>|)>|\|><rsup|2>\<mathd\>t>.
@@ -11283,7 +11293,9 @@
     Consequently, uniformly in <math|s\<in\>\<bbb-R\>>,
     <math|T\<geqslant\>1>, and <math|u\<geqslant\>0>,
 
-    <align|<tformat|<table|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|D<around|(|\<nu\><rsub|s>|)>\<gtr\>u|)>>|<cell|\<leqslant\>C*e<rsup|-c*u<rsup|2>>,>>|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|T<rsup|-2>*D<around|(|\<Lambda\><rsub|s,T>|)>\<gtr\>u|)>>|<cell|\<leqslant\>C*e<rsup|-c*u<rsup|2>>.<eq-number><label|eq:cloud-energy-tails>>>>>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|D<around|(|\<nu\><rsub|s>|)>\<gtr\>u|)>>|<cell|\<leqslant\>C*e<rsup|-c*u<rsup|2>>,>>|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|T<rsup|-2>*D<around|(|\<Lambda\><rsub|s,T>|)>\<gtr\>u|)>>|<cell|\<leqslant\>C*e<rsup|-c*u<rsup|2>>.>>>>><label|eq:cloud-energy-tails>
+    </equation>
 
     In particular, for <math|h\<geqslant\>1> and <math|r\<gtr\>0>,
 
@@ -11531,25 +11543,25 @@
     with <math|\<tau\><rsup|\<varepsilon\>>=0> if the initial cloud is
     outside this neighbourhood. For deterministic <math|T,R\<gtr\>0> set
 
-    <\align*>
-      <tformat|<table|<row|<cell|p<rsub|\<varepsilon\>>*<around|(|T,R|)>>|<cell|=Q<rsub|\<varepsilon\>>*<around*|(|\<tau\><rsup|\<varepsilon\>>\<leqslant\>T<space|0.27em><text|or><space|0.27em><around|\||z<rsub|0>|\|>+<around|\||z<rsub|T>|\|>\<gtr\>R|)>,>>|<row|<cell|J<rsub|\<varepsilon\>><around|(|T|)><rsup|2>>|<cell|=<frac|1|T>*\<bbb-E\><around*|\||<big|int><rsub|0><rsup|T><with|math-font-family|bf|1><rsub|<around|{|s\<less\>\<tau\><rsup|\<varepsilon\>>|}>>*\<cal-E\><rsub|s><rsup|\<varepsilon\>>\<mathd\>s|\|><rsup|2>,>>|<row|<cell|B<rsub|\<varepsilon\>>>|<cell|=\<bbb-E\><around|\<\|\|\>|\<nabla\>*\<chi\><around|(|z<rsub|0>|)>|\<\|\|\>><rsub|<math-up|F>><rsup|2>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|p<rsub|\<varepsilon\>>*<around|(|T,R|)>>|<cell|=Q<rsub|\<varepsilon\>>*<around*|(|\<tau\><rsup|\<varepsilon\>>\<leqslant\>T<space|0.27em><text|or><space|0.27em><around|\||z<rsub|0>|\|>+<around|\||z<rsub|T>|\|>\<gtr\>R|)>,>>|<row|<cell|J<rsub|\<varepsilon\>><around|(|T|)><rsup|2>>|<cell|=<frac|1|T>*\<bbb-E\><around*|\||<big|int><rsub|0><rsup|T><with|math-font-family|bf|1><rsub|<around|{|s\<less\>\<tau\><rsup|\<varepsilon\>>|}>>*\<cal-E\><rsub|s><rsup|\<varepsilon\>>\<mathd\>s|\|><rsup|2>,>>|<row|<cell|B<rsub|\<varepsilon\>>>|<cell|=\<bbb-E\><around|\<\|\|\>|\<nabla\>*\<chi\><around|(|z<rsub|0>|)>|\<\|\|\>><rsub|<math-up|F>><rsup|2>.>>>>>
+    </equation*>
 
     Here <math|\<cal-E\><rsup|\<varepsilon\>>> is the local error from
     Corollary<nbsp><reference|cor:local-transfer-L2>. Then
 
-    <\align>
-      <tformat|<table|<row|<cell|<frac|\<sigma\><rsub|\<alpha\>>|\<varepsilon\>>>|<cell|\<leqslant\><sqrt|<frac|B<rsub|\<varepsilon\>>|3*a<rsub|<math-up|P>><rsup|2>>>+<frac|J<rsub|\<varepsilon\>><around|(|T|)>|<sqrt|3>>+<frac|R+C*\<varepsilon\>|\<varepsilon\>*<sqrt|3*T>>>>|<row|<cell|>|<cell|<space|1em>+<frac|C|\<varepsilon\>>*<sqrt|p<rsub|\<varepsilon\>>*<around|(|T,R|)>*log
-      <frac|e|p<rsub|\<varepsilon\>>*<around|(|T,R|)>>>,<space|2em>\<varepsilon\>=\<alpha\><rsup|-2>.<eq-number><label|eq:finite-time-mass-criterion>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<frac|\<sigma\><rsub|\<alpha\>>|\<varepsilon\>>>|<cell|\<leqslant\><sqrt|<frac|B<rsub|\<varepsilon\>>|3*a<rsub|<math-up|P>><rsup|2>>>+<frac|J<rsub|\<varepsilon\>><around|(|T|)>|<sqrt|3>>+<frac|R+C*\<varepsilon\>|\<varepsilon\>*<sqrt|3*T>>>>|<row|<cell|>|<cell|<space|1em>+<frac|C|\<varepsilon\>>*<sqrt|p<rsub|\<varepsilon\>>*<around|(|T,R|)>*log
+      <frac|e|p<rsub|\<varepsilon\>>*<around|(|T,R|)>>>,<space|2em>\<varepsilon\>=\<alpha\><rsup|-2>.>>>>><label|eq:finite-time-mass-criterion>
+    </equation>
 
     In particular it suffices to find <math|T<rsub|\<varepsilon\>>,R<rsub|\<varepsilon\>>>
     such that
 
-    <\align>
-      <tformat|<table|<row|<cell|>|<cell|J<rsub|\<varepsilon\>><around|(|T<rsub|\<varepsilon\>>|)>\<to\>0,<space|2em><frac|R<rsub|\<varepsilon\>>+\<varepsilon\>|\<varepsilon\>*<sqrt|T<rsub|\<varepsilon\>>>>\<to\>0,>>|<row|<cell|>|<cell|p<rsub|\<varepsilon\>>*<around|(|T<rsub|\<varepsilon\>>,R<rsub|\<varepsilon\>>|)>*log
-      <frac|e|p<rsub|\<varepsilon\>>*<around|(|T<rsub|\<varepsilon\>>,R<rsub|\<varepsilon\>>|)>>=o<around|(|\<varepsilon\><rsup|2>|)><eq-number><label|eq:stopped-mass-hypotheses>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|J<rsub|\<varepsilon\>><around|(|T<rsub|\<varepsilon\>>|)>\<to\>0,<space|2em><frac|R<rsub|\<varepsilon\>>+\<varepsilon\>|\<varepsilon\>*<sqrt|T<rsub|\<varepsilon\>>>>\<to\>0,>>|<row|<cell|>|<cell|p<rsub|\<varepsilon\>>*<around|(|T<rsub|\<varepsilon\>>,R<rsub|\<varepsilon\>>|)>*log
+      <frac|e|p<rsub|\<varepsilon\>>*<around|(|T<rsub|\<varepsilon\>>,R<rsub|\<varepsilon\>>|)>>=o<around|(|\<varepsilon\><rsup|2>|)>>>>>><label|eq:stopped-mass-hypotheses>
+    </equation>
 
     to conclude <math|liminf<rsub|\<alpha\>\<to\>\<infty\>>
     \<alpha\><rsup|-4>*m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<geqslant\>c<rsub|<math-up|P>>>,
@@ -11866,15 +11878,15 @@
     zero. Then, with <math|w=D<rsub|F>*\<ell\>> on the support of
     <math|\<beta\>>,
 
-    <\align>
-      <tformat|<table|<row|<cell|e+\<nabla\><rsub|x>*\<phi\>>|<cell|=<around|(|1-\<beta\>|)>*e+\<ell\>*\<nabla\><rsub|x>*\<beta\>,>>|<row|<cell|D<rsub|F>*\<phi\>>|<cell|=\<beta\>*w+\<ell\>*D<rsub|F>*\<beta\>.<eq-number><label|eq:field-cutoff-derivatives>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|e+\<nabla\><rsub|x>*\<phi\>>|<cell|=<around|(|1-\<beta\>|)>*e+\<ell\>*\<nabla\><rsub|x>*\<beta\>,>>|<row|<cell|D<rsub|F>*\<phi\>>|<cell|=\<beta\>*w+\<ell\>*D<rsub|F>*\<beta\>.>>>>><label|eq:field-cutoff-derivatives>
+    </equation>
 
     In particular,
 
-    <\align>
-      <tformat|<table|<row|<cell|\<cal-J\><rsub|\<varepsilon\>><around|(|\<phi\>;e|)>>|<cell|\<leqslant\><around*|(|<around|\<\|\|\>|1-\<beta\>|\<\|\|\>><rsub|2>+<around|\<\|\|\>|\<ell\>*\<nabla\><rsub|x>*\<beta\>|\<\|\|\>><rsub|2>|)><rsup|2>+<frac|\<varepsilon\><rsup|2>|2>*<around*|(|<around|\<\|\|\>|\<beta\>*w|\<\|\|\>><rsub|2>+<around|\<\|\|\>|\<ell\>*D<rsub|F>*\<beta\>|\<\|\|\>><rsub|2>|)><rsup|2>,>>|<row|<cell|\<cal-J\><rsub|\<varepsilon\>><around|(|\<phi\>;e|)>>|<cell|\<geqslant\>\<pi\>*<around|{|\<beta\>=0|}>.<eq-number><label|eq:field-cutoff-cost>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<cal-J\><rsub|\<varepsilon\>><around|(|\<phi\>;e|)>>|<cell|\<leqslant\><around*|(|<around|\<\|\|\>|1-\<beta\>|\<\|\|\>><rsub|2>+<around|\<\|\|\>|\<ell\>*\<nabla\><rsub|x>*\<beta\>|\<\|\|\>><rsub|2>|)><rsup|2>+<frac|\<varepsilon\><rsup|2>|2>*<around*|(|<around|\<\|\|\>|\<beta\>*w|\<\|\|\>><rsub|2>+<around|\<\|\|\>|\<ell\>*D<rsub|F>*\<beta\>|\<\|\|\>><rsub|2>|)><rsup|2>,>>|<row|<cell|\<cal-J\><rsub|\<varepsilon\>><around|(|\<phi\>;e|)>>|<cell|\<geqslant\>\<pi\>*<around|{|\<beta\>=0|}>.>>>>><label|eq:field-cutoff-cost>
+    </equation>
 
     All norms refer to <math|\<pi\>> and all expressions involving the local
     coordinate are extended by zero where necessary.
@@ -11898,11 +11910,11 @@
     admissible, globally defined tests <math|\<phi\><rsub|\<varepsilon\>,j,e>>,
     for each unit direction <math|e>, such that
 
-    <\align>
-      <tformat|<table|<row|<cell|sup<rsub|j><around|\<\|\|\>|\<phi\><rsub|\<varepsilon\>,j,e>|\<\|\|\>><rsub|L<rsup|2><around|(|\<pi\><rsub|\<varepsilon\>,j>|)>>>|<cell|\<leqslant\>C<rsub|\<varepsilon\>>\<less\>\<infty\>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|sup<rsub|j><around|\<\|\|\>|\<phi\><rsub|\<varepsilon\>,j,e>|\<\|\|\>><rsub|L<rsup|2><around|(|\<pi\><rsub|\<varepsilon\>,j>|)>>>|<cell|\<leqslant\>C<rsub|\<varepsilon\>>\<less\>\<infty\>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
       <big|int><around|\||e+\<nabla\><rsub|x>*\<phi\><rsub|\<varepsilon\>,j,e>|\|><rsup|2>\<mathd\>\<pi\><rsub|\<varepsilon\>,j>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>*r<rsub|\<varepsilon\>>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
-      <big|int><around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<varepsilon\>,j,e>|\<\|\|\>><rsup|2>\<mathd\>\<pi\><rsub|\<varepsilon\>,j>>|<cell|\<leqslant\>a<rsub|<math-up|P>><rsup|-1>+r<rsub|\<varepsilon\>>,<space|2em>r<rsub|\<varepsilon\>>\<longrightarrow\>0.<eq-number><label|eq:sharp-field-hypotheses>>>>>
-    </align>
+      <big|int><around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<varepsilon\>,j,e>|\<\|\|\>><rsup|2>\<mathd\>\<pi\><rsub|\<varepsilon\>,j>>|<cell|\<leqslant\>a<rsub|<math-up|P>><rsup|-1>+r<rsub|\<varepsilon\>>,<space|2em>r<rsub|\<varepsilon\>>\<longrightarrow\>0.>>>>><label|eq:sharp-field-hypotheses>
+    </equation>
 
     Then <math|limsup<rsub|\<varepsilon\>*\<downarrow\>*0>
     \<sigma\><rsub|\<varepsilon\><rsup|-1/2>><rsup|2>/\<varepsilon\><rsup|2>\<leqslant\>c<rsub|<math-up|P>><rsup|-1>>.
@@ -12767,11 +12779,11 @@
     let <math|\<Phi\><rsub|\<varepsilon\>,j>> be the optimized extensions
     above. Assume
 
-    <\align>
-      <tformat|<table|<row|<cell|sup<rsub|j><around|\<\|\|\>|\<Phi\><rsub|\<varepsilon\>,j>|\<\|\|\>><rsub|2>>|<cell|\<leqslant\>C<rsub|\<varepsilon\>>\<less\>\<infty\>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|sup<rsub|j><around|\<\|\|\>|\<Phi\><rsub|\<varepsilon\>,j>|\<\|\|\>><rsub|2>>|<cell|\<leqslant\>C<rsub|\<varepsilon\>>\<less\>\<infty\>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
       <big|int><rsub|U<rsub|\<varepsilon\>,j>><around|\||a+\<cal-D\><rsub|\<varepsilon\>>*\<ell\><rsub|\<varepsilon\>,j>|\|><rsup|2>\<mathd\>\<pi\><rsub|\<varepsilon\>,j>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>*<around|(|c<rsub|<math-up|P>><rsup|-1>+r<rsub|\<varepsilon\>>|)>,>>|<row|<cell|limsup<rsub|j\<to\>\<infty\>>
-      \<frak-X\><rsub|\<varepsilon\>,j><around|(|U<rsub|\<varepsilon\>,j>,\<ell\><rsub|\<varepsilon\>,j>;e|)>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>*r<rsub|\<varepsilon\>>,<space|2em>r<rsub|\<varepsilon\>>*\<downarrow\>*0.<eq-number><label|eq:extension-recovery-hypotheses>>>>>
-    </align>
+      \<frak-X\><rsub|\<varepsilon\>,j><around|(|U<rsub|\<varepsilon\>,j>,\<ell\><rsub|\<varepsilon\>,j>;e|)>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>*r<rsub|\<varepsilon\>>,<space|2em>r<rsub|\<varepsilon\>>*\<downarrow\>*0.>>>>><label|eq:extension-recovery-hypotheses>
+    </equation>
 
     Then <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>/\<alpha\><rsup|4>\<to\>c<rsub|<math-up|P>>>.
   </proposition>
@@ -12827,9 +12839,9 @@
   admissible tests whenever the indicated glued function is in the global
   form domain. Thus sufficient estimates for sharp recovery are
 
-  <\align>
-    <tformat|<table|<row|<cell|<big|int><rsub|<around|{|r\<less\>s<rsub|1>|}>>q<rsub|v<rsub|1>>\<mathd\>\<pi\>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>/c<rsub|<math-up|P>>+o<around|(|\<varepsilon\><rsup|2>|)>,>>|<row|<cell|<big|int><rsub|<around|{|r\<gtr\>s<rsub|0>|}>>q<rsub|v<rsub|0>>\<mathd\>\<pi\>>|<cell|=o<around|(|\<varepsilon\><rsup|2>|)>,<space|2em>\<varepsilon\><rsup|2>*<big|int><rsub|s<rsub|0>><rsup|s<rsub|1>>k<around|(|s|)><rsup|-1>\<mathd\>s\<longrightarrow\>\<infty\>.<eq-number><label|eq:layer-recovery-targets>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|<big|int><rsub|<around|{|r\<less\>s<rsub|1>|}>>q<rsub|v<rsub|1>>\<mathd\>\<pi\>>|<cell|\<leqslant\>\<varepsilon\><rsup|2>/c<rsub|<math-up|P>>+o<around|(|\<varepsilon\><rsup|2>|)>,>>|<row|<cell|<big|int><rsub|<around|{|r\<gtr\>s<rsub|0>|}>>q<rsub|v<rsub|0>>\<mathd\>\<pi\>>|<cell|=o<around|(|\<varepsilon\><rsup|2>|)>,<space|2em>\<varepsilon\><rsup|2>*<big|int><rsub|s<rsub|0>><rsup|s<rsub|1>>k<around|(|s|)><rsup|-1>\<mathd\>s\<longrightarrow\>\<infty\>.>>>>><label|eq:layer-recovery-targets>
+  </equation>
 
   Indeed <math|A> and <math|B> in the gluing proposition are bounded by the
   first two displayed integrals, and the last condition makes
@@ -13006,11 +13018,11 @@
   variance to be one; this choice is part of the test, not an additional
   model parameter. For <math|\<beta\>\<gtr\>0> define
 
-  <\align>
-    <tformat|<table|<row|<cell|H<rsub|F><around|(|c|)>>|<cell|=<around|\<langle\>|F,f<rsub|c>|\<rangle\>>,<space|2em>\<nu\><rsub|\<beta\>,x,F><around|(|\<mathd\>c|)>=<frac|exp
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|H<rsub|F><around|(|c|)>>|<cell|=<around|\<langle\>|F,f<rsub|c>|\<rangle\>>,<space|2em>\<nu\><rsub|\<beta\>,x,F><around|(|\<mathd\>c|)>=<frac|exp
     <around|{|\<beta\>*H<rsub|F><around|(|c|)>-<around|\||c-x|\|><rsup|2>/2|}>\<mathd\>c|<big|int><rsub|\<bbb-R\><rsup|3>>exp
-    <around|{|\<beta\>*H<rsub|F><around|(|z|)>-<around|\||z-x|\|><rsup|2>/2|}>\<mathd\>z>,>>|<row|<cell|C<rsub|\<beta\>>*<around|(|x,F|)>>|<cell|=<big|int>c*<space|0.17em>\<nu\><rsub|\<beta\>,x,F><around|(|\<mathd\>c|)>,<space|2em>\<phi\><rsub|\<beta\>,e><around|(|x,F|)>=e\<cdot\><around|(|C<rsub|\<beta\>>*<around|(|x,F|)>-x|)>,<space|1em><around|\||e|\|>=1.<eq-number><label|eq:anchored-centre-average>>>>>
-  </align>
+    <around|{|\<beta\>*H<rsub|F><around|(|z|)>-<around|\||z-x|\|><rsup|2>/2|}>\<mathd\>z>,>>|<row|<cell|C<rsub|\<beta\>>*<around|(|x,F|)>>|<cell|=<big|int>c*<space|0.17em>\<nu\><rsub|\<beta\>,x,F><around|(|\<mathd\>c|)>,<space|2em>\<phi\><rsub|\<beta\>,e><around|(|x,F|)>=e\<cdot\><around|(|C<rsub|\<beta\>>*<around|(|x,F|)>-x|)>,<space|1em><around|\||e|\|>=1.>>>>><label|eq:anchored-centre-average>
+  </equation>
 
   Only smooth pairings with the polarization profiles are used. In particular
   <math|F> need not be <math|L<rsup|2>> valued.
@@ -13025,9 +13037,9 @@
     for every <math|x>, with all centre moments finite. It is differentiable
     in <math|x> and in <math|L<rsup|2>> Cameron\UMartin field directions, and
 
-    <\align>
-      <tformat|<table|<row|<cell|e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\>,e>>|<cell|=<math-up|Cov><rsub|\<nu\>><around|(|c|)>*e,>>|<row|<cell|D<rsub|F>*\<phi\><rsub|\<beta\>,e>>|<cell|=\<beta\>*<big|int><around|[|e\<cdot\><around|(|c-C<rsub|\<beta\>>|)>|]>*f<rsub|c>*<space|0.17em>\<nu\><around|(|\<mathd\>c|)>.<eq-number><label|eq:global-average-derivatives>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\>,e>>|<cell|=<math-up|Cov><rsub|\<nu\>><around|(|c|)>*e,>>|<row|<cell|D<rsub|F>*\<phi\><rsub|\<beta\>,e>>|<cell|=\<beta\>*<big|int><around|[|e\<cdot\><around|(|c-C<rsub|\<beta\>>|)>|]>*f<rsub|c>*<space|0.17em>\<nu\><around|(|\<mathd\>c|)>.>>>>><label|eq:global-average-derivatives>
+    </equation>
 
     Let <math|S<rsub|\<beta\>,x,F>=<big|int><around|\||c-x|\|><rsup|2>\<nu\><around|(|\<mathd\>c|)>>
     and <math|M=<around|\<\|\|\>|m|\<\|\|\>><rsub|2><around|\<\|\|\>|f<rsub|\<ast\>>|\<\|\|\>><rsub|2>>.
@@ -13036,9 +13048,9 @@
     for every finite <math|p\<geqslant\>1>, uniformly in <math|x> and in the
     projection rank, such that
 
-    <\align>
-      <tformat|<table|<row|<cell|S<rsub|\<beta\>,x,F>>|<cell|\<leqslant\>C*<around|(|1+\<beta\>*M+\<beta\><rsup|2>*K<rsub|x><rsup|2>|)>,>>|<row|<cell|<around|\||\<phi\><rsub|\<beta\>,e>|\|><rsup|2>>|<cell|\<leqslant\>S<rsub|\<beta\>,x,F>,<space|2em><around|\||e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\>,e>|\|><rsup|2>\<leqslant\>S<rsub|\<beta\>,x,F><rsup|2>,>>|<row|<cell|<around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<beta\>,e>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\>\<beta\><rsup|2><around|\<\|\|\>|f<rsub|\<ast\>>|\<\|\|\>><rsub|2><rsup|2>S<rsub|\<beta\>,x,F>.<eq-number><label|eq:global-average-moments>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|S<rsub|\<beta\>,x,F>>|<cell|\<leqslant\>C*<around|(|1+\<beta\>*M+\<beta\><rsup|2>*K<rsub|x><rsup|2>|)>,>>|<row|<cell|<around|\||\<phi\><rsub|\<beta\>,e>|\|><rsup|2>>|<cell|\<leqslant\>S<rsub|\<beta\>,x,F>,<space|2em><around|\||e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\>,e>|\|><rsup|2>\<leqslant\>S<rsub|\<beta\>,x,F><rsup|2>,>>|<row|<cell|<around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<beta\>,e>|\<\|\|\>><rsub|2><rsup|2>>|<cell|\<leqslant\>\<beta\><rsup|2><around|\<\|\|\>|f<rsub|\<ast\>>|\<\|\|\>><rsub|2><rsup|2>S<rsub|\<beta\>,x,F>.>>>>><label|eq:global-average-moments>
+    </equation>
 
     Thus, if <math|\<bbb-E\><around|\<\|\|\>|m|\<\|\|\>><rsub|2><rsup|2>\<less\>\<infty\>>,
     this test has finite <math|L<rsup|2>> norm and finite expected derivative
@@ -13144,9 +13156,9 @@
 
     the following estimates hold for small <math|\<varepsilon\>>:
 
-    <\align>
-      <tformat|<table|<row|<cell|<around|\||C<rsub|\<beta\><rsub|\<varepsilon\>>>*<around|(|x,F|)>-c<rsub|0>|\|>>|<cell|\<leqslant\>C*<around|(|d+\<eta\><rsub|\<varepsilon\>>|)>+C<rsub|R>*\<beta\><rsub|\<varepsilon\>><rsup|-1/2>,>>|<row|<cell|<around|\||e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\><rsub|\<varepsilon\>>,e>|\|>>|<cell|\<leqslant\>C<rsub|R>*\<beta\><rsub|\<varepsilon\>><rsup|-1>,>>|<row|<cell|<around*|\||<around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<beta\><rsub|\<varepsilon\>>,e>|\<\|\|\>><rsub|2><rsup|2>-a<rsub|<math-up|P>><rsup|-1>|\|>>|<cell|\<leqslant\>C*<around|(|d+\<eta\><rsub|\<varepsilon\>>|)>+o<rsub|R><around|(|1|)>.<eq-number><label|eq:global-average-local-estimates>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<around|\||C<rsub|\<beta\><rsub|\<varepsilon\>>>*<around|(|x,F|)>-c<rsub|0>|\|>>|<cell|\<leqslant\>C*<around|(|d+\<eta\><rsub|\<varepsilon\>>|)>+C<rsub|R>*\<beta\><rsub|\<varepsilon\>><rsup|-1/2>,>>|<row|<cell|<around|\||e+\<nabla\><rsub|x>*\<phi\><rsub|\<beta\><rsub|\<varepsilon\>>,e>|\|>>|<cell|\<leqslant\>C<rsub|R>*\<beta\><rsub|\<varepsilon\>><rsup|-1>,>>|<row|<cell|<around*|\||<around|\<\|\|\>|D<rsub|F>*\<phi\><rsub|\<beta\><rsub|\<varepsilon\>>,e>|\<\|\|\>><rsub|2><rsup|2>-a<rsub|<math-up|P>><rsup|-1>|\|>>|<cell|\<leqslant\>C*<around|(|d+\<eta\><rsub|\<varepsilon\>>|)>+o<rsub|R><around|(|1|)>.>>>>><label|eq:global-average-local-estimates>
+    </equation>
 
     The error <math|o<rsub|R><around|(|1|)>> is uniform over the stated
     <math|m,x,c<rsub|0>> and good Gaussian fields. The norm is for all
@@ -13375,9 +13387,9 @@
     event><label|prop:fixed-shape-recovery>There are fixed
     <math|d<rsub|0>\<gtr\>0> and <math|B\<less\>\<infty\>> for which
 
-    <\align>
-      <tformat|<table|<row|<cell|\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<leqslant\>d<rsub|0>|}>>|]>>|<cell|\<longrightarrow\>c<rsub|<math-up|P>><rsup|-1>,>>|<row|<cell|<frac|\<sigma\><rsub|\<varepsilon\><rsup|-1/2>><rsup|2>|\<varepsilon\><rsup|2>>>|<cell|\<leqslant\>c<rsub|<math-up|P>><rsup|-1>+\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|}>>|]>+o<around|(|1|)>,>>|<row|<cell|\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|}>>|]>>|<cell|\<leqslant\>C<rsub|B>*\<varepsilon\><rsup|-4>*L<rsub|\<varepsilon\>><rsup|8>*Q<rsub|\<varepsilon\>>*<around|(|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|)>.<eq-number><label|eq:fixed-shape-recovery>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<leqslant\>d<rsub|0>|}>>|]>>|<cell|\<longrightarrow\>c<rsub|<math-up|P>><rsup|-1>,>>|<row|<cell|<frac|\<sigma\><rsub|\<varepsilon\><rsup|-1/2>><rsup|2>|\<varepsilon\><rsup|2>>>|<cell|\<leqslant\>c<rsub|<math-up|P>><rsup|-1>+\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|}>>|]>+o<around|(|1|)>,>>|<row|<cell|\<bbb-E\>*<around|[|<wide|Z|^><rsub|\<varepsilon\>>*<with|math-font-family|bf|1><rsub|<around|{|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|}>>|]>>|<cell|\<leqslant\>C<rsub|B>*\<varepsilon\><rsup|-4>*L<rsub|\<varepsilon\>><rsup|8>*Q<rsub|\<varepsilon\>>*<around|(|d<rsub|\<varepsilon\>>\<gtr\>d<rsub|0>|)>.>>>>><label|eq:fixed-shape-recovery>
+    </equation>
 
     Thus the quantitative shape estimate
 
@@ -13424,10 +13436,10 @@
     for <math|s\<gtr\>0>. Both time directions have the same bound. Markov's
     inequality for the cloud mass then yields
 
-    <\align>
-      <tformat|<table|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|d<rsub|\<varepsilon\>>\<leqslant\>d<rsub|0>,<around|\||Y<rsub|0>-<wide|a|\<bar\>><rsub|0>|\|>\<gtr\>R|)>>|<cell|\<leqslant\>12*<big|int><rsub|0><rsup|\<infty\>>\<varepsilon\>*e<rsup|-\<varepsilon\>*s>*e<rsup|-<around|(|R-R<rsub|0>|)><rsup|2>/<around|(|6*s|)>>\<mathd\>s>>|<row|<cell|>|<cell|\<leqslant\>24*exp
-      <around|{|-<sqrt|\<varepsilon\>/3>*<around|(|R-R<rsub|0>|)>|}>.<eq-number><label|eq:good-shape-relative-tail>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|Q<rsub|\<varepsilon\>>*<around|(|d<rsub|\<varepsilon\>>\<leqslant\>d<rsub|0>,<around|\||Y<rsub|0>-<wide|a|\<bar\>><rsub|0>|\|>\<gtr\>R|)>>|<cell|\<leqslant\>12*<big|int><rsub|0><rsup|\<infty\>>\<varepsilon\>*e<rsup|-\<varepsilon\>*s>*e<rsup|-<around|(|R-R<rsub|0>|)><rsup|2>/<around|(|6*s|)>>\<mathd\>s>>|<row|<cell|>|<cell|\<leqslant\>24*exp
+      <around|{|-<sqrt|\<varepsilon\>/3>*<around|(|R-R<rsub|0>|)>|}>.>>>>><label|eq:good-shape-relative-tail>
+    </equation>
 
     For the second inequality use <math|\<varepsilon\>*s/2+r<rsup|2>/<around|(|6*s|)>\<geqslant\>r*<sqrt|\<varepsilon\>/3>>
     and integrate the remaining exponential.
@@ -13577,9 +13589,9 @@
   <math|\<tau\><rsub|N>> at which <math|<around|\||R|\|>> first reaches
   <math|N>, Itô's formula gives
 
-  <\align>
-    <tformat|<table|<row|<cell|A<rsub|t\<wedge\>\<tau\><rsub|N>>-A<rsub|0>>|<cell|=<frac|q<around|(|R<rsub|0>|)>-q<around|(|R<rsub|t\<wedge\>\<tau\><rsub|N>>|)>|h>+<frac|1|h>*<big|int><rsub|0><rsup|t\<wedge\>\<tau\><rsub|N>>\<nabla\>*q<around|(|R<rsub|s>|)>\<mathd\>B<rsub|s>>>|<row|<cell|>|<cell|<space|1em>+<frac|1|h>*<big|int><rsub|0><rsup|t\<wedge\>\<tau\><rsub|N>>\<nabla\>*q<around|(|R<rsub|s>|)>*<around*|[|b<rsub|s><rsup|\<varepsilon\>>-b<rsub|\<psi\>><around|(|R<rsub|s>|)>-R<rsub|s>/h|]>\<mathd\>s.<eq-number><label|eq:averaged-centre-Poisson>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|A<rsub|t\<wedge\>\<tau\><rsub|N>>-A<rsub|0>>|<cell|=<frac|q<around|(|R<rsub|0>|)>-q<around|(|R<rsub|t\<wedge\>\<tau\><rsub|N>>|)>|h>+<frac|1|h>*<big|int><rsub|0><rsup|t\<wedge\>\<tau\><rsub|N>>\<nabla\>*q<around|(|R<rsub|s>|)>\<mathd\>B<rsub|s>>>|<row|<cell|>|<cell|<space|1em>+<frac|1|h>*<big|int><rsub|0><rsup|t\<wedge\>\<tau\><rsub|N>>\<nabla\>*q<around|(|R<rsub|s>|)>*<around*|[|b<rsub|s><rsup|\<varepsilon\>>-b<rsub|\<psi\>><around|(|R<rsub|s>|)>-R<rsub|s>/h|]>\<mathd\>s.>>>>><label|eq:averaged-centre-Poisson>
+  </equation>
 
   If <math|<around|\||R<rsub|0>|\|>\<geqslant\>N> take
   <math|\<tau\><rsub|N>=0>. Indeed <math|L<rsub|\<psi\>>=<frac|1|2>*\<Delta\>+b<rsub|\<psi\>>\<cdot\>\<nabla\>>,
@@ -13769,9 +13781,9 @@
     its endpoints. The bridge DLR density and the Brownian Cameron\UMartin
     formula give the exact identity
 
-    <\align>
-      <tformat|<table|<row|<cell|<math-up|Ent><around|(|<math-ss|T><rsub|g<rsub|\<varepsilon\>>>Q<rsub|\<varepsilon\>>\<mid\>Q<rsub|\<varepsilon\>>|)>>|<cell|=<frac|1|2>*<big|int><rsub|\<bbb-R\>><around|\||<wide|g|\<dot\>><rsub|\<varepsilon\>><around|(|s|)>|\|><rsup|2>\<mathd\>s>>|<row|<cell|>|<cell|<space|1em>+\<varepsilon\>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*<big|int><rsub|\<bbb-R\>><around*|[|U<rsub|\<varepsilon\>,r><around|(|0|)>-U<rsub|\<varepsilon\>,r>*<around|(|g<rsub|\<varepsilon\>><around|(|s|)>-g<rsub|\<varepsilon\>>*<around|(|s-r|)>|)>|]>\<mathd\>s\<mathd\>r.<eq-number><label|eq:translation-entropy-exact>>>>>
-    </align>
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|<math-up|Ent><around|(|<math-ss|T><rsub|g<rsub|\<varepsilon\>>>Q<rsub|\<varepsilon\>>\<mid\>Q<rsub|\<varepsilon\>>|)>>|<cell|=<frac|1|2>*<big|int><rsub|\<bbb-R\>><around|\||<wide|g|\<dot\>><rsub|\<varepsilon\>><around|(|s|)>|\|><rsup|2>\<mathd\>s>>|<row|<cell|>|<cell|<space|1em>+\<varepsilon\>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-\<varepsilon\>*r>*<big|int><rsub|\<bbb-R\>><around*|[|U<rsub|\<varepsilon\>,r><around|(|0|)>-U<rsub|\<varepsilon\>,r>*<around|(|g<rsub|\<varepsilon\>><around|(|s|)>-g<rsub|\<varepsilon\>>*<around|(|s-r|)>|)>|]>\<mathd\>s\<mathd\>r.>>>>><label|eq:translation-entropy-exact>
+    </equation>
 
     Indeed the exterior law and conditional normalizers are unchanged. The
     expected linear Cameron\UMartin term under the unshifted law vanishes by
@@ -14488,9 +14500,9 @@
     <math|z<rsub|\<rho\>>*<around|(|X<rsub|t>-X<rsub|0>|)>>, discarding their
     nonpositive terminal terms. Weighted Cauchy\USchwarz gives
 
-    <\align*>
-      <tformat|<table|<row|<cell|e<rsub|\<rho\>><around|(|Q|)>>|<cell|\<leqslant\>2*\<rho\>+<sqrt|2*h<around|(|Q|)>>*<space|0.17em>J<rsub|\<rho\>><around|(|Q|)><rsup|1/2>,>>|<row|<cell|J<rsub|\<rho\>><around|(|Q|)>>|<cell|\<assign\>\<bbb-E\><rsub|Q>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t>*q<rsub|\<rho\>>*<around|(|X<rsub|t>-X<rsub|0>|)>\<mathd\>t>>|<row|<cell|>|<cell|\<leqslant\><around|\<\|\|\>|z<rsub|\<rho\>>|\<\|\|\>><rsub|\<infty\>>+<around|\<\|\|\>|\<nabla\>*z<rsub|\<rho\>>|\<\|\|\>><rsub|\<infty\>><sqrt|2*h<around|(|Q|)>>\<leqslant\>C*\<rho\><rsup|3/4>*<around|(|1+<sqrt|2*h<around|(|Q|)>>|)>.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|e<rsub|\<rho\>><around|(|Q|)>>|<cell|\<leqslant\>2*\<rho\>+<sqrt|2*h<around|(|Q|)>>*<space|0.17em>J<rsub|\<rho\>><around|(|Q|)><rsup|1/2>,>>|<row|<cell|J<rsub|\<rho\>><around|(|Q|)>>|<cell|\<assign\>\<bbb-E\><rsub|Q>*<big|int><rsub|0><rsup|\<infty\>>e<rsup|-t>*q<rsub|\<rho\>>*<around|(|X<rsub|t>-X<rsub|0>|)>\<mathd\>t>>|<row|<cell|>|<cell|\<leqslant\><around|\<\|\|\>|z<rsub|\<rho\>>|\<\|\|\>><rsub|\<infty\>>+<around|\<\|\|\>|\<nabla\>*z<rsub|\<rho\>>|\<\|\|\>><rsub|\<infty\>><sqrt|2*h<around|(|Q|)>>\<leqslant\>C*\<rho\><rsup|3/4>*<around|(|1+<sqrt|2*h<around|(|Q|)>>|)>.>>>>>
+    </equation*>
 
     This proves<nbsp><eqref|eq:two-corrector-ui>. The identities can first be
     used with regularized potentials on finite intervals. Finite local
@@ -14688,9 +14700,9 @@
     <math|k<rsub|\<theta\>>=<around|(|T<rsub|\<theta\>>-B<rsub|\<theta\>>|)>*1>.
     Positivity and Duhamel give
 
-    <\align*>
-      <tformat|<table|<row|<cell|0\<leqslant\>k<rsub|\<theta\>>>|<cell|\<leqslant\>e<rsup|<around|\||\<theta\>|\|>M>*<around*|(|e<rsup|A*H<rsub|\<ast\>>>-e<rsup|A*<around|(|\<Delta\>/2+V<rsub|<math-up|low>>|)>>|)>*1>>|<row|<cell|>|<cell|\<leqslant\>e<rsup|<around|\||\<theta\>|\|>M>*<big|int><rsub|0><rsup|A>e<rsup|<around|(|A-s|)>*H<rsub|\<ast\>>>*P*<space|0.17em>e<rsup|s*\<lambda\><rsub|\<ast\>>/2>\<mathd\>s.>>>>
-    </align*>
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|0\<leqslant\>k<rsub|\<theta\>>>|<cell|\<leqslant\>e<rsup|<around|\||\<theta\>|\|>M>*<around*|(|e<rsup|A*H<rsub|\<ast\>>>-e<rsup|A*<around|(|\<Delta\>/2+V<rsub|<math-up|low>>|)>>|)>*1>>|<row|<cell|>|<cell|\<leqslant\>e<rsup|<around|\||\<theta\>|\|>M>*<big|int><rsub|0><rsup|A>e<rsup|<around|(|A-s|)>*H<rsub|\<ast\>>>*P*<space|0.17em>e<rsup|s*\<lambda\><rsub|\<ast\>>/2>\<mathd\>s.>>>>>
+    </equation*>
 
     The last expression is in <math|L<rsup|2>>, by the <math|L<rsup|2>>
     semigroup bound. Boundedness of <math|V> also gives
@@ -14766,11 +14778,11 @@
     use<nbsp><eqref|eq:conditional-entropy-input> and stationarity of
     increments:
 
-    <\align>
-      <tformat|<table|<row|<cell|\<theta\>*\<bbb-E\><rsub|Q<rsub|\<varepsilon\>>>*F>|<cell|\<leqslant\>log
+    <\equation>
+      <eq-table|<tformat|<table|<row|<cell|\<theta\>*\<bbb-E\><rsub|Q<rsub|\<varepsilon\>>>*F>|<cell|\<leqslant\>log
       r<around|(|\<theta\>|)>+A*h<around|(|Q<rsub|\<varepsilon\>>|)>>>|<row|<cell|>|<cell|<space|1em>-<frac|1|n<rsub|\<varepsilon\>>>*\<bbb-E\><rsub|Q<rsub|\<varepsilon\>>>*<big|int><rsub|0><rsup|L>V<rsub|c<rsub|\<varepsilon\>>>*<around|(|Y<rsub|t>-Y<rsub|0>|)>\<mathd\>t+<frac|log
-      C<rsub|\<theta\>>|n<rsub|\<varepsilon\>>>.<eq-number><label|eq:window-entropy-inequality>>>>>
-    </align>
+      C<rsub|\<theta\>>|n<rsub|\<varepsilon\>>>.>>>>><label|eq:window-entropy-inequality>
+    </equation>
 
     By<nbsp><eqref|eq:separate-energies> and<nbsp><eqref|eq:average-Pekar-potential>,
     the last three terms converge to <math|A*K<rsub|\<psi\>>-2*A*D<around|(|\<psi\>|)>=-A*\<lambda\><rsub|\<ast\>>>.
@@ -14941,9 +14953,9 @@
 
   The boundary reward is
 
-  <\align>
-    <tformat|<table|<row|<cell|W<rsub|\<Lambda\>>*<around|(|\<xi\>,\<omega\>|)>>|<cell|=<big|int><rsub|0><rsup|L>e<rsup|-\<varepsilon\>*t>*<around|(|\<varphi\>\<ast\>\<zeta\><rsup|-><rsub|\<Lambda\>>|)><around|(|\<xi\><rsub|t>|)>\<mathd\>t+<big|int><rsub|0><rsup|L>e<rsup|-\<varepsilon\>*<around|(|L-t|)>>*<around|(|\<varphi\>\<ast\>\<zeta\><rsup|+><rsub|\<Lambda\>>|)>*<around|(|\<xi\><rsub|t>-\<xi\><rsub|L>|)>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>+<frac|e<rsup|-\<varepsilon\>*L>|\<varepsilon\>><big|iint>\<varphi\>*<around|(|\<xi\><rsub|L>+p-q|)>*\<zeta\><rsup|+><rsub|\<Lambda\>><around|(|\<mathd\>p|)>*\<zeta\><rsup|-><rsub|\<Lambda\>><around|(|\<mathd\>q|)>.<eq-number><label|eq:increment-boundary-reward>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|W<rsub|\<Lambda\>>*<around|(|\<xi\>,\<omega\>|)>>|<cell|=<big|int><rsub|0><rsup|L>e<rsup|-\<varepsilon\>*t>*<around|(|\<varphi\>\<ast\>\<zeta\><rsup|-><rsub|\<Lambda\>>|)><around|(|\<xi\><rsub|t>|)>\<mathd\>t+<big|int><rsub|0><rsup|L>e<rsup|-\<varepsilon\>*<around|(|L-t|)>>*<around|(|\<varphi\>\<ast\>\<zeta\><rsup|+><rsub|\<Lambda\>>|)>*<around|(|\<xi\><rsub|t>-\<xi\><rsub|L>|)>\<mathd\>t>>|<row|<cell|>|<cell|<space|1em>+<frac|e<rsup|-\<varepsilon\>*L>|\<varepsilon\>><big|iint>\<varphi\>*<around|(|\<xi\><rsub|L>+p-q|)>*\<zeta\><rsup|+><rsub|\<Lambda\>><around|(|\<mathd\>p|)>*\<zeta\><rsup|-><rsub|\<Lambda\>><around|(|\<mathd\>q|)>.>>>>><label|eq:increment-boundary-reward>
+  </equation>
 
   The last term is necessary: changing <math|\<xi\><rsub|L>> changes the
   interaction between the left and right exteriors. With
@@ -15147,9 +15159,9 @@
   and <math|<around|\||q|\|>\<leqslant\>1>. For the regularized problem,
   applying Itô's formula inside<nbsp><eqref|eq:finite-drift> gives
 
-  <\align>
-    <tformat|<table|<row|<cell|u<rsub|t><rsup|T>=>|<cell|\<alpha\>*<big|int><rsub|-T><rsup|t>e<rsup|-<around|(|t-s|)>>*<around*|{|q*<around|(|X<rsub|t>-X<rsub|s>|)>-\<bbb-E\>*<around*|[|e<rsup|-<around|(|T-t|)>>*q*<around|(|X<rsub|T>-X<rsub|s>|)>\<mid\>\<cal-F\><rsub|t>|]>|\<nobracket\>>>>|<row|<cell|>|<cell|<around*|\<nobracket\>|<space|23mm>+\<bbb-E\><around*|[|<big|int><rsub|t><rsup|T>e<rsup|-<around|(|r-t|)>>*D<rsup|2>*f*<around|(|X<rsub|r>-X<rsub|s>|)>*u<rsub|r><rsup|T>\<mathd\>r<space|0.17em><mid|\|><space|0.17em>\<cal-F\><rsub|t>|]>|}>\<mathd\>s.<eq-number><label|eq:second-corrector>>>>>
-  </align>
+  <\equation>
+    <eq-table|<tformat|<table|<row|<cell|u<rsub|t><rsup|T>=>|<cell|\<alpha\>*<big|int><rsub|-T><rsup|t>e<rsup|-<around|(|t-s|)>>*<around*|{|q*<around|(|X<rsub|t>-X<rsub|s>|)>-\<bbb-E\>*<around*|[|e<rsup|-<around|(|T-t|)>>*q*<around|(|X<rsub|T>-X<rsub|s>|)>\<mid\>\<cal-F\><rsub|t>|]>|\<nobracket\>>>>|<row|<cell|>|<cell|<around*|\<nobracket\>|<space|23mm>+\<bbb-E\><around*|[|<big|int><rsub|t><rsup|T>e<rsup|-<around|(|r-t|)>>*D<rsup|2>*f*<around|(|X<rsub|r>-X<rsub|s>|)>*u<rsub|r><rsup|T>\<mathd\>r<space|0.17em><mid|\|><space|0.17em>\<cal-F\><rsub|t>|]>|}>\<mathd\>s.>>>>><label|eq:second-corrector>
+  </equation>
 
   Define the potential generated by the past,
 
@@ -16094,41 +16106,37 @@
   exceptions in the following order; every row after the first is restricted
   to the surviving events of the preceding rows.
 
-  <\padded-center>
-    <\with|par-mode|left>
-      <tabular|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|1|-1|1|-1|cell-tsep|0.25em>|<cwith|1|-1|1|-1|cell-bsep|0.25em>|<cwith|1|1|1|-1|cell-tborder|1ln>|<cwith|1|1|1|-1|cell-bborder|0.5ln>|<cwith|-1|-1|1|-1|cell-bborder|1ln>|<cwith|1|-1|1|1|cell-width|0.31par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.31par>|<cwith|1|-1|2|2|cell-hmode|exact>|<cwith|1|-1|3|3|cell-width|0.38par>|<cwith|1|-1|3|3|cell-hmode|exact>|<table|<row|<\cell>
-        <with|font-series|bold|Exception>
-      </cell>|<\cell>
-        <with|font-series|bold|Probability bound>
-      </cell>|<\cell>
-        <with|font-series|bold|Bound on its expected energy>
-      </cell>>|<row|<\cell>
-        Coarse cloud confinement fails
-      </cell>|<\cell>
-        <math|C*e<rsup|-c/\<varepsilon\>>>
-      </cell>|<\cell>
-        <math|C*\<varepsilon\><rsup|-2>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/\<varepsilon\>>>
-      </cell>>|<row|<\cell>
-        Electron too far from the coarse centre
-      </cell>|<\cell>
-        <math|C*\<varepsilon\><rsup|p>>
-      </cell>|<\cell>
-        <math|C*\<varepsilon\><rsup|p-2>*L<rsub|\<varepsilon\>><rsup|2>>
-      </cell>>|<row|<\cell>
-        Gaussian field control fails
-      </cell>|<\cell>
-        <math|C*\<varepsilon\><rsup|-6>*e<rsup|-c/<sqrt|\<varepsilon\>>>>
-      </cell>|<\cell>
-        <math|C*\<varepsilon\><rsup|-5>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/<around|(|2*<sqrt|\<varepsilon\>>|)>>>
-      </cell>>|<row|<\cell>
-        Mean cloud outside a fixed profile neighbourhood
-      </cell>|<\cell>
-        <math|C*<sqrt|\<varepsilon\>>>
-      </cell>|<\cell>
-        <math|C*L<rsub|\<varepsilon\>><rsup|2>*<sqrt|\<varepsilon\>>>
-      </cell>>>>>
-    </with>
-  </padded-center>
+  <padded-centered|1fn|1fn|<data-table|<tformat|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|1|cell-width|0.298par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.298par>|<cwith|1|-1|2|2|cell-hmode|exact>|<cwith|1|-1|3|3|cell-width|0.365par>|<cwith|1|-1|3|3|cell-hmode|exact>|<table|<row|<\cell>
+    <with|par-mode|left|Exception>
+  </cell>|<\cell>
+    <with|par-mode|left|Probability bound>
+  </cell>|<\cell>
+    <with|par-mode|left|Bound on its expected energy>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Coarse cloud confinement fails>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*e<rsup|-c/\<varepsilon\>>>>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*\<varepsilon\><rsup|-2>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/\<varepsilon\>>>>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Electron too far from the coarse centre>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*\<varepsilon\><rsup|p>>>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*\<varepsilon\><rsup|p-2>*L<rsub|\<varepsilon\>><rsup|2>>>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Gaussian field control fails>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*\<varepsilon\><rsup|-6>*e<rsup|-c/<sqrt|\<varepsilon\>>>>>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*\<varepsilon\><rsup|-5>*L<rsub|\<varepsilon\>><rsup|2>*e<rsup|-c/<around|(|2*<sqrt|\<varepsilon\>>|)>>>>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Mean cloud outside a fixed profile neighbourhood>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*<sqrt|\<varepsilon\>>>>
+  </cell>|<\cell>
+    <with|par-mode|left|<math|C*L<rsub|\<varepsilon\>><rsup|2>*<sqrt|\<varepsilon\>>>>
+  </cell>>>>>>
 
   The first two rows use the conditional first moment in
   Lemma<nbsp><reference|lem:broad-anchor-costs>. The third uses its
@@ -16270,8 +16278,8 @@
   A comparison of both parts gives the following record.
 
   <\enumerate>
-    <item><with|font-series|bold|Arguments previously compressed.> The
-    adapted first variation in the source's Section<nbsp>1 is now explicit
+    <item><strong|Arguments previously compressed.> The adapted first
+    variation in the source's Section<nbsp>1 is now explicit
     in<nbsp><eqref|eq:adapted-first-variation>. The source's
     Proposition<nbsp>3(c) contains the key second-corrector mechanism for
     uniform integrability; Proposition<nbsp><reference|prop:two-corrector-ui>
@@ -16279,11 +16287,11 @@
     step, and time-tail bound. The quantitative exponent <math|3/8> is added
     here, not stated in the source.
 
-    <item><with|font-series|bold|The small-coupling sketch.> The source's
-    Proposition<nbsp>5 already includes the conditional cloud bound,
-    Lipschitz dependence on <math|\<alpha\>> at fixed regularization, and
-    continuation along the small branch. Equation<nbsp><eqref|eq:conditional-cloud-bound>
-    and Proposition<nbsp><reference|prop:small-coupling> give the missing
+    <item><strong|The small-coupling sketch.> The source's Proposition<nbsp>5
+    already includes the conditional cloud bound, Lipschitz dependence on
+    <math|\<alpha\>> at fixed regularization, and continuation along the
+    small branch. Equation<nbsp><eqref|eq:conditional-cloud-bound> and
+    Proposition<nbsp><reference|prop:small-coupling> give the missing
     calculations. The source asserts the subsequent Coulomb limiting steps.
     Propositions<nbsp><reference|prop:finite-Coulomb-drift>,<nbsp><reference|prop:bulk-ibp>,
     and<nbsp><reference|prop:infinite-drift> now supply the density, moment,
@@ -16292,17 +16300,17 @@
     Lemma<nbsp><reference|lem:kernel-Lp>; the bounded-drift estimate itself
     retains its small-coupling restriction.
 
-    <item><with|font-series|bold|The cloud uniqueness program.> The cloud
-    dynamics, Hopf\UCole equation, deterministic forgetting, and proposed
-    coupling route are retained in Section<nbsp><reference|sec:cloud>. The
-    source asserts bounded oscillation and suggests that a feedback Lipschitz
+    <item><strong|The cloud uniqueness program.> The cloud dynamics,
+    Hopf\UCole equation, deterministic forgetting, and proposed coupling
+    route are retained in Section<nbsp><reference|sec:cloud>. The source
+    asserts bounded oscillation and suggests that a feedback Lipschitz
     estimate would finish uniqueness; it supplies neither a proof of the
     oscillation bound nor verification of the coupling hypotheses.
     Lemma<nbsp><reference|lem:cloud-value-bootstrap> adds the required
     oscillation proof. The subsequent conditional-path coupling replaces the
     proposed feedback-gradient hypothesis.
 
-    <item><with|font-series|bold|The frozen-cloud estimate.>
+    <item><strong|The frozen-cloud estimate.>
     Theorem<nbsp><reference|thm:semigroup> retains the Kato estimate,
     short-time smoothing, <math|L<rsup|2>> contraction, and Duhamel
     splitting. Its level-set step now uses an explicit elementary integration
@@ -16313,14 +16321,13 @@
     and derivation of the master inequality are additions: the supplied text
     displays that inequality without its block bookkeeping.
 
-    <item><with|font-series|bold|Path-law identification.> No complete
-    identification argument was omitted from the source. Its final paragraph
-    explicitly leaves Feynman\UKac stability and the passage from entropy per
-    unit time to window laws as steps \Pstill needed\Q. The referenced
-    stability \PLemma<nbsp>2\Q is not stated or proved there; the earlier
-    Lemma<nbsp>2 is the Coulomb corrector.
-    Lemma<nbsp><reference|lem:FK-stability>, the potential-replacement
-    argument, and Theorem<nbsp><reference|thm:pressure-path-identification>
+    <item><strong|Path-law identification.> No complete identification
+    argument was omitted from the source. Its final paragraph explicitly
+    leaves Feynman\UKac stability and the passage from entropy per unit time
+    to window laws as steps \Pstill needed\Q. The referenced stability
+    \PLemma<nbsp>2\Q is not stated or proved there; the earlier Lemma<nbsp>2
+    is the Coulomb corrector. Lemma<nbsp><reference|lem:FK-stability>, the
+    potential-replacement argument, and Theorem<nbsp><reference|thm:pressure-path-identification>
     were later additions to the earlier notes. The current conditional-kernel
     proof instead incorporates the expanded derivation described below. These
     two source versions should not be conflated.
@@ -16413,202 +16420,210 @@
 
   <subsection|Result and dependency register><label|sec:status>
 
-  <\with|par-mode|left>
-    <tabular|<tformat|<twith|table-hyphen|y>|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|1|-1|1|-1|cell-tsep|0.25em>|<cwith|1|-1|1|-1|cell-bsep|0.25em>|<cwith|1|1|1|-1|cell-tborder|1ln>|<cwith|1|1|1|-1|cell-bborder|0.5ln>|<cwith|-1|-1|1|-1|cell-bborder|1ln>|<cwith|1|-1|1|1|cell-width|0.3par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.7par>|<cwith|1|-1|2|2|cell-hmode|exact>|<table|<row|<\cell>
-      <with|font-series|bold|Argument>
-    </cell>|<\cell>
-      <with|font-series|bold|Status in these notes>
-    </cell>>|<row|<\cell>
-      Finite-volume BD and Coulomb drift
-    </cell>|<\cell>
-      Proofs given, including convergence of the regularized density
-      martingales.
-    </cell>>|<row|<\cell>
-      Entropy representation and stationary conditioning
-    </cell>|<\cell>
-      Derived from martingale calculus and the entropy chain rule.
-    </cell>>|<row|<\cell>
-      Stationary compactness, variational principle, and attainment
-    </cell>|<\cell>
-      Proved by entropy bounds, the short-range Khasminskii estimate, and
-      independent concatenation.
-    </cell>>|<row|<\cell>
-      Actual uniformly sampled bulk windows
-    </cell>|<\cell>
-      Linked directly to stationary maximizers in
-      Proposition<nbsp><reference|prop:averaged-bulk>.
-    </cell>>|<row|<\cell>
-      Infinite-volume drift and Gibbs specification
-    </cell>|<\cell>
-      Proved at every coupling using conditional density bounds and inverse
-      moments; the pointwise drift bound is restricted to small coupling.
-    </cell>>|<row|<\cell>
-      Spatial compactness and profile rigidity
-    </cell>|<\cell>
-      Localization proves compactness; reflection equality and radial
-      comparison prove uniqueness modulo translations.
-    </cell>>|<row|<\cell>
-      Frozen-cloud bound, exact deficits, and free-energy rate
-    </cell>|<\cell>
-      Derived internally; cloud concentration improves the error to
-      <math|O<around|(|\<alpha\>|)>>.
-    </cell>>|<row|<\cell>
-      Cloud concentration and separate energies
-    </cell>|<\cell>
-      Proved, including concentration about translates of the unique profile.
-    </cell>>|<row|<\cell>
-      Conditional Feynman\UKac stability
-    </cell>|<\cell>
-      Uniform for clouds close to the Pekar orbit and bounded relative
-      starting points; proved internally.
-    </cell>>|<row|<\cell>
-      Variational increment DLR uniqueness
-    </cell>|<\cell>
-      Alternative proof in Appendix<nbsp><reference|app:variational-DLR>,
-      under uniform boundary-potential moments, with the crossing
-      displacement left free.
-    </cell>>|<row|<\cell>
-      Path-law <math|\<Gamma\>>-limit
-    </cell>|<\cell>
-      Every diverging magnification of the excess localizes
-      <math|Q<rsub|\<ast\>>>. Constant Pekar recovery is available when
-      <math|a<rsub|\<varepsilon\>>*<sqrt|\<varepsilon\>>\<to\>0>.
-    </cell>>|<row|<\cell>
-      Single-profile path-law identification
-    </cell>|<\cell>
-      Total variation on every fixed window, including almost maximizers;
-      relative electron positions converge weakly to the Pekar density.
-    </cell>>|<row|<\cell>
-      Finite-volume boundary cost
-    </cell>|<\cell>
-      Uniform total entropy and partition function bounds in
-      Proposition<nbsp><reference|prop:surface-entropy>.
-    </cell>>|<row|<\cell>
-      Cloud-value oscillation and local control energy
-    </cell>|<\cell>
-      The direct cut-off competitor gives the control bound; weak optimality
-      then bounds cloud-value oscillation at every coupling.
-    </cell>>|<row|<\cell>
-      Conditional densities and inverse moments
-    </cell>|<\cell>
-      Uniform <math|L<rsup|q>> density bounds for every finite
-      <math|q\<gtr\>1>; inverse-distance powers below three.
-    </cell>>|<row|<\cell>
-      Fixed-time thermodynamic limit
-    </cell>|<\cell>
-      Exponential boundary forgetting and local total variation convergence
-      in Theorem<nbsp><reference|thm:boundary-stability>.
-    </cell>>|<row|<\cell>
-      Mixing and uniqueness
-    </cell>|<\cell>
-      Explicit conditional-path coupling; the thermodynamic limit is the
-      unique stationary maximizer.
-    </cell>>|<row|<\cell>
-      Long-time variance and probabilistic effective mass
-    </cell>|<\cell>
-      The main text constructs a bounded martingale corrector and proves
-      strictly positive finite diffusivity and its covariance formula. The
-      functional central limit theorem is a supplementary consequence in
-      Appendix<nbsp><reference|app:fixed-coupling-CLT>.
-    </cell>>|<row|<\cell>
-      Fourier-pressure mass identification
-    </cell>|<\cell>
-      Proved at every fixed coupling by a one-edge resistance bound and a
-      comparison with a changed memory kernel. The Fourier-pressure curvature
-      equals diffusivity; Corollary<nbsp><reference|cor:joint-Fourier-mass>
-      also gives uniform asymptotics for <math|0\<less\><around|\||p|\|>\<leqslant\>r<rsub|\<alpha\>>\<to\>0>.
-      The Hamiltonian correspondence remains an explicit conditional input.
-    </cell>>|<row|<\cell>
-      Quadratic displacement cost
-    </cell>|<\cell>
-      The entropy costs for mean displacement <math|v*<sqrt|T>>
-      <math|\<Gamma\>>-converge to <math|<tfrac|1|2>m<rsub|<math-up|diff>><around|(|\<alpha\>|)><around|\||v|\|><rsup|2>>
-      at each fixed coupling. The limit is at fixed coupling.
-    </cell>>|<row|<\cell>
-      Strong-coupling probabilistic mass
-    </cell>|<\cell>
-      The main-text proof combines the response upper bound with BD
-      confinement and the broad-anchor field test to give
-      <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>/\<alpha\><rsup|4>\<to\>c<rsub|<math-up|P>>>.
-      The appendices retain independent divergence, linear,
-      <math|\<alpha\>*log \<alpha\>>, quadratic, and quartic-order bounds.
-      They are alternative results, not steps in the sharp proof.
-    </cell>>|<row|<\cell>
-      Actual-law response and quartic upper bound
-    </cell>|<\cell>
-      The response deficit is exact. Short-bridge density regularity at fixed
-      times and contact monotonicity prove
-      <math|limsup<rsub|\<alpha\>\<to\>\<infty\>>
-      \<alpha\><rsup|-4>*m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<leqslant\><around|(|8*\<pi\>/3|)>*<big|int>\<psi\><rsup|4>>.
-      The matching lower bound is Theorem<nbsp><reference|thm:sharp-probabilistic-mass>;
-      consequently the response residual satisfies
-      <eqref|eq:missing-score-efficiency>.
-    </cell>>|<row|<\cell>
-      Centre mechanism for the lower bound
-    </cell>|<\cell>
-      The local centre velocity, force Poisson equation, mean-square drift
-      limit, and actual bracket coefficient are proved. Transfer to the
-      actual long-time law remains conditional on a globally regular centre
-      with the stated moments and <eqref|eq:centre-transfer-hypotheses>.
-    </cell>>|<row|<\cell>
-      Escape and finite-time mass criterion
-    </cell>|<\cell>
-      Escape from each fixed electron ball is proved, including for typical
-      pasts at strong coupling. Cloud shape residence holds on
-      <math|o<around|(|\<varepsilon\><rsup|-3/2><around|[|log
-      <around|(|1/\<varepsilon\>|)>|]><rsup|-1/4>|)>> windows. A stopped
-      martingale decomposition gives centre stability on the memory time and
-      somewhat longer. The finite-time sharp mass criterion
-      <eqref|eq:stopped-mass-hypotheses> remains conditional.
-    </cell>>|<row|<\cell>
-      Variational increment generating function
-    </cell>|<\cell>
-      An exact Gaussian mixture, a quadratic control problem, and its dual
-      current minimum are proved. An explicit Poisson comparison and
-      deterministic current yield the linear mass lower bound. An adaptive
-      two-collection current proves the stronger <math|\<alpha\>*log
-      \<alpha\>> bound. An OU competitor, interaction-intensity comparison,
-      Poisson count transfer, and a chain of strong edges prove
-      <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<geqslant\>c*\<alpha\><rsup|2>>.
-      Recording explored strips permits <math|O<around|(|\<alpha\><rsup|2>|)>>
-      edge-disjoint chains with controlled gap overlap, giving
-      <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<geqslant\>c*\<alpha\><rsup|4>>.
-      The sharp flow estimate <eqref|eq:flow-criterion> remains open.
-    </cell>>|<row|<\cell>
-      Reversible field route to the sharp coefficient
-    </cell>|<\cell>
-      At finite field cutoffs, Gaussian extension and time reversal prove a
-      finite-time Dirichlet test. The optimal local phase has cost
-      <math|\<varepsilon\><rsup|2>/c<rsub|<math-up|P>>>. The global
-      coordinate and cutoff estimates in <eqref|eq:sharp-field-hypotheses>
-      remain conditional.
-    </cell>>|<row|<\cell>
-      Extending the field centre
-    </cell>|<\cell>
-      A two-test energy gluing inequality, exponential concentration about
-      finite-cutoff static minimizers, and Gaussian phase estimates uniform
-      in the number of modes are proved. The raw Hilbert-norm cutoff cannot
-      be uniform in the number of modes. A two-discount comparison quantifies
-      alignment. The direct reflection bound and broad-anchor test control
-      all exceptional energies and prove the sharp actual-law coefficient.
-      Unrestricted noisy maximization remains impossible. Fallback,
-      transition, and cutoff estimates are unfinished alternatives, not
-      missing premises of that theorem.
-    </cell>>|<row|<\cell>
-      Brownian motion of the centre
-    </cell>|<\cell>
-      Finite-dimensional convergence and an <math|L<rsup|2>> path-law limit
-      for the field centre are proved in Theorem<nbsp><reference|thm:field-centre-Brownian>.
-      The actual past-cloud centre converges in finite-dimensional
-      distributions and in the <math|L<rsup|0>> path topology by
-      Corollary<nbsp><reference|cor:past-centre-Brownian>. Uniform path
-      tightness and the position-average comparison remain open.
-    </cell>>|<row|<\cell>
-      Full iterated strong-coupling path-law limit
-    </cell>|<\cell>
-      Proved in Theorem<nbsp><reference|thm:full-polaron-limit>.
-    </cell>>>>>
-  </with>
+  <padded-centered|1fn|1fn|<data-table|<tformat|<twith|table-hyphen|y>|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|-1|1|-1|cell-halign|l>|<cwith|2|-1|1|-1|cell-valign|t>|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|-1|1|1|cell-width|0.300par>|<cwith|1|-1|1|1|cell-hmode|exact>|<cwith|1|-1|2|2|cell-width|0.700par>|<cwith|1|-1|2|2|cell-hmode|exact>|<table|<row|<\cell>
+    <with|par-mode|left|Argument>
+  </cell>|<\cell>
+    <with|par-mode|left|Status in these notes>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Finite-volume BD and Coulomb drift>
+  </cell>|<\cell>
+    <with|par-mode|left|Proofs given, including convergence of the
+    regularized density martingales.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Entropy representation and stationary conditioning>
+  </cell>|<\cell>
+    <with|par-mode|left|Derived from martingale calculus and the entropy
+    chain rule.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Stationary compactness, variational principle, and
+    attainment>
+  </cell>|<\cell>
+    <with|par-mode|left|Proved by entropy bounds, the short-range Khasminskii
+    estimate, and independent concatenation.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Actual uniformly sampled bulk windows>
+  </cell>|<\cell>
+    <with|par-mode|left|Linked directly to stationary maximizers in
+    Proposition<nbsp><reference|prop:averaged-bulk>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Infinite-volume drift and Gibbs specification>
+  </cell>|<\cell>
+    <with|par-mode|left|Proved at every coupling using conditional density
+    bounds and inverse moments; the pointwise drift bound is restricted to
+    small coupling.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Spatial compactness and profile rigidity>
+  </cell>|<\cell>
+    <with|par-mode|left|Localization proves compactness; reflection equality
+    and radial comparison prove uniqueness modulo translations.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Frozen-cloud bound, exact deficits, and free-energy
+    rate>
+  </cell>|<\cell>
+    <with|par-mode|left|Derived internally; cloud concentration improves the
+    error to <math|O<around|(|\<alpha\>|)>>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Cloud concentration and separate energies>
+  </cell>|<\cell>
+    <with|par-mode|left|Proved, including concentration about translates of
+    the unique profile.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Conditional Feynman\UKac stability>
+  </cell>|<\cell>
+    <with|par-mode|left|Uniform for clouds close to the Pekar orbit and
+    bounded relative starting points; proved internally.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Variational increment DLR uniqueness>
+  </cell>|<\cell>
+    <with|par-mode|left|Alternative proof in
+    Appendix<nbsp><reference|app:variational-DLR>, under uniform
+    boundary-potential moments, with the crossing displacement left free.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Path-law <math|\<Gamma\>>-limit>
+  </cell>|<\cell>
+    <with|par-mode|left|Every diverging magnification of the excess localizes
+    <math|Q<rsub|\<ast\>>>. Constant Pekar recovery is available when
+    <math|a<rsub|\<varepsilon\>>*<sqrt|\<varepsilon\>>\<to\>0>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Single-profile path-law identification>
+  </cell>|<\cell>
+    <with|par-mode|left|Total variation on every fixed window, including
+    almost maximizers; relative electron positions converge weakly to the
+    Pekar density.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Finite-volume boundary cost>
+  </cell>|<\cell>
+    <with|par-mode|left|Uniform total entropy and partition function bounds
+    in Proposition<nbsp><reference|prop:surface-entropy>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Cloud-value oscillation and local control energy>
+  </cell>|<\cell>
+    <with|par-mode|left|The direct cut-off competitor gives the control
+    bound; weak optimality then bounds cloud-value oscillation at every
+    coupling.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Conditional densities and inverse moments>
+  </cell>|<\cell>
+    <with|par-mode|left|Uniform <math|L<rsup|q>> density bounds for every
+    finite <math|q\<gtr\>1>; inverse-distance powers below three.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Fixed-time thermodynamic limit>
+  </cell>|<\cell>
+    <with|par-mode|left|Exponential boundary forgetting and local total
+    variation convergence in Theorem<nbsp><reference|thm:boundary-stability>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Mixing and uniqueness>
+  </cell>|<\cell>
+    <with|par-mode|left|Explicit conditional-path coupling; the thermodynamic
+    limit is the unique stationary maximizer.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Long-time variance and probabilistic effective mass>
+  </cell>|<\cell>
+    <with|par-mode|left|The main text constructs a bounded martingale
+    corrector and proves strictly positive finite diffusivity and its
+    covariance formula. The functional central limit theorem is a
+    supplementary consequence in Appendix<nbsp><reference|app:fixed-coupling-CLT>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Fourier-pressure mass identification>
+  </cell>|<\cell>
+    <with|par-mode|left|Proved at every fixed coupling by a one-edge
+    resistance bound and a comparison with a changed memory kernel. The
+    Fourier-pressure curvature equals diffusivity;
+    Corollary<nbsp><reference|cor:joint-Fourier-mass> also gives uniform
+    asymptotics for <math|0\<less\><around|\||p|\|>\<leqslant\>r<rsub|\<alpha\>>\<to\>0>.
+    The Hamiltonian correspondence remains an explicit conditional input.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Quadratic displacement cost>
+  </cell>|<\cell>
+    <with|par-mode|left|The entropy costs for mean displacement
+    <math|v*<sqrt|T>> <math|\<Gamma\>>-converge to
+    <math|<tfrac|1|2>m<rsub|<math-up|diff>><around|(|\<alpha\>|)><around|\||v|\|><rsup|2>>
+    at each fixed coupling. The limit is at fixed coupling.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Strong-coupling probabilistic mass>
+  </cell>|<\cell>
+    <with|par-mode|left|The main-text proof combines the response upper bound
+    with BD confinement and the broad-anchor field test to give
+    <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>/\<alpha\><rsup|4>\<to\>c<rsub|<math-up|P>>>.
+    The appendices retain independent divergence, linear, <math|\<alpha\>*log
+    \<alpha\>>, quadratic, and quartic-order bounds. They are alternative
+    results, not steps in the sharp proof.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Actual-law response and quartic upper bound>
+  </cell>|<\cell>
+    <with|par-mode|left|The response deficit is exact. Short-bridge density
+    regularity at fixed times and contact monotonicity prove
+    <math|limsup<rsub|\<alpha\>\<to\>\<infty\>>
+    \<alpha\><rsup|-4>*m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<leqslant\><around|(|8*\<pi\>/3|)>*<big|int>\<psi\><rsup|4>>.
+    The matching lower bound is Theorem<nbsp><reference|thm:sharp-probabilistic-mass>;
+    consequently the response residual satisfies
+    <eqref|eq:missing-score-efficiency>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Centre mechanism for the lower bound>
+  </cell>|<\cell>
+    <with|par-mode|left|The local centre velocity, force Poisson equation,
+    mean-square drift limit, and actual bracket coefficient are proved.
+    Transfer to the actual long-time law remains conditional on a globally
+    regular centre with the stated moments and
+    <eqref|eq:centre-transfer-hypotheses>.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Escape and finite-time mass criterion>
+  </cell>|<\cell>
+    <with|par-mode|left|Escape from each fixed electron ball is proved,
+    including for typical pasts at strong coupling. Cloud shape residence
+    holds on <math|o<around|(|\<varepsilon\><rsup|-3/2><around|[|log
+    <around|(|1/\<varepsilon\>|)>|]><rsup|-1/4>|)>> windows. A stopped
+    martingale decomposition gives centre stability on the memory time and
+    somewhat longer. The finite-time sharp mass criterion
+    <eqref|eq:stopped-mass-hypotheses> remains conditional.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Variational increment generating function>
+  </cell>|<\cell>
+    <with|par-mode|left|An exact Gaussian mixture, a quadratic control
+    problem, and its dual current minimum are proved. An explicit Poisson
+    comparison and deterministic current yield the linear mass lower bound.
+    An adaptive two-collection current proves the stronger
+    <math|\<alpha\>*log \<alpha\>> bound. An OU competitor,
+    interaction-intensity comparison, Poisson count transfer, and a chain of
+    strong edges prove <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<geqslant\>c*\<alpha\><rsup|2>>.
+    Recording explored strips permits <math|O<around|(|\<alpha\><rsup|2>|)>>
+    edge-disjoint chains with controlled gap overlap, giving
+    <math|m<rsub|<math-up|diff>><around|(|\<alpha\>|)>\<geqslant\>c*\<alpha\><rsup|4>>.
+    The sharp flow estimate <eqref|eq:flow-criterion> remains open.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Reversible field route to the sharp coefficient>
+  </cell>|<\cell>
+    <with|par-mode|left|At finite field cutoffs, Gaussian extension and time
+    reversal prove a finite-time Dirichlet test. The optimal local phase has
+    cost <math|\<varepsilon\><rsup|2>/c<rsub|<math-up|P>>>. The global
+    coordinate and cutoff estimates in <eqref|eq:sharp-field-hypotheses>
+    remain conditional.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Extending the field centre>
+  </cell>|<\cell>
+    <with|par-mode|left|A two-test energy gluing inequality, exponential
+    concentration about finite-cutoff static minimizers, and Gaussian phase
+    estimates uniform in the number of modes are proved. The raw Hilbert-norm
+    cutoff cannot be uniform in the number of modes. A two-discount
+    comparison quantifies alignment. The direct reflection bound and
+    broad-anchor test control all exceptional energies and prove the sharp
+    actual-law coefficient. Unrestricted noisy maximization remains
+    impossible. Fallback, transition, and cutoff estimates are unfinished
+    alternatives, not missing premises of that theorem.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Brownian motion of the centre>
+  </cell>|<\cell>
+    <with|par-mode|left|Finite-dimensional convergence and an
+    <math|L<rsup|2>> path-law limit for the field centre are proved in
+    Theorem<nbsp><reference|thm:field-centre-Brownian>. The actual past-cloud
+    centre converges in finite-dimensional distributions and in the
+    <math|L<rsup|0>> path topology by Corollary<nbsp><reference|cor:past-centre-Brownian>.
+    Uniform path tightness and the position-average comparison remain open.>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|Full iterated strong-coupling path-law limit>
+  </cell>|<\cell>
+    <with|par-mode|left|Proved in Theorem<nbsp><reference|thm:full-polaron-limit>.>
+  </cell>>>>>>
 
   The thermodynamic limit is taken first, at each fixed coupling; the
   strong-coupling path-law limit is then taken for that law. The boundary
@@ -16851,794 +16866,794 @@
 
 <\references>
   <\collection>
-    <associate|app:FK-stability|<tuple|N|157>>
-    <associate|app:adaptive-current|<tuple|G|105>>
-    <associate|app:alternative-field-tests|<tuple|I|119>>
-    <associate|app:centre-dynamics|<tuple|H|108>>
-    <associate|app:centre-process|<tuple|J|138>>
-    <associate|app:detailed-open-problems|<tuple|Q|160>>
-    <associate|app:fixed-coupling-CLT|<tuple|B|81>>
-    <associate|app:mass-entropy|<tuple|C|83>>
-    <associate|app:mass-response|<tuple|D|85>>
-    <associate|app:momentum-identification|<tuple|F|100>>
-    <associate|app:path-Gamma|<tuple|A|80>>
-    <associate|app:pressure-proof|<tuple|K|148>>
-    <associate|app:small-coupling|<tuple|M|155>>
-    <associate|app:variational-DLR|<tuple|L|152>>
-    <associate|app:variational-consequences|<tuple|O|158>>
+    <associate|app:FK-stability|<tuple|N|156>>
+    <associate|app:adaptive-current|<tuple|G|103>>
+    <associate|app:alternative-field-tests|<tuple|I|117>>
+    <associate|app:centre-dynamics|<tuple|H|106>>
+    <associate|app:centre-process|<tuple|J|137>>
+    <associate|app:detailed-open-problems|<tuple|Q|159>>
+    <associate|app:fixed-coupling-CLT|<tuple|B|79>>
+    <associate|app:mass-entropy|<tuple|C|81>>
+    <associate|app:mass-response|<tuple|D|83>>
+    <associate|app:momentum-identification|<tuple|F|98>>
+    <associate|app:path-Gamma|<tuple|A|78>>
+    <associate|app:pressure-proof|<tuple|K|146>>
+    <associate|app:small-coupling|<tuple|M|154>>
+    <associate|app:variational-DLR|<tuple|L|151>>
+    <associate|app:variational-consequences|<tuple|O|157>>
     <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|2.4|9>>
-    <associate|auto-100|<tuple|D.5|87>>
-    <associate|auto-101|<tuple|D.6|88>>
-    <associate|auto-102|<tuple|E|89>>
-    <associate|auto-103|<tuple|E.1|89>>
-    <associate|auto-104|<tuple|E.2|90>>
-    <associate|auto-105|<tuple|E.3|91>>
-    <associate|auto-106|<tuple|E.3.0.1|91>>
-    <associate|auto-107|<tuple|E.4|93>>
-    <associate|auto-108|<tuple|E.4.0.1|93>>
-    <associate|auto-109|<tuple|E.4.0.2|95>>
-    <associate|auto-11|<tuple|2.5|9>>
-    <associate|auto-110|<tuple|E.5|95>>
-    <associate|auto-111|<tuple|E.5.0.1|98>>
-    <associate|auto-112|<tuple|E.6|99>>
-    <associate|auto-113|<tuple|F|100>>
-    <associate|auto-114|<tuple|F.1|100>>
-    <associate|auto-115|<tuple|F.2|101>>
-    <associate|auto-116|<tuple|F.3|101>>
-    <associate|auto-117|<tuple|F.4|102>>
-    <associate|auto-118|<tuple|F.4.0.1|103>>
-    <associate|auto-119|<tuple|F.5|104>>
-    <associate|auto-12|<tuple|3|10>>
-    <associate|auto-120|<tuple|F.6|104>>
-    <associate|auto-121|<tuple|G|105>>
-    <associate|auto-122|<tuple|H|108>>
-    <associate|auto-123|<tuple|H.1|108>>
-    <associate|auto-124|<tuple|H.2|113>>
-    <associate|auto-125|<tuple|H.2.1|115>>
-    <associate|auto-126|<tuple|H.2.2|117>>
-    <associate|auto-127|<tuple|I|119>>
-    <associate|auto-128|<tuple|I.1|119>>
-    <associate|auto-129|<tuple|I.1.0.1|119>>
-    <associate|auto-13|<tuple|3.1|10>>
-    <associate|auto-130|<tuple|I.1.0.2|121>>
-    <associate|auto-131|<tuple|I.1.0.3|122>>
-    <associate|auto-132|<tuple|I.2|123>>
-    <associate|auto-133|<tuple|I.2.0.1|124>>
-    <associate|auto-134|<tuple|I.3|126>>
-    <associate|auto-135|<tuple|I.3.0.1|129>>
-    <associate|auto-136|<tuple|I.4|129>>
-    <associate|auto-137|<tuple|I.4.0.1|129>>
-    <associate|auto-138|<tuple|I.4.0.2|130>>
-    <associate|auto-139|<tuple|I.4.0.3|131>>
-    <associate|auto-14|<tuple|3.2|11>>
-    <associate|auto-140|<tuple|I.4.0.4|131>>
-    <associate|auto-141|<tuple|I.4.0.5|133>>
-    <associate|auto-142|<tuple|I.5|133>>
-    <associate|auto-143|<tuple|I.5.0.1|136>>
-    <associate|auto-144|<tuple|I.6|137>>
-    <associate|auto-145|<tuple|I.6.0.1|137>>
-    <associate|auto-146|<tuple|J|138>>
-    <associate|auto-147|<tuple|J.1|138>>
-    <associate|auto-148|<tuple|J.2|139>>
-    <associate|auto-149|<tuple|J.3|141>>
-    <associate|auto-15|<tuple|3.3|11>>
-    <associate|auto-150|<tuple|J.4|142>>
-    <associate|auto-151|<tuple|J.5|143>>
-    <associate|auto-152|<tuple|J.6|147>>
-    <associate|auto-153|<tuple|K|148>>
-    <associate|auto-154|<tuple|K.1|148>>
-    <associate|auto-155|<tuple|K.2|149>>
-    <associate|auto-156|<tuple|K.3|150>>
-    <associate|auto-157|<tuple|K.4|151>>
-    <associate|auto-158|<tuple|L|152>>
-    <associate|auto-159|<tuple|L.1|152>>
-    <associate|auto-16|<tuple|4|12>>
-    <associate|auto-160|<tuple|L.2|153>>
-    <associate|auto-161|<tuple|L.3|154>>
-    <associate|auto-162|<tuple|M|155>>
-    <associate|auto-163|<tuple|M.1|155>>
-    <associate|auto-164|<tuple|M.2|157>>
-    <associate|auto-165|<tuple|M.3|157>>
-    <associate|auto-166|<tuple|N|157>>
-    <associate|auto-167|<tuple|O|158>>
-    <associate|auto-168|<tuple|O.1|158>>
-    <associate|auto-169|<tuple|O.2|159>>
-    <associate|auto-17|<tuple|4.1|12>>
-    <associate|auto-170|<tuple|O.3|159>>
-    <associate|auto-171|<tuple|P|159>>
-    <associate|auto-172|<tuple|Q|160>>
-    <associate|auto-173|<tuple|Q.1|160>>
-    <associate|auto-174|<tuple|Q.2|161>>
-    <associate|auto-175|<tuple|Q.3|161>>
-    <associate|auto-176|<tuple|Q.4|161>>
-    <associate|auto-177|<tuple|Q.5|162>>
-    <associate|auto-178|<tuple|Q.6|162>>
-    <associate|auto-179|<tuple|R|163>>
-    <associate|auto-18|<tuple|4.2|13>>
-    <associate|auto-180|<tuple|R.1|163>>
-    <associate|auto-181|<tuple|R.2|164>>
-    <associate|auto-182|<tuple|R.3|164>>
-    <associate|auto-183|<tuple|R.4|165>>
-    <associate|auto-184|<tuple|R.4.0.1|165>>
-    <associate|auto-185|<tuple|R.4.0.2|165>>
-    <associate|auto-186|<tuple|R.4.0.3|166>>
-    <associate|auto-187|<tuple|R.4.0.4|166>>
-    <associate|auto-188|<tuple|R.4.0.5|166>>
-    <associate|auto-189|<tuple|R.4.0.6|167>>
-    <associate|auto-19|<tuple|4.3|13>>
-    <associate|auto-190|<tuple|R.4.0.7|167>>
-    <associate|auto-191|<tuple|R.5|168>>
-    <associate|auto-192|<tuple|R.6|169>>
-    <associate|auto-193|<tuple|R.7|170>>
-    <associate|auto-194|<tuple|R.8|170>>
-    <associate|auto-195|<tuple|R.9|171>>
-    <associate|auto-196|<tuple|R.9|173>>
-    <associate|auto-2|<tuple|1|7>>
-    <associate|auto-20|<tuple|4.4|14>>
-    <associate|auto-21|<tuple|5|14>>
-    <associate|auto-22|<tuple|5.1|14>>
-    <associate|auto-23|<tuple|5.2|15>>
-    <associate|auto-24|<tuple|5.3|17>>
-    <associate|auto-25|<tuple|5.4|18>>
-    <associate|auto-26|<tuple|6|18>>
-    <associate|auto-27|<tuple|6.1|18>>
-    <associate|auto-28|<tuple|6.2|21>>
-    <associate|auto-29|<tuple|7|23>>
-    <associate|auto-3|<tuple|2|7>>
-    <associate|auto-30|<tuple|7.1|23>>
-    <associate|auto-31|<tuple|7.2|24>>
-    <associate|auto-32|<tuple|8|26>>
-    <associate|auto-33|<tuple|8.1|26>>
-    <associate|auto-34|<tuple|8.2|27>>
-    <associate|auto-35|<tuple|8.3|28>>
-    <associate|auto-36|<tuple|8.4|30>>
-    <associate|auto-37|<tuple|9|31>>
-    <associate|auto-38|<tuple|10|33>>
-    <associate|auto-39|<tuple|10.1|33>>
-    <associate|auto-4|<tuple|2.1|7>>
-    <associate|auto-40|<tuple|10.2|36>>
-    <associate|auto-41|<tuple|11|40>>
-    <associate|auto-42|<tuple|11.1|40>>
-    <associate|auto-43|<tuple|11.2|40>>
-    <associate|auto-44|<tuple|11.3|41>>
-    <associate|auto-45|<tuple|12|41>>
-    <associate|auto-46|<tuple|1|42>>
-    <associate|auto-47|<tuple|2|42>>
-    <associate|auto-48|<tuple|3|42>>
-    <associate|auto-49|<tuple|4|43>>
-    <associate|auto-5|<tuple|1|7>>
-    <associate|auto-50|<tuple|5|43>>
-    <associate|auto-51|<tuple|12.1|44>>
-    <associate|auto-52|<tuple|12.1.1|44>>
-    <associate|auto-53|<tuple|12.1.2|44>>
-    <associate|auto-54|<tuple|13|45>>
-    <associate|auto-55|<tuple|13.1|45>>
-    <associate|auto-56|<tuple|13.2|46>>
-    <associate|auto-57|<tuple|13.3|47>>
-    <associate|auto-58|<tuple|14|47>>
-    <associate|auto-59|<tuple|14.1|47>>
-    <associate|auto-6|<tuple|2|8>>
-    <associate|auto-60|<tuple|14.2|48>>
-    <associate|auto-61|<tuple|14.3|50>>
-    <associate|auto-62|<tuple|14.4|51>>
-    <associate|auto-63|<tuple|14.5|53>>
-    <associate|auto-64|<tuple|14.6|56>>
-    <associate|auto-65|<tuple|15|56>>
-    <associate|auto-66|<tuple|15.1|56>>
-    <associate|auto-67|<tuple|15.2|58>>
-    <associate|auto-68|<tuple|15.3|59>>
-    <associate|auto-69|<tuple|16|59>>
-    <associate|auto-7|<tuple|3|8>>
-    <associate|auto-70|<tuple|16.1|60>>
-    <associate|auto-71|<tuple|16.2|60>>
-    <associate|auto-72|<tuple|16.3|61>>
-    <associate|auto-73|<tuple|16.4|63>>
-    <associate|auto-74|<tuple|17|66>>
-    <associate|auto-75|<tuple|17.1|66>>
-    <associate|auto-76|<tuple|17.2|67>>
-    <associate|auto-77|<tuple|17.3|67>>
-    <associate|auto-78|<tuple|18|69>>
-    <associate|auto-79|<tuple|18.1|69>>
-    <associate|auto-8|<tuple|2.2|8>>
-    <associate|auto-80|<tuple|18.1.0.1|69>>
-    <associate|auto-81|<tuple|18.2|70>>
-    <associate|auto-82|<tuple|18.3|74>>
-    <associate|auto-83|<tuple|18.4|76>>
-    <associate|auto-84|<tuple|19|79>>
-    <associate|auto-85|<tuple|19.0.0.1|79>>
-    <associate|auto-86|<tuple|19.0.0.2|79>>
-    <associate|auto-87|<tuple|A|80>>
-    <associate|auto-88|<tuple|A.0.0.3|80>>
-    <associate|auto-89|<tuple|B|81>>
-    <associate|auto-9|<tuple|2.3|9>>
-    <associate|auto-90|<tuple|C|83>>
-    <associate|auto-91|<tuple|C.1|83>>
-    <associate|auto-92|<tuple|C.2|84>>
-    <associate|auto-93|<tuple|C.2.0.1|84>>
-    <associate|auto-94|<tuple|D|85>>
-    <associate|auto-95|<tuple|D.1|85>>
-    <associate|auto-96|<tuple|D.2|85>>
-    <associate|auto-97|<tuple|D.2.0.1|85>>
-    <associate|auto-98|<tuple|D.3|86>>
-    <associate|auto-99|<tuple|D.4|87>>
-    <associate|bib-BD|<tuple|BD98|173>>
-    <associate|bib-BG|<tuple|BG23|173>>
-    <associate|bib-BKM|<tuple|BKM17|173>>
-    <associate|bib-BMSVmass|<tuple|BMS+26|173>>
-    <associate|bib-BPclt|<tuple|BP22|173>>
-    <associate|bib-BPmass|<tuple|BP23|173>>
-    <associate|bib-BetzSpohn|<tuple|BS05|173>>
-    <associate|bib-Bogachev|<tuple|Bog98|173>>
-    <associate|bib-BraidesTruskinovsky|<tuple|BT08|174>>
-    <associate|bib-BrooksSeiringerI|<tuple|BS23|174>>
-    <associate|bib-BrooksSeiringerII|<tuple|BS24|174>>
-    <associate|bib-BrooksSharp|<tuple|Bro26|174>>
-    <associate|bib-DV|<tuple|DV83|174>>
-    <associate|bib-DalMaso|<tuple|DM93|174>>
-    <associate|bib-DybalskiSpohn|<tuple|DS20|174>>
-    <associate|bib-Feynman|<tuple|Fey55|174>>
-    <associate|bib-Follmer|<tuple|Föl85|174>>
-    <associate|bib-FrankSeiringer|<tuple|FS21|174>>
-    <associate|bib-Gordin|<tuple|Gor69|174>>
-    <associate|bib-GubinelliPaths|<tuple|Gub06|174>>
-    <associate|bib-HMS|<tuple|HMS11|174>>
-    <associate|bib-KV|<tuple|KV86|174>>
-    <associate|bib-Lehec|<tuple|Leh13|174>>
-    <associate|bib-Lieb|<tuple|Lie77|174>>
-    <associate|bib-LiebSeiringerMass|<tuple|LS20|174>>
-    <associate|bib-LiebThomas|<tuple|LT97|174>>
-    <associate|bib-Lions|<tuple|Lio84|175>>
-    <associate|bib-MMS|<tuple|MMS23|175>>
-    <associate|bib-MVfixed|<tuple|MV20a|175>>
-    <associate|bib-MVstrong|<tuple|MV20b|175>>
-    <associate|bib-Mosco|<tuple|Mos69|175>>
-    <associate|bib-PolzerRenewal|<tuple|Pol22|175>>
-    <associate|bib-SellkeMass|<tuple|Sel24|175>>
-    <associate|bib-Spohn|<tuple|Spo87|175>>
-    <associate|cor:DLR|<tuple|8.5|29>>
-    <associate|cor:actual-global-average|<tuple|I.16|136>>
-    <associate|cor:actual-mean-field-phase|<tuple|I.9|128>>
-    <associate|cor:averaged-strong-path|<tuple|O.2|159>>
-    <associate|cor:centre-mgf-lower|<tuple|J.4|143>>
-    <associate|cor:escape-stable-cloud|<tuple|H.11|115>>
-    <associate|cor:field-centre-entropy-Gamma|<tuple|J.10|147>>
-    <associate|cor:joint-Fourier-mass|<tuple|F.5|104>>
-    <associate|cor:local-transfer-L2|<tuple|H.5|112>>
-    <associate|cor:past-centre-Brownian|<tuple|J.9|146>>
-    <associate|cor:response-coefficient-sharp|<tuple|D.6|88>>
-    <associate|cor:score-deficit|<tuple|D.4|87>>
-    <associate|cor:strong-rate|<tuple|13.3|47>>
-    <associate|cor:unique-maximizer|<tuple|7.4|25>>
-    <associate|eq:BD-pair-confinement|<tuple|17.3|67>>
-    <associate|eq:Coulomb-Sobolev|<tuple|10.1|33>>
-    <associate|eq:Coulomb-response-coefficient|<tuple|16.14|64>>
-    <associate|eq:FK-stability|<tuple|N.1|157>>
-    <associate|eq:Fourier-dispersion|<tuple|F.7|102>>
-    <associate|eq:Fourier-global-parabolic|<tuple|F.9|102>>
-    <associate|eq:Fourier-mass-curvature|<tuple|F.10|102>>
-    <associate|eq:Fourier-partition|<tuple|F.5|102>>
-    <associate|eq:Fourier-pressure-sandwich|<tuple|F.8|102>>
-    <associate|eq:Fourier-resistance-transform|<tuple|F.6|102>>
-    <associate|eq:Gamma-localization|<tuple|A.3|80>>
-    <associate|eq:Gaussian-domination|<tuple|9.1|31>>
-    <associate|eq:Gaussian-edge-intensity|<tuple|17.1|66>>
-    <associate|eq:Hamiltonian-correspondence-input|<tuple|F.14|104>>
-    <associate|eq:K-bound|<tuple|12.4|42>>
-    <associate|eq:K-definition|<tuple|12.3|42>>
-    <associate|eq:K-radius|<tuple|12.17|44>>
-    <associate|eq:Kac-corrector|<tuple|11.4|40>>
-    <associate|eq:Kac-stationary|<tuple|11.3|40>>
-    <associate|eq:L2-contraction|<tuple|12.9|42>>
-    <associate|eq:P-L2|<tuple|12.11|43>>
-    <associate|eq:Pekar-dichotomy-bound|<tuple|10.5|35>>
-    <associate|eq:Pekar-difference-density|<tuple|16.1|60>>
-    <associate|eq:Pekar-force-variance|<tuple|H.5|110>>
-    <associate|eq:Pekar-occupation-consistency|<tuple|I.24|126>>
-    <associate|eq:Pekar-operator|<tuple|K.6|150>>
-    <associate|eq:Pekar-stability|<tuple|14.1|47>>
-    <associate|eq:Poisson-flow-cost|<tuple|E.13|92>>
-    <associate|eq:Poisson-lower-intensity|<tuple|E.10|91>>
-    <associate|eq:actual-contrast-process|<tuple|18.2|69>>
-    <associate|eq:actual-corrector-bracket|<tuple|H.8|111>>
-    <associate|eq:actual-field-finite-time|<tuple|18.8|71>>
-    <associate|eq:actual-field-test-norm|<tuple|18.7|71>>
-    <associate|eq:actual-local-phase-energy|<tuple|I.29|128>>
-    <associate|eq:actual-local-phase-position|<tuple|I.28|128>>
-    <associate|eq:actual-mass-response|<tuple|16.5|61>>
-    <associate|eq:actual-two-sided-field-L2|<tuple|I.22|126>>
-    <associate|eq:adapted-first-variation|<tuple|8.4|27>>
-    <associate|eq:adaptive-cost-functional|<tuple|G.11|107>>
-    <associate|eq:adaptive-cost-resolvent|<tuple|G.12|107>>
-    <associate|eq:adaptive-current-cost|<tuple|G.5|105>>
-    <associate|eq:adaptive-edge-current|<tuple|G.10|107>>
-    <associate|eq:adaptive-mass-coefficient|<tuple|G.3|105>>
-    <associate|eq:adaptive-mass-lower|<tuple|G.2|105>>
-    <associate|eq:adaptive-mgf-upper|<tuple|G.4|105>>
-    <associate|eq:all-Pekar-maximizers|<tuple|10.8|36>>
-    <associate|eq:all-alpha-inverse-moments|<tuple|8.2|27>>
-    <associate|eq:all-alpha-positive-moments|<tuple|8.3|27>>
-    <associate|eq:almost-deficits|<tuple|A.2|80>>
-    <associate|eq:anchored-centre-average|<tuple|I.41|133>>
-    <associate|eq:approximate-Pekar-invariance|<tuple|14.11|55>>
-    <associate|eq:augmented-reflection-square|<tuple|18.6|71>>
-    <associate|eq:auxiliary-deficit-tail|<tuple|17.4|68>>
-    <associate|eq:auxiliary-field-SDE|<tuple|I.1|119>>
-    <associate|eq:auxiliary-field-conditional-mean|<tuple|I.3|119>>
-    <associate|eq:auxiliary-field-integration|<tuple|I.2|119>>
-    <associate|eq:auxiliary-multiplier|<tuple|G.9|106>>
-    <associate|eq:average-Gaussian-exception|<tuple|I.44|135>>
-    <associate|eq:average-Pekar-potential|<tuple|K.5|149>>
-    <associate|eq:averaged-centre-ODE|<tuple|J.2|139>>
-    <associate|eq:averaged-centre-Poisson|<tuple|J.5|139>>
-    <associate|eq:averaged-centre-definition|<tuple|J.1|138>>
-    <associate|eq:averaged-residual-SDE|<tuple|J.3|139>>
-    <associate|eq:bd|<tuple|4.4|13>>
-    <associate|eq:block-identity|<tuple|13.5|45>>
-    <associate|eq:bootstrap-constants|<tuple|6.7|20>>
-    <associate|eq:boundary-stability|<tuple|7.1|23>>
-    <associate|eq:boundary-stability-rate|<tuple|7.2|23>>
-    <associate|eq:boundary-sup|<tuple|L.3|153>>
-    <associate|eq:bracket-limit|<tuple|B.2|81>>
-    <associate|eq:bridge-Coulomb|<tuple|16.3|60>>
-    <associate|eq:broad-anchor-coarse-cost|<tuple|18.16|76>>
-    <associate|eq:broad-anchor-derivatives|<tuple|18.5|70>>
-    <associate|eq:broad-anchor-exterior-moments|<tuple|18.18|77>>
-    <associate|eq:broad-anchor-global-cost|<tuple|18.15|76>>
-    <associate|eq:broad-anchor-parameters|<tuple|18.14|76>>
-    <associate|eq:broad-anchor-recovery|<tuple|18.20|78>>
-    <associate|eq:broad-anchor-sharp-cost|<tuple|18.17|76>>
-    <associate|eq:broad-anchor-test|<tuple|18.4|70>>
-    <associate|eq:bulk-average-link|<tuple|5.13|18>>
-    <associate|eq:centre-CM-action|<tuple|J.16|142>>
-    <associate|eq:centre-equations|<tuple|H.1|108>>
-    <associate|eq:centre-mgf-lower|<tuple|J.17|143>>
-    <associate|eq:centre-transfer-error|<tuple|H.10|112>>
-    <associate|eq:centre-transfer-hypotheses|<tuple|H.11|112>>
-    <associate|eq:centre-translation-recovery|<tuple|J.15|142>>
-    <associate|eq:centre-velocity-error|<tuple|H.3|109>>
-    <associate|eq:cloud-cross-energy|<tuple|11.8|41>>
-    <associate|eq:cloud-deficit|<tuple|13.1|45>>
-    <associate|eq:cloud-deficit-inf|<tuple|13.2|45>>
-    <associate|eq:cloud-energy-tails|<tuple|H.16|115>>
-    <associate|eq:cloud-modulus-tail|<tuple|H.17|115>>
-    <associate|eq:cloud-oscillation|<tuple|6.4|20>>
-    <associate|eq:cloud-prefix-density|<tuple|6.8|20>>
-    <associate|eq:cloud-residence|<tuple|H.14|114>>
-    <associate|eq:cloud-self-energy|<tuple|11.7|41>>
-    <associate|eq:cloud-shape|<tuple|14.2|47>>
-    <associate|eq:cloud-splitting|<tuple|11.9|41>>
-    <associate|eq:cloud-sup-estimates|<tuple|L.1|153>>
-    <associate|eq:cloud-value-Lipschitz|<tuple|6.5|20>>
-    <associate|eq:coarse-cloud-confinement|<tuple|18.12|75>>
-    <associate|eq:coarse-contrast-gap|<tuple|18.13|75>>
-    <associate|eq:concatenation-bound|<tuple|5.12|18>>
-    <associate|eq:conditional-FK-kernel|<tuple|14.6|51>>
-    <associate|eq:conditional-Pekar-entropy|<tuple|H.7|110>>
-    <associate|eq:conditional-cloud-bound|<tuple|M.5|156>>
-    <associate|eq:conditional-density-Lq|<tuple|8.1|26>>
-    <associate|eq:conditional-entropy-input|<tuple|11.2|40>>
-    <associate|eq:conditional-global-recovery-cost|<tuple|I.51|137>>
-    <associate|eq:conditional-rate|<tuple|13.8|47>>
-    <associate|eq:conditional-unit-cost|<tuple|6.6|20>>
-    <associate|eq:conditional-window-Pinsker|<tuple|14.9|54>>
-    <associate|eq:contact-uniformity-completed|<tuple|Q.2|160>>
-    <associate|eq:controlled-energy|<tuple|4.6|13>>
-    <associate|eq:controlled-moments|<tuple|M.9|157>>
-    <associate|eq:corrected-increment-reflection|<tuple|18.9|72>>
-    <associate|eq:corrector|<tuple|4.3|12>>
-    <associate|eq:cutoff-conditional|<tuple|6.3|19>>
-    <associate|eq:density-L1-to-contact|<tuple|16.16|65>>
-    <associate|eq:difference-density-bounds|<tuple|16.2|60>>
-    <associate|eq:diffusive-limit|<tuple|B.1|81>>
-    <associate|eq:diffusive-pressure|<tuple|C.3|83>>
-    <associate|eq:diffusivity-variance|<tuple|15.7|58>>
-    <associate|eq:displacement|<tuple|12.19|45>>
-    <associate|eq:displacement-entropy-cost|<tuple|C.1|83>>
-    <associate|eq:duhamel|<tuple|12.13|43>>
-    <associate|eq:edge-control-variational|<tuple|E.6|90>>
-    <associate|eq:edge-entropy-duality|<tuple|E.9|90>>
-    <associate|eq:edge-flow-variational|<tuple|E.7|90>>
-    <associate|eq:edge-resistance|<tuple|E.3|89>>
-    <associate|eq:energy-time-tail|<tuple|5.10|17>>
-    <associate|eq:entropy-rate|<tuple|5.3|15>>
-    <associate|eq:exact-centre-velocity|<tuple|H.2|109>>
-    <associate|eq:exceptional-cloud-log-radius|<tuple|14.5|50>>
-    <associate|eq:excess-functional|<tuple|A.1|80>>
-    <associate|eq:explicit-recovery-energy-density|<tuple|I.46|136>>
-    <associate|eq:extension-Euler|<tuple|I.32|130>>
-    <associate|eq:extension-projection|<tuple|I.33|130>>
-    <associate|eq:extension-recovery-hypotheses|<tuple|I.35|131>>
-    <associate|eq:extension-split|<tuple|I.34|130>>
-    <associate|eq:field-Dirichlet-principle|<tuple|I.6|120>>
-    <associate|eq:field-centre-L2-law|<tuple|J.24|145>>
-    <associate|eq:field-centre-entropy-Gamma|<tuple|J.26|147>>
-    <associate|eq:field-centre-fdd|<tuple|J.23|145>>
-    <associate|eq:field-centre-process|<tuple|J.18|143>>
-    <associate|eq:field-centre-translation|<tuple|J.20|144>>
-    <associate|eq:field-centre-variance-sandwich|<tuple|J.19|143>>
-    <associate|eq:field-cutoff-cost|<tuple|I.11|122>>
-    <associate|eq:field-cutoff-derivatives|<tuple|I.10|121>>
-    <associate|eq:field-gluing-bound|<tuple|I.13|123>>
-    <associate|eq:field-ground-state-generator|<tuple|I.7|120>>
-    <associate|eq:field-test-energy|<tuple|I.4|120>>
-    <associate|eq:field-test-finite-time|<tuple|I.5|120>>
-    <associate|eq:field-weighted-energy|<tuple|I.16|124>>
-    <associate|eq:filtered-deterministic-displacement|<tuple|J.14|142>>
-    <associate|eq:finite-Fourier-sandwich|<tuple|F.11|103>>
-    <associate|eq:finite-Gaussian-mgf|<tuple|E.4|89>>
-    <associate|eq:finite-drift|<tuple|8.5|27>>
-    <associate|eq:finite-field-exponential-tail|<tuple|I.14|123>>
-    <associate|eq:finite-field-static-Pekar|<tuple|I.17|124>>
-    <associate|eq:finite-field-static-energy|<tuple|I.15|124>>
-    <associate|eq:finite-time-mass-criterion|<tuple|H.23|118>>
-    <associate|eq:finite-upper|<tuple|4.5|13>>
-    <associate|eq:finite-window-diffusivity|<tuple|D.1|85>>
-    <associate|eq:fixed-contact-convergence|<tuple|16.18|65>>
-    <associate|eq:fixed-shape-probability-target|<tuple|I.50|137>>
-    <associate|eq:fixed-shape-recovery|<tuple|I.49|137>>
-    <associate|eq:flow-criterion|<tuple|E.30|99>>
-    <associate|eq:flow-mgf-upper|<tuple|E.8|90>>
-    <associate|eq:force-Poisson|<tuple|H.4|110>>
-    <associate|eq:forward-density|<tuple|E.17|93>>
-    <associate|eq:free-bounds|<tuple|5.2|15>>
-    <associate|eq:free-variance-uniform|<tuple|F.1|100>>
-    <associate|eq:freezing-error|<tuple|11.10|41>>
-    <associate|eq:frozen-Gibbs|<tuple|13.3|45>>
-    <associate|eq:frozen-Pekar-drift-identity|<tuple|H.9|111>>
-    <associate|eq:frozen-cloud|<tuple|11.6|40>>
-    <associate|eq:full-bounded-deficit-tail|<tuple|17.5|68>>
-    <associate|eq:full-past-Brownian-component|<tuple|15.3|57>>
-    <associate|eq:gap-hit-probability|<tuple|E.24|97>>
-    <associate|eq:gap-multiplicity-bound|<tuple|E.25|97>>
-    <associate|eq:global-average-UI-target|<tuple|I.48|136>>
-    <associate|eq:global-average-derivatives|<tuple|I.42|133>>
-    <associate|eq:global-average-local-estimates|<tuple|I.45|135>>
-    <associate|eq:global-average-moments|<tuple|I.43|134>>
-    <associate|eq:global-recovery-in-probability|<tuple|I.47|136>>
-    <associate|eq:good-shape-relative-tail|<tuple|I.52|137>>
-    <associate|eq:green-kubo|<tuple|15.8|58>>
-    <associate|eq:higher-corrector-functional|<tuple|I.31|130>>
-    <associate|eq:hk|<tuple|5.8|16>>
-    <associate|eq:ibp|<tuple|8.6|28>>
-    <associate|eq:increment-boundary-reward|<tuple|L.2|153>>
-    <associate|eq:increment-density-bound|<tuple|16.4|60>>
-    <associate|eq:increment-prediction|<tuple|15.1|56>>
-    <associate|eq:infinite-drift|<tuple|8.7|30>>
-    <associate|eq:initial-cloud-forgetting|<tuple|6.11|21>>
-    <associate|eq:initial-cloud-law|<tuple|6.2|18>>
-    <associate|eq:initial-cloud-reward|<tuple|6.1|18>>
-    <associate|eq:inverse-moments|<tuple|M.8|156>>
-    <associate|eq:iterated-contact-limit|<tuple|D.10|87>>
-    <associate|eq:joint-past-frozen-reference|<tuple|14.8|54>>
-    <associate|eq:kernel-entropy-continuity|<tuple|6.10|21>>
-    <associate|eq:kernel-minorization|<tuple|6.9|21>>
-    <associate|eq:khas|<tuple|12.6|42>>
-    <associate|eq:lambda-radius|<tuple|12.16|44>>
-    <associate|eq:layer-recovery-targets|<tuple|I.37|131>>
-    <associate|eq:linear-mass-lower|<tuple|E.11|91>>
-    <associate|eq:linear-mgf-upper|<tuple|E.12|91>>
-    <associate|eq:local-contact-mass-upper|<tuple|16.20|66>>
-    <associate|eq:local-drift|<tuple|M.1|155>>
-    <associate|eq:localized-density|<tuple|16.9|63>>
-    <associate|eq:localized-density-Holder|<tuple|16.10|63>>
-    <associate|eq:longer-cloud-residence|<tuple|H.19|116>>
-    <associate|eq:main-current-estimates|<tuple|G.6|106>>
-    <associate|eq:main-exceptional-energy-bounds|<tuple|18.21|78>>
-    <associate|eq:main-residual-spectrum|<tuple|G.8|106>>
-    <associate|eq:main-resistance-cost|<tuple|G.7|106>>
-    <associate|eq:many-chain-cost|<tuple|E.20|96>>
-    <associate|eq:many-chain-failure|<tuple|E.23|97>>
-    <associate|eq:many-chain-gap-tail|<tuple|E.22|97>>
-    <associate|eq:many-chain-geometry|<tuple|E.21|96>>
-    <associate|eq:martingale-corrector|<tuple|15.4|57>>
-    <associate|eq:martingale-diffusivity|<tuple|15.5|57>>
-    <associate|eq:martingale-interpolation-error|<tuple|B.3|82>>
-    <associate|eq:mass-Gamma|<tuple|C.2|83>>
-    <associate|eq:mass-divergence|<tuple|D.2|85>>
-    <associate|eq:mass-entropy-iterated-Gamma|<tuple|I.30|129>>
-    <associate|eq:mass-exponential-upper|<tuple|16.6|61>>
-    <associate|eq:mass-scaled-mgf|<tuple|E.1|89>>
-    <associate|eq:mass-scaled-mgf-limit|<tuple|E.2|89>>
-    <associate|eq:mass-window-bound|<tuple|D.3|85>>
-    <associate|eq:master|<tuple|13.6|45>>
-    <associate|eq:matched-cloud-contraction|<tuple|6.12|21>>
-    <associate|eq:mean-K|<tuple|12.21|45>>
-    <associate|eq:mean-contrast-uniform-bounds|<tuple|18.3|69>>
-    <associate|eq:mean-radius|<tuple|12.20|45>>
-    <associate|eq:memory-lag-Coulomb-limit|<tuple|I.27|128>>
-    <associate|eq:memory-time-centre|<tuple|H.21|117>>
-    <associate|eq:microscopic-survival|<tuple|H.12|114>>
-    <associate|eq:midpoint-density|<tuple|16.12|64>>
-    <associate|eq:midpoint-reward-modulus|<tuple|16.13|64>>
-    <associate|eq:missing-score-efficiency|<tuple|Q.3|160>>
-    <associate|eq:moving-profile-deficit|<tuple|J.6|140>>
-    <associate|eq:negative-increment-correlation|<tuple|9.3|32>>
-    <associate|eq:negative-resistance-entropy|<tuple|F.12|103>>
-    <associate|eq:no-log-rate|<tuple|14.4|50>>
-    <associate|eq:one-chain-energy|<tuple|E.16|93>>
-    <associate|eq:one-edge-resistance-drop|<tuple|F.2|101>>
-    <associate|eq:optimal-field-centre|<tuple|I.8|121>>
-    <associate|eq:optimized-layer-capacity|<tuple|I.36|131>>
-    <associate|eq:original-Poisson-intensity|<tuple|G.1|105>>
-    <associate|eq:overview-mass-bounds|<tuple|2.1|8>>
-    <associate|eq:parallel-chain-energy|<tuple|E.19|95>>
-    <associate|eq:partition-almost-multiplicative|<tuple|7.5|24>>
-    <associate|eq:past-centre-L0-law|<tuple|J.25|146>>
-    <associate|eq:past-future-centre-alignment|<tuple|I.21|126>>
-    <associate|eq:path-convergence|<tuple|14.12|56>>
-    <associate|eq:path-deficit|<tuple|13.4|45>>
-    <associate|eq:path-identification-error-ledger|<tuple|14.10|55>>
-    <associate|eq:pekar-generator|<tuple|10.6|36>>
-    <associate|eq:polarization-translation-metric|<tuple|18.1|69>>
-    <associate|eq:positive-Duhamel-identity|<tuple|12.12|43>>
-    <associate|eq:positive-diffusivity|<tuple|15.6|57>>
-    <associate|eq:pressure-derivative|<tuple|K.9|150>>
-    <associate|eq:pressure-path-convergence|<tuple|K.11|151>>
-    <associate|eq:profile-rigidity|<tuple|10.7|36>>
-    <associate|eq:quadratic-finite-resistance|<tuple|E.18|94>>
-    <associate|eq:quadratic-mass-lower|<tuple|E.14|93>>
-    <associate|eq:quadratic-mgf-upper|<tuple|E.15|93>>
-    <associate|eq:quant-lower|<tuple|13.7|46>>
-    <associate|eq:quantitative-cloud-alignment|<tuple|18.10|74>>
-    <associate|eq:quartic-block-current|<tuple|E.29|98>>
-    <associate|eq:quartic-order-lower|<tuple|E.26|98>>
-    <associate|eq:quartic-order-mgf|<tuple|E.28|98>>
-    <associate|eq:quartic-order-sandwich|<tuple|E.27|98>>
-    <associate|eq:quartic-upper|<tuple|16.15|64>>
-    <associate|eq:radial-decay-for-Wronskian|<tuple|10.11|38>>
-    <associate|eq:radial-order-propagation|<tuple|10.10|38>>
-    <associate|eq:radial-rigidity-system|<tuple|10.9|37>>
-    <associate|eq:rare-displacement|<tuple|H.22|117>>
-    <associate|eq:reflection-positive|<tuple|9.2|32>>
-    <associate|eq:replacement|<tuple|K.4|149>>
-    <associate|eq:resistance-tilt-sandwich|<tuple|F.3|101>>
-    <associate|eq:restarted-cloud-residence|<tuple|H.18|116>>
-    <associate|eq:scaled-actual-contact|<tuple|Q.1|160>>
-    <associate|eq:scaled-contact-bound|<tuple|16.17|65>>
-    <associate|eq:scaling-free|<tuple|1.5|7>>
-    <associate|eq:score-deficit|<tuple|D.8|87>>
-    <associate|eq:score-information|<tuple|16.7|62>>
-    <associate|eq:score-variance|<tuple|16.8|62>>
-    <associate|eq:second-corrector|<tuple|M.2|155>>
-    <associate|eq:second-corrector-small|<tuple|K.2|148>>
-    <associate|eq:semigroup-bound|<tuple|12.2|41>>
-    <associate|eq:separate-energies|<tuple|14.3|47>>
-    <associate|eq:sharp-field-hypotheses|<tuple|I.12|122>>
-    <associate|eq:sharp-field-local-cost|<tuple|I.9|121>>
-    <associate|eq:sharp-probabilistic-mass|<tuple|18.19|78>>
-    <associate|eq:shifted-mean-contrast-bound|<tuple|J.21|144>>
-    <associate|eq:short-energy|<tuple|11.5|40>>
-    <associate|eq:slow-averaged-centre|<tuple|J.4|139>>
-    <associate|eq:slow-translation-cost|<tuple|J.10|141>>
-    <associate|eq:small-alpha|<tuple|M.6|156>>
-    <associate|eq:smoothed-cloud-contact|<tuple|D.11|88>>
-    <associate|eq:smoothed-contact-limit|<tuple|D.9|87>>
-    <associate|eq:smoothed-field-phase|<tuple|I.18|125>>
-    <associate|eq:smoothed-field-phase-estimates|<tuple|I.19|125>>
-    <associate|eq:smoothed-noise-tail|<tuple|I.20|125>>
-    <associate|eq:stationary-Gaussian-mgf|<tuple|E.5|90>>
-    <associate|eq:stationary-bd|<tuple|5.11|17>>
-    <associate|eq:stationary-conditional-proof|<tuple|5.4|15>>
-    <associate|eq:stationary-drift-energy|<tuple|5.5|15>>
-    <associate|eq:stopped-centre-maximal|<tuple|H.20|117>>
-    <associate|eq:stopped-mass-hypotheses|<tuple|H.24|118>>
-    <associate|eq:strong-drift-L2|<tuple|H.6|110>>
-    <associate|eq:surface-density-uniform-integrability|<tuple|7.7|25>>
-    <associate|eq:surface-entropy|<tuple|7.4|24>>
-    <associate|eq:surface-entropy-ledger|<tuple|7.6|24>>
-    <associate|eq:surface-free-energy|<tuple|7.3|24>>
-    <associate|eq:tilted-displacement-mean|<tuple|C.4|83>>
-    <associate|eq:tilted-edge-law|<tuple|17.2|66>>
-    <associate|eq:tilted-resistance-means|<tuple|F.4|101>>
-    <associate|eq:toy-Gamma-limit|<tuple|I.39|132>>
-    <associate|eq:toy-exact-diffusivity|<tuple|I.38|132>>
-    <associate|eq:toy-leading-coefficient|<tuple|I.40|132>>
-    <associate|eq:transfer|<tuple|K.7|150>>
-    <associate|eq:transfer-L2|<tuple|K.10|150>>
-    <associate|eq:translated-profile-separation|<tuple|I.26|127>>
-    <associate|eq:translation-Newton-remainder|<tuple|J.12|141>>
-    <associate|eq:translation-entropy-exact|<tuple|J.11|141>>
-    <associate|eq:translation-entropy-rigidity|<tuple|J.22|145>>
-    <associate|eq:trial-average-fourth-moment|<tuple|J.9|140>>
-    <associate|eq:trial-centre-process|<tuple|J.8|140>>
-    <associate|eq:trial-curvature|<tuple|D.4|86>>
-    <associate|eq:trial-mass-formula|<tuple|D.5|86>>
-    <associate|eq:trial-mesoscopic-window|<tuple|J.7|140>>
-    <associate|eq:trial-quartic|<tuple|D.6|86>>
-    <associate|eq:trial-velocity-entropy|<tuple|D.7|86>>
-    <associate|eq:two-corrector-time-tail|<tuple|K.3|149>>
-    <associate|eq:two-corrector-ui|<tuple|K.1|148>>
-    <associate|eq:two-estimators-occupation|<tuple|I.25|127>>
-    <associate|eq:two-sided-bridge-exponential|<tuple|16.11|63>>
-    <associate|eq:two-sided-cloud-energy-limit|<tuple|I.23|126>>
-    <associate|eq:two-sided-shape-rate|<tuple|18.11|74>>
-    <associate|eq:typical-past-escape|<tuple|H.13|114>>
-    <associate|eq:ui|<tuple|5.9|17>>
-    <associate|eq:uniform-conditional-forgetting|<tuple|15.2|57>>
-    <associate|eq:uniform-joint-Fourier-mass|<tuple|F.13|104>>
-    <associate|eq:uniform-pressure|<tuple|K.8|150>>
-    <associate|eq:unit-energy-mgf|<tuple|H.15|115>>
-    <associate|eq:unsmoothed-meso-contact|<tuple|J.13|142>>
-    <associate|eq:upper-mass-finite-epsilon|<tuple|16.19|66>>
-    <associate|eq:vanishing-identification-deficits|<tuple|14.7|53>>
-    <associate|eq:variance-limit-rate|<tuple|15.9|58>>
-    <associate|eq:volterra|<tuple|M.4|155>>
-    <associate|eq:weak-L3|<tuple|12.10|43>>
-    <associate|eq:window-entropy-inequality|<tuple|K.12|151>>
-    <associate|lem:BD-pair-confinement|<tuple|17.3|67>>
-    <associate|lem:FK-stability|<tuple|N.1|157>>
-    <associate|lem:Gaussian-domination|<tuple|9.1|31>>
-    <associate|lem:Kac-corrector|<tuple|11.1|40>>
-    <associate|lem:Pekar-difference-density|<tuple|16.1|60>>
-    <associate|lem:Pekar-force-corrector|<tuple|H.2|109>>
-    <associate|lem:Pekar-foundations|<tuple|10.1|34>>
-    <associate|lem:Pekar-kernel-continuity|<tuple|14.7|51>>
-    <associate|lem:Poisson-subcollection|<tuple|E.3|91>>
-    <associate|lem:actual-field-reflection|<tuple|18.2|70>>
-    <associate|lem:all-coupling-moments|<tuple|8.2|27>>
-    <associate|lem:bounded-Pekar-drift|<tuple|H.3|110>>
-    <associate|lem:bridge-density|<tuple|16.2|60>>
-    <associate|lem:broad-anchor-costs|<tuple|18.6|76>>
-    <associate|lem:centre-test|<tuple|14.3|49>>
-    <associate|lem:cloud-centre-velocity|<tuple|H.1|108>>
-    <associate|lem:cloud-concentration|<tuple|14.1|47>>
-    <associate|lem:cloud-energy-exponential|<tuple|H.12|115>>
-    <associate|lem:cloud-identities|<tuple|11.2|41>>
-    <associate|lem:cloud-kernel|<tuple|6.3|21>>
-    <associate|lem:cloud-modulus|<tuple|14.2|48>>
-    <associate|lem:cloud-value-bootstrap|<tuple|6.2|20>>
-    <associate|lem:coarse-cloud-confinement|<tuple|18.5|75>>
-    <associate|lem:conditional-FK-stability|<tuple|14.8|51>>
-    <associate|lem:contact-monotonicity|<tuple|9.3|32>>
-    <associate|lem:corrector|<tuple|4.1|12>>
-    <associate|lem:distributional-field-phase|<tuple|I.7|125>>
-    <associate|lem:entropy-drift|<tuple|4.3|13>>
-    <associate|lem:field-centre-cutoff-cost|<tuple|I.3|121>>
-    <associate|lem:field-centre-translation|<tuple|J.6|144>>
-    <associate|lem:field-centre-variance-saturation|<tuple|J.5|143>>
-    <associate|lem:free-variance-continuity|<tuple|F.1|100>>
-    <associate|lem:freezing|<tuple|11.3|41>>
-    <associate|lem:global-average-domain|<tuple|I.14|133>>
-    <associate|lem:increment-DLR-limit|<tuple|L.2|153>>
-    <associate|lem:interaction-intensity-comparison|<tuple|17.2|67>>
-    <associate|lem:inverse-moments|<tuple|M.2|156>>
-    <associate|lem:joint-edge-representation|<tuple|17.1|67>>
-    <associate|lem:kernel-Lp|<tuple|8.1|26>>
-    <associate|lem:localization-density|<tuple|16.4|63>>
-    <associate|lem:many-chains|<tuple|E.7|96>>
-    <associate|lem:mass-Gaussian-envelope|<tuple|18.1|69>>
-    <associate|lem:no-global-noisy-contrast|<tuple|I.10|128>>
-    <associate|lem:occupation-sup|<tuple|L.1|152>>
-    <associate|lem:one-chain|<tuple|E.6|93>>
-    <associate|lem:one-edge-resistance-drop|<tuple|F.2|101>>
-    <associate|lem:optimal-field-centre|<tuple|I.2|121>>
-    <associate|lem:profile-global-regularity|<tuple|10.3|39>>
-    <associate|lem:radius|<tuple|12.2|44>>
-    <associate|lem:rare-displacement|<tuple|H.15|117>>
-    <associate|lem:reflection-positivity|<tuple|9.2|32>>
-    <associate|lem:replacement|<tuple|K.2|149>>
-    <associate|lem:short-range-entropy|<tuple|5.3|16>>
-    <associate|lem:slow-centres|<tuple|14.4|49>>
-    <associate|lem:translation-entropy-rigidity|<tuple|J.7|145>>
-    <associate|lem:two-discount-alignment|<tuple|18.4|74>>
-    <associate|lem:uniform-prediction|<tuple|15.1|56>>
-    <associate|lem:window-pressure|<tuple|K.3|150>>
-    <associate|prop:Gaussian-increment-mixture|<tuple|E.1|89>>
-    <associate|prop:actual-reflection-field-test|<tuple|18.3|71>>
-    <associate|prop:almost-maximizers|<tuple|A.1|80>>
-    <associate|prop:averaged-bulk|<tuple|5.6|18>>
-    <associate|prop:averaged-centre-dynamics|<tuple|J.1|139>>
-    <associate|prop:bd|<tuple|4.2|13>>
-    <associate|prop:boundary-criterion|<tuple|7.1|23>>
-    <associate|prop:bulk-ibp|<tuple|8.4|28>>
-    <associate|prop:centre-localization|<tuple|14.5|49>>
-    <associate|prop:centre-transfer-criterion|<tuple|H.6|112>>
-    <associate|prop:cloud-forgetting|<tuple|6.4|21>>
-    <associate|prop:cloud-residence|<tuple|H.10|114>>
-    <associate|prop:conditional-Hamiltonian-mass|<tuple|F.6|104>>
-    <associate|prop:direct-cutoff|<tuple|6.1|19>>
-    <associate|prop:energy-ui|<tuple|5.4|17>>
-    <associate|prop:exceptional-region-Gamma|<tuple|I.13|132>>
-    <associate|prop:extension-recovery-criterion|<tuple|I.12|131>>
-    <associate|prop:field-test-gluing|<tuple|I.5|123>>
-    <associate|prop:finite-Coulomb-drift|<tuple|8.3|28>>
-    <associate|prop:finite-field-concentration|<tuple|I.6|123>>
-    <associate|prop:finite-window-diffusivity|<tuple|D.1|85>>
-    <associate|prop:fixed-coupling-escape|<tuple|H.8|113>>
-    <associate|prop:fixed-shape-recovery|<tuple|I.17|137>>
-    <associate|prop:flow-mass-criterion|<tuple|E.9|99>>
-    <associate|prop:global-average-local-limit|<tuple|I.15|134>>
-    <associate|prop:hk|<tuple|5.2|16>>
-    <associate|prop:increment-flow-variational|<tuple|E.2|90>>
-    <associate|prop:infinite-drift|<tuple|8.6|30>>
-    <associate|prop:longer-cloud-residence|<tuple|H.13|116>>
-    <associate|prop:martingale-corrector|<tuple|15.2|57>>
-    <associate|prop:maximizing-set|<tuple|O.1|158>>
-    <associate|prop:microscopic-escape|<tuple|H.9|114>>
-    <associate|prop:moving-profile-competitor|<tuple|J.2|139>>
-    <associate|prop:no-log-rate|<tuple|14.6|50>>
-    <associate|prop:optimal-phase-extension|<tuple|I.11|130>>
-    <associate|prop:pekar-lower|<tuple|13.2|46>>
-    <associate|prop:resistance-tilt-comparison|<tuple|F.3|101>>
-    <associate|prop:reversible-field-test|<tuple|I.1|120>>
-    <associate|prop:sharp-field-criterion|<tuple|I.4|122>>
-    <associate|prop:small-coupling|<tuple|M.1|156>>
-    <associate|prop:smoothed-contact-limit|<tuple|D.5|87>>
-    <associate|prop:stopped-centre-maximal|<tuple|H.14|117>>
-    <associate|prop:stopped-mass-criterion|<tuple|H.16|118>>
-    <associate|prop:strong-drift-identification|<tuple|H.4|110>>
-    <associate|prop:surface-entropy|<tuple|7.3|24>>
-    <associate|prop:trial-mass-curvature|<tuple|D.3|86>>
-    <associate|prop:two-corrector-ui|<tuple|K.1|148>>
-    <associate|prop:two-sided-cloud-alignment|<tuple|I.8|126>>
-    <associate|sec:Gamma|<tuple|A|80>>
-    <associate|sec:Gaussian-positivity|<tuple|9|31>>
-    <associate|sec:block-inputs|<tuple|11|40>>
-    <associate|sec:broad-anchor-closure|<tuple|18.4|76>>
-    <associate|sec:centre-supplement|<tuple|H|108>>
-    <associate|sec:cloud|<tuple|P|159>>
-    <associate|sec:cloud-control|<tuple|6|18>>
-    <associate|sec:current-audit|<tuple|R.1|163>>
-    <associate|sec:direct-actual-field-bound|<tuple|18.2|70>>
-    <associate|sec:editorial|<tuple|R|163>>
-    <associate|sec:effective-mass|<tuple|15|56>>
-    <associate|sec:field-centre-entropy-Gamma|<tuple|J.6|147>>
-    <associate|sec:field-centre-limit|<tuple|J.5|143>>
-    <associate|sec:finite|<tuple|4|12>>
-    <associate|sec:global-averaged-test|<tuple|I.5|133>>
-    <associate|sec:global-field-progress|<tuple|I.2|123>>
-    <associate|sec:higher-order-recovery|<tuple|I.4|129>>
-    <associate|sec:identification|<tuple|14|47>>
-    <associate|sec:infinite|<tuple|8|26>>
-    <associate|sec:mass-confinement|<tuple|17|66>>
-    <associate|sec:mass-escape-route|<tuple|H.2|113>>
-    <associate|sec:mass-increment-mgf|<tuple|E|89>>
-    <associate|sec:mesoscopic-centre|<tuple|J|138>>
-    <associate|sec:model|<tuple|1|7>>
-    <associate|sec:open-problems|<tuple|19|79>>
-    <associate|sec:overview|<tuple|2|7>>
-    <associate|sec:pekar|<tuple|10|33>>
-    <associate|sec:previous-work|<tuple|3|10>>
-    <associate|sec:quadratic-chain|<tuple|E.4|93>>
-    <associate|sec:quartic-chains|<tuple|E.5|95>>
-    <associate|sec:radius|<tuple|12.1|44>>
-    <associate|sec:semigroup|<tuple|12|41>>
-    <associate|sec:sharp-coefficient-program|<tuple|18|69>>
-    <associate|sec:sharp-field-test|<tuple|I.1|119>>
-    <associate|sec:source-comparison|<tuple|R.6|169>>
-    <associate|sec:stationary|<tuple|5|14>>
-    <associate|sec:status|<tuple|R.9|171>>
-    <associate|sec:strong-free-energy|<tuple|13|45>>
-    <associate|sec:strong-mass|<tuple|16|59>>
-    <associate|sec:thermodynamic|<tuple|7|23>>
-    <associate|sec:two-sided-alignment|<tuple|I.3|126>>
-    <associate|sec:window-pressure|<tuple|K.3|150>>
-    <associate|thm:Fourier-mass-identification|<tuple|F.4|102>>
-    <associate|thm:Gamma-localization|<tuple|A.2|80>>
-    <associate|thm:actual-mass-response|<tuple|16.3|61>>
-    <associate|thm:adaptive-mass-lower|<tuple|G.1|105>>
-    <associate|thm:block|<tuple|13.1|45>>
-    <associate|thm:boundary-stability|<tuple|7.2|23>>
-    <associate|thm:diffusive-limit|<tuple|B.1|81>>
-    <associate|thm:field-centre-Brownian|<tuple|J.8|145>>
-    <associate|thm:full-polaron-limit|<tuple|14.10|56>>
-    <associate|thm:increment-DLR-uniqueness|<tuple|L.3|154>>
-    <associate|thm:linear-mass-lower|<tuple|E.4|91>>
-    <associate|thm:mass-Gamma|<tuple|C.1|83>>
-    <associate|thm:mass-divergence|<tuple|D.2|85>>
-    <associate|thm:path-identification|<tuple|14.9|53>>
-    <associate|thm:pressure-path-identification|<tuple|K.4|151>>
-    <associate|thm:profile-rigidity|<tuple|10.2|36>>
-    <associate|thm:quadratic-mass-lower|<tuple|E.5|93>>
-    <associate|thm:quartic-order-lower|<tuple|E.8|98>>
-    <associate|thm:quartic-upper|<tuple|16.5|64>>
-    <associate|thm:semigroup|<tuple|12.1|41>>
-    <associate|thm:sharp-probabilistic-mass|<tuple|18.7|78>>
-    <associate|thm:slow-translation-cost|<tuple|J.3|141>>
-    <associate|thm:stationary|<tuple|5.5|17>>
-    <associate|thm:stationary-entropy|<tuple|5.1|15>>
-    <associate|thm:variance-characterization|<tuple|15.3|58>>
+    <associate|auto-10|<tuple|2.4|6>>
+    <associate|auto-100|<tuple|D.5|85>>
+    <associate|auto-101|<tuple|D.6|86>>
+    <associate|auto-102|<tuple|E|87>>
+    <associate|auto-103|<tuple|E.1|87>>
+    <associate|auto-104|<tuple|E.2|88>>
+    <associate|auto-105|<tuple|E.3|89>>
+    <associate|auto-106|<tuple|E.3.0.1|89>>
+    <associate|auto-107|<tuple|E.4|91>>
+    <associate|auto-108|<tuple|E.4.0.1|91>>
+    <associate|auto-109|<tuple|E.4.0.2|93>>
+    <associate|auto-11|<tuple|2.5|7>>
+    <associate|auto-110|<tuple|E.5|93>>
+    <associate|auto-111|<tuple|E.5.0.1|96>>
+    <associate|auto-112|<tuple|E.6|97>>
+    <associate|auto-113|<tuple|F|98>>
+    <associate|auto-114|<tuple|F.1|98>>
+    <associate|auto-115|<tuple|F.2|99>>
+    <associate|auto-116|<tuple|F.3|99>>
+    <associate|auto-117|<tuple|F.4|100>>
+    <associate|auto-118|<tuple|F.4.0.1|101>>
+    <associate|auto-119|<tuple|F.5|102>>
+    <associate|auto-12|<tuple|3|8>>
+    <associate|auto-120|<tuple|F.6|102>>
+    <associate|auto-121|<tuple|G|103>>
+    <associate|auto-122|<tuple|H|106>>
+    <associate|auto-123|<tuple|H.1|106>>
+    <associate|auto-124|<tuple|H.2|111>>
+    <associate|auto-125|<tuple|H.2.1|113>>
+    <associate|auto-126|<tuple|H.2.2|115>>
+    <associate|auto-127|<tuple|I|117>>
+    <associate|auto-128|<tuple|I.1|117>>
+    <associate|auto-129|<tuple|I.1.0.1|117>>
+    <associate|auto-13|<tuple|3.1|8>>
+    <associate|auto-130|<tuple|I.1.0.2|119>>
+    <associate|auto-131|<tuple|I.1.0.3|120>>
+    <associate|auto-132|<tuple|I.2|121>>
+    <associate|auto-133|<tuple|I.2.0.1|123>>
+    <associate|auto-134|<tuple|I.3|124>>
+    <associate|auto-135|<tuple|I.3.0.1|127>>
+    <associate|auto-136|<tuple|I.4|128>>
+    <associate|auto-137|<tuple|I.4.0.1|128>>
+    <associate|auto-138|<tuple|I.4.0.2|128>>
+    <associate|auto-139|<tuple|I.4.0.3|129>>
+    <associate|auto-14|<tuple|3.2|8>>
+    <associate|auto-140|<tuple|I.4.0.4|130>>
+    <associate|auto-141|<tuple|I.4.0.5|131>>
+    <associate|auto-142|<tuple|I.5|131>>
+    <associate|auto-143|<tuple|I.5.0.1|135>>
+    <associate|auto-144|<tuple|I.6|135>>
+    <associate|auto-145|<tuple|I.6.0.1|135>>
+    <associate|auto-146|<tuple|J|137>>
+    <associate|auto-147|<tuple|J.1|137>>
+    <associate|auto-148|<tuple|J.2|138>>
+    <associate|auto-149|<tuple|J.3|139>>
+    <associate|auto-15|<tuple|3.3|9>>
+    <associate|auto-150|<tuple|J.4|141>>
+    <associate|auto-151|<tuple|J.5|142>>
+    <associate|auto-152|<tuple|J.6|145>>
+    <associate|auto-153|<tuple|K|146>>
+    <associate|auto-154|<tuple|K.1|147>>
+    <associate|auto-155|<tuple|K.2|148>>
+    <associate|auto-156|<tuple|K.3|148>>
+    <associate|auto-157|<tuple|K.4|150>>
+    <associate|auto-158|<tuple|L|151>>
+    <associate|auto-159|<tuple|L.1|151>>
+    <associate|auto-16|<tuple|4|10>>
+    <associate|auto-160|<tuple|L.2|152>>
+    <associate|auto-161|<tuple|L.3|153>>
+    <associate|auto-162|<tuple|M|154>>
+    <associate|auto-163|<tuple|M.1|154>>
+    <associate|auto-164|<tuple|M.2|156>>
+    <associate|auto-165|<tuple|M.3|156>>
+    <associate|auto-166|<tuple|N|156>>
+    <associate|auto-167|<tuple|O|157>>
+    <associate|auto-168|<tuple|O.1|157>>
+    <associate|auto-169|<tuple|O.2|158>>
+    <associate|auto-17|<tuple|4.1|10>>
+    <associate|auto-170|<tuple|O.3|158>>
+    <associate|auto-171|<tuple|P|158>>
+    <associate|auto-172|<tuple|Q|159>>
+    <associate|auto-173|<tuple|Q.1|159>>
+    <associate|auto-174|<tuple|Q.2|160>>
+    <associate|auto-175|<tuple|Q.3|160>>
+    <associate|auto-176|<tuple|Q.4|160>>
+    <associate|auto-177|<tuple|Q.5|161>>
+    <associate|auto-178|<tuple|Q.6|161>>
+    <associate|auto-179|<tuple|R|162>>
+    <associate|auto-18|<tuple|4.2|10>>
+    <associate|auto-180|<tuple|R.1|162>>
+    <associate|auto-181|<tuple|R.2|163>>
+    <associate|auto-182|<tuple|R.3|163>>
+    <associate|auto-183|<tuple|R.4|164>>
+    <associate|auto-184|<tuple|R.4.0.1|164>>
+    <associate|auto-185|<tuple|R.4.0.2|164>>
+    <associate|auto-186|<tuple|R.4.0.3|165>>
+    <associate|auto-187|<tuple|R.4.0.4|165>>
+    <associate|auto-188|<tuple|R.4.0.5|165>>
+    <associate|auto-189|<tuple|R.4.0.6|166>>
+    <associate|auto-19|<tuple|4.3|11>>
+    <associate|auto-190|<tuple|R.4.0.7|166>>
+    <associate|auto-191|<tuple|R.5|167>>
+    <associate|auto-192|<tuple|R.6|168>>
+    <associate|auto-193|<tuple|R.7|169>>
+    <associate|auto-194|<tuple|R.8|169>>
+    <associate|auto-195|<tuple|R.9|170>>
+    <associate|auto-196|<tuple|R.9|172>>
+    <associate|auto-2|<tuple|1|4>>
+    <associate|auto-20|<tuple|4.4|12>>
+    <associate|auto-21|<tuple|5|12>>
+    <associate|auto-22|<tuple|5.1|12>>
+    <associate|auto-23|<tuple|5.2|12>>
+    <associate|auto-24|<tuple|5.3|14>>
+    <associate|auto-25|<tuple|5.4|15>>
+    <associate|auto-26|<tuple|6|16>>
+    <associate|auto-27|<tuple|6.1|16>>
+    <associate|auto-28|<tuple|6.2|18>>
+    <associate|auto-29|<tuple|7|20>>
+    <associate|auto-3|<tuple|2|5>>
+    <associate|auto-30|<tuple|7.1|20>>
+    <associate|auto-31|<tuple|7.2|21>>
+    <associate|auto-32|<tuple|8|23>>
+    <associate|auto-33|<tuple|8.1|23>>
+    <associate|auto-34|<tuple|8.2|25>>
+    <associate|auto-35|<tuple|8.3|26>>
+    <associate|auto-36|<tuple|8.4|28>>
+    <associate|auto-37|<tuple|9|29>>
+    <associate|auto-38|<tuple|10|31>>
+    <associate|auto-39|<tuple|10.1|31>>
+    <associate|auto-4|<tuple|2.1|5>>
+    <associate|auto-40|<tuple|10.2|34>>
+    <associate|auto-41|<tuple|11|37>>
+    <associate|auto-42|<tuple|11.1|38>>
+    <associate|auto-43|<tuple|11.2|38>>
+    <associate|auto-44|<tuple|11.3|39>>
+    <associate|auto-45|<tuple|12|39>>
+    <associate|auto-46|<tuple|1|40>>
+    <associate|auto-47|<tuple|2|40>>
+    <associate|auto-48|<tuple|3|40>>
+    <associate|auto-49|<tuple|4|40>>
+    <associate|auto-5|<tuple|1|5>>
+    <associate|auto-50|<tuple|5|41>>
+    <associate|auto-51|<tuple|12.1|42>>
+    <associate|auto-52|<tuple|12.1.1|42>>
+    <associate|auto-53|<tuple|12.1.2|42>>
+    <associate|auto-54|<tuple|13|43>>
+    <associate|auto-55|<tuple|13.1|43>>
+    <associate|auto-56|<tuple|13.2|44>>
+    <associate|auto-57|<tuple|13.3|45>>
+    <associate|auto-58|<tuple|14|45>>
+    <associate|auto-59|<tuple|14.1|45>>
+    <associate|auto-6|<tuple|2|5>>
+    <associate|auto-60|<tuple|14.2|46>>
+    <associate|auto-61|<tuple|14.3|48>>
+    <associate|auto-62|<tuple|14.4|49>>
+    <associate|auto-63|<tuple|14.5|51>>
+    <associate|auto-64|<tuple|14.6|54>>
+    <associate|auto-65|<tuple|15|54>>
+    <associate|auto-66|<tuple|15.1|54>>
+    <associate|auto-67|<tuple|15.2|56>>
+    <associate|auto-68|<tuple|15.3|57>>
+    <associate|auto-69|<tuple|16|57>>
+    <associate|auto-7|<tuple|3|5>>
+    <associate|auto-70|<tuple|16.1|58>>
+    <associate|auto-71|<tuple|16.2|58>>
+    <associate|auto-72|<tuple|16.3|59>>
+    <associate|auto-73|<tuple|16.4|61>>
+    <associate|auto-74|<tuple|17|64>>
+    <associate|auto-75|<tuple|17.1|64>>
+    <associate|auto-76|<tuple|17.2|65>>
+    <associate|auto-77|<tuple|17.3|65>>
+    <associate|auto-78|<tuple|18|67>>
+    <associate|auto-79|<tuple|18.1|67>>
+    <associate|auto-8|<tuple|2.2|6>>
+    <associate|auto-80|<tuple|18.1.0.1|67>>
+    <associate|auto-81|<tuple|18.2|68>>
+    <associate|auto-82|<tuple|18.3|72>>
+    <associate|auto-83|<tuple|18.4|74>>
+    <associate|auto-84|<tuple|19|77>>
+    <associate|auto-85|<tuple|19.0.0.1|77>>
+    <associate|auto-86|<tuple|19.0.0.2|77>>
+    <associate|auto-87|<tuple|A|78>>
+    <associate|auto-88|<tuple|A.0.0.3|78>>
+    <associate|auto-89|<tuple|B|79>>
+    <associate|auto-9|<tuple|2.3|6>>
+    <associate|auto-90|<tuple|C|81>>
+    <associate|auto-91|<tuple|C.1|81>>
+    <associate|auto-92|<tuple|C.2|82>>
+    <associate|auto-93|<tuple|C.2.0.1|82>>
+    <associate|auto-94|<tuple|D|83>>
+    <associate|auto-95|<tuple|D.1|83>>
+    <associate|auto-96|<tuple|D.2|83>>
+    <associate|auto-97|<tuple|D.2.0.1|83>>
+    <associate|auto-98|<tuple|D.3|84>>
+    <associate|auto-99|<tuple|D.4|85>>
+    <associate|bib-BD|<tuple|BD98|172>>
+    <associate|bib-BG|<tuple|BG23|172>>
+    <associate|bib-BKM|<tuple|BKM17|172>>
+    <associate|bib-BMSVmass|<tuple|BMS+26|172>>
+    <associate|bib-BPclt|<tuple|BP22|172>>
+    <associate|bib-BPmass|<tuple|BP23|172>>
+    <associate|bib-BetzSpohn|<tuple|BS05|172>>
+    <associate|bib-Bogachev|<tuple|Bog98|172>>
+    <associate|bib-BraidesTruskinovsky|<tuple|BT08|172>>
+    <associate|bib-BrooksSeiringerI|<tuple|BS23|172>>
+    <associate|bib-BrooksSeiringerII|<tuple|BS24|172>>
+    <associate|bib-BrooksSharp|<tuple|Bro26|172>>
+    <associate|bib-DV|<tuple|DV83|172>>
+    <associate|bib-DalMaso|<tuple|DM93|172>>
+    <associate|bib-DybalskiSpohn|<tuple|DS20|172>>
+    <associate|bib-Feynman|<tuple|Fey55|172>>
+    <associate|bib-Follmer|<tuple|Föl85|172>>
+    <associate|bib-FrankSeiringer|<tuple|FS21|173>>
+    <associate|bib-Gordin|<tuple|Gor69|173>>
+    <associate|bib-GubinelliPaths|<tuple|Gub06|173>>
+    <associate|bib-HMS|<tuple|HMS11|173>>
+    <associate|bib-KV|<tuple|KV86|173>>
+    <associate|bib-Lehec|<tuple|Leh13|173>>
+    <associate|bib-Lieb|<tuple|Lie77|173>>
+    <associate|bib-LiebSeiringerMass|<tuple|LS20|173>>
+    <associate|bib-LiebThomas|<tuple|LT97|173>>
+    <associate|bib-Lions|<tuple|Lio84|173>>
+    <associate|bib-MMS|<tuple|MMS23|173>>
+    <associate|bib-MVfixed|<tuple|MV20a|173>>
+    <associate|bib-MVstrong|<tuple|MV20b|173>>
+    <associate|bib-Mosco|<tuple|Mos69|173>>
+    <associate|bib-PolzerRenewal|<tuple|Pol22|173>>
+    <associate|bib-SellkeMass|<tuple|Sel24|173>>
+    <associate|bib-Spohn|<tuple|Spo87|173>>
+    <associate|cor:DLR|<tuple|8.5|26>>
+    <associate|cor:actual-global-average|<tuple|I.16|134>>
+    <associate|cor:actual-mean-field-phase|<tuple|I.9|126>>
+    <associate|cor:averaged-strong-path|<tuple|O.2|158>>
+    <associate|cor:centre-mgf-lower|<tuple|J.4|141>>
+    <associate|cor:escape-stable-cloud|<tuple|H.11|113>>
+    <associate|cor:field-centre-entropy-Gamma|<tuple|J.10|145>>
+    <associate|cor:joint-Fourier-mass|<tuple|F.5|102>>
+    <associate|cor:local-transfer-L2|<tuple|H.5|110>>
+    <associate|cor:past-centre-Brownian|<tuple|J.9|145>>
+    <associate|cor:response-coefficient-sharp|<tuple|D.6|86>>
+    <associate|cor:score-deficit|<tuple|D.4|85>>
+    <associate|cor:strong-rate|<tuple|13.3|45>>
+    <associate|cor:unique-maximizer|<tuple|7.4|22>>
+    <associate|eq:BD-pair-confinement|<tuple|17.3|66>>
+    <associate|eq:Coulomb-Sobolev|<tuple|10.1|31>>
+    <associate|eq:Coulomb-response-coefficient|<tuple|16.14|62>>
+    <associate|eq:FK-stability|<tuple|N.1|156>>
+    <associate|eq:Fourier-dispersion|<tuple|F.7|100>>
+    <associate|eq:Fourier-global-parabolic|<tuple|F.9|100>>
+    <associate|eq:Fourier-mass-curvature|<tuple|F.10|100>>
+    <associate|eq:Fourier-partition|<tuple|F.5|100>>
+    <associate|eq:Fourier-pressure-sandwich|<tuple|F.8|100>>
+    <associate|eq:Fourier-resistance-transform|<tuple|F.6|100>>
+    <associate|eq:Gamma-localization|<tuple|A.3|78>>
+    <associate|eq:Gaussian-domination|<tuple|9.1|29>>
+    <associate|eq:Gaussian-edge-intensity|<tuple|17.1|64>>
+    <associate|eq:Hamiltonian-correspondence-input|<tuple|F.14|102>>
+    <associate|eq:K-bound|<tuple|12.4|39>>
+    <associate|eq:K-definition|<tuple|12.3|39>>
+    <associate|eq:K-radius|<tuple|12.17|42>>
+    <associate|eq:Kac-corrector|<tuple|11.4|38>>
+    <associate|eq:Kac-stationary|<tuple|11.3|38>>
+    <associate|eq:L2-contraction|<tuple|12.9|40>>
+    <associate|eq:P-L2|<tuple|12.11|41>>
+    <associate|eq:Pekar-dichotomy-bound|<tuple|10.5|32>>
+    <associate|eq:Pekar-difference-density|<tuple|16.1|58>>
+    <associate|eq:Pekar-force-variance|<tuple|H.5|108>>
+    <associate|eq:Pekar-occupation-consistency|<tuple|I.24|125>>
+    <associate|eq:Pekar-operator|<tuple|K.6|148>>
+    <associate|eq:Pekar-stability|<tuple|14.1|45>>
+    <associate|eq:Poisson-flow-cost|<tuple|E.13|90>>
+    <associate|eq:Poisson-lower-intensity|<tuple|E.10|89>>
+    <associate|eq:actual-contrast-process|<tuple|18.2|67>>
+    <associate|eq:actual-corrector-bracket|<tuple|H.8|109>>
+    <associate|eq:actual-field-finite-time|<tuple|18.8|70>>
+    <associate|eq:actual-field-test-norm|<tuple|18.7|69>>
+    <associate|eq:actual-local-phase-energy|<tuple|I.29|126>>
+    <associate|eq:actual-local-phase-position|<tuple|I.28|126>>
+    <associate|eq:actual-mass-response|<tuple|16.5|59>>
+    <associate|eq:actual-two-sided-field-L2|<tuple|I.22|124>>
+    <associate|eq:adapted-first-variation|<tuple|8.4|25>>
+    <associate|eq:adaptive-cost-functional|<tuple|G.11|105>>
+    <associate|eq:adaptive-cost-resolvent|<tuple|G.12|105>>
+    <associate|eq:adaptive-current-cost|<tuple|G.5|103>>
+    <associate|eq:adaptive-edge-current|<tuple|G.10|104>>
+    <associate|eq:adaptive-mass-coefficient|<tuple|G.3|103>>
+    <associate|eq:adaptive-mass-lower|<tuple|G.2|103>>
+    <associate|eq:adaptive-mgf-upper|<tuple|G.4|103>>
+    <associate|eq:all-Pekar-maximizers|<tuple|10.8|34>>
+    <associate|eq:all-alpha-inverse-moments|<tuple|8.2|24>>
+    <associate|eq:all-alpha-positive-moments|<tuple|8.3|24>>
+    <associate|eq:almost-deficits|<tuple|A.2|78>>
+    <associate|eq:anchored-centre-average|<tuple|I.41|132>>
+    <associate|eq:approximate-Pekar-invariance|<tuple|14.11|53>>
+    <associate|eq:augmented-reflection-square|<tuple|18.6|69>>
+    <associate|eq:auxiliary-deficit-tail|<tuple|17.4|66>>
+    <associate|eq:auxiliary-field-SDE|<tuple|I.1|117>>
+    <associate|eq:auxiliary-field-conditional-mean|<tuple|I.3|118>>
+    <associate|eq:auxiliary-field-integration|<tuple|I.2|118>>
+    <associate|eq:auxiliary-multiplier|<tuple|G.9|104>>
+    <associate|eq:average-Gaussian-exception|<tuple|I.44|133>>
+    <associate|eq:average-Pekar-potential|<tuple|K.5|148>>
+    <associate|eq:averaged-centre-ODE|<tuple|J.2|137>>
+    <associate|eq:averaged-centre-Poisson|<tuple|J.5|138>>
+    <associate|eq:averaged-centre-definition|<tuple|J.1|137>>
+    <associate|eq:averaged-residual-SDE|<tuple|J.3|137>>
+    <associate|eq:bd|<tuple|4.4|10>>
+    <associate|eq:block-identity|<tuple|13.5|43>>
+    <associate|eq:bootstrap-constants|<tuple|6.7|17>>
+    <associate|eq:boundary-stability|<tuple|7.1|20>>
+    <associate|eq:boundary-stability-rate|<tuple|7.2|21>>
+    <associate|eq:boundary-sup|<tuple|L.3|152>>
+    <associate|eq:bracket-limit|<tuple|B.2|79>>
+    <associate|eq:bridge-Coulomb|<tuple|16.3|58>>
+    <associate|eq:broad-anchor-coarse-cost|<tuple|18.16|74>>
+    <associate|eq:broad-anchor-derivatives|<tuple|18.5|68>>
+    <associate|eq:broad-anchor-exterior-moments|<tuple|18.18|75>>
+    <associate|eq:broad-anchor-global-cost|<tuple|18.15|74>>
+    <associate|eq:broad-anchor-parameters|<tuple|18.14|74>>
+    <associate|eq:broad-anchor-recovery|<tuple|18.20|76>>
+    <associate|eq:broad-anchor-sharp-cost|<tuple|18.17|74>>
+    <associate|eq:broad-anchor-test|<tuple|18.4|68>>
+    <associate|eq:bulk-average-link|<tuple|5.13|15>>
+    <associate|eq:centre-CM-action|<tuple|J.16|141>>
+    <associate|eq:centre-equations|<tuple|H.1|107>>
+    <associate|eq:centre-mgf-lower|<tuple|J.17|141>>
+    <associate|eq:centre-transfer-error|<tuple|H.10|110>>
+    <associate|eq:centre-transfer-hypotheses|<tuple|H.11|110>>
+    <associate|eq:centre-translation-recovery|<tuple|J.15|141>>
+    <associate|eq:centre-velocity-error|<tuple|H.3|107>>
+    <associate|eq:cloud-cross-energy|<tuple|11.8|38>>
+    <associate|eq:cloud-deficit|<tuple|13.1|43>>
+    <associate|eq:cloud-deficit-inf|<tuple|13.2|43>>
+    <associate|eq:cloud-energy-tails|<tuple|H.16|113>>
+    <associate|eq:cloud-modulus-tail|<tuple|H.17|113>>
+    <associate|eq:cloud-oscillation|<tuple|6.4|17>>
+    <associate|eq:cloud-prefix-density|<tuple|6.8|18>>
+    <associate|eq:cloud-residence|<tuple|H.14|112>>
+    <associate|eq:cloud-self-energy|<tuple|11.7|38>>
+    <associate|eq:cloud-shape|<tuple|14.2|45>>
+    <associate|eq:cloud-splitting|<tuple|11.9|38>>
+    <associate|eq:cloud-sup-estimates|<tuple|L.1|152>>
+    <associate|eq:cloud-value-Lipschitz|<tuple|6.5|17>>
+    <associate|eq:coarse-cloud-confinement|<tuple|18.12|73>>
+    <associate|eq:coarse-contrast-gap|<tuple|18.13|73>>
+    <associate|eq:concatenation-bound|<tuple|5.12|15>>
+    <associate|eq:conditional-FK-kernel|<tuple|14.6|49>>
+    <associate|eq:conditional-Pekar-entropy|<tuple|H.7|109>>
+    <associate|eq:conditional-cloud-bound|<tuple|M.5|155>>
+    <associate|eq:conditional-density-Lq|<tuple|8.1|23>>
+    <associate|eq:conditional-entropy-input|<tuple|11.2|38>>
+    <associate|eq:conditional-global-recovery-cost|<tuple|I.51|136>>
+    <associate|eq:conditional-rate|<tuple|13.8|45>>
+    <associate|eq:conditional-unit-cost|<tuple|6.6|17>>
+    <associate|eq:conditional-window-Pinsker|<tuple|14.9|52>>
+    <associate|eq:contact-uniformity-completed|<tuple|Q.2|159>>
+    <associate|eq:controlled-energy|<tuple|4.6|10>>
+    <associate|eq:controlled-moments|<tuple|M.9|156>>
+    <associate|eq:corrected-increment-reflection|<tuple|18.9|70>>
+    <associate|eq:corrector|<tuple|4.3|10>>
+    <associate|eq:cutoff-conditional|<tuple|6.3|16>>
+    <associate|eq:density-L1-to-contact|<tuple|16.16|63>>
+    <associate|eq:difference-density-bounds|<tuple|16.2|58>>
+    <associate|eq:diffusive-limit|<tuple|B.1|79>>
+    <associate|eq:diffusive-pressure|<tuple|C.3|81>>
+    <associate|eq:diffusivity-variance|<tuple|15.7|56>>
+    <associate|eq:displacement|<tuple|12.19|42>>
+    <associate|eq:displacement-entropy-cost|<tuple|C.1|81>>
+    <associate|eq:duhamel|<tuple|12.13|41>>
+    <associate|eq:edge-control-variational|<tuple|E.6|88>>
+    <associate|eq:edge-entropy-duality|<tuple|E.9|88>>
+    <associate|eq:edge-flow-variational|<tuple|E.7|88>>
+    <associate|eq:edge-resistance|<tuple|E.3|87>>
+    <associate|eq:energy-time-tail|<tuple|5.10|14>>
+    <associate|eq:entropy-rate|<tuple|5.3|12>>
+    <associate|eq:exact-centre-velocity|<tuple|H.2|107>>
+    <associate|eq:exceptional-cloud-log-radius|<tuple|14.5|48>>
+    <associate|eq:excess-functional|<tuple|A.1|78>>
+    <associate|eq:explicit-recovery-energy-density|<tuple|I.46|134>>
+    <associate|eq:extension-Euler|<tuple|I.32|128>>
+    <associate|eq:extension-projection|<tuple|I.33|128>>
+    <associate|eq:extension-recovery-hypotheses|<tuple|I.35|129>>
+    <associate|eq:extension-split|<tuple|I.34|128>>
+    <associate|eq:field-Dirichlet-principle|<tuple|I.6|118>>
+    <associate|eq:field-centre-L2-law|<tuple|J.24|144>>
+    <associate|eq:field-centre-entropy-Gamma|<tuple|J.26|145>>
+    <associate|eq:field-centre-fdd|<tuple|J.23|144>>
+    <associate|eq:field-centre-process|<tuple|J.18|142>>
+    <associate|eq:field-centre-translation|<tuple|J.20|142>>
+    <associate|eq:field-centre-variance-sandwich|<tuple|J.19|142>>
+    <associate|eq:field-cutoff-cost|<tuple|I.11|120>>
+    <associate|eq:field-cutoff-derivatives|<tuple|I.10|120>>
+    <associate|eq:field-gluing-bound|<tuple|I.13|121>>
+    <associate|eq:field-ground-state-generator|<tuple|I.7|118>>
+    <associate|eq:field-test-energy|<tuple|I.4|118>>
+    <associate|eq:field-test-finite-time|<tuple|I.5|118>>
+    <associate|eq:field-weighted-energy|<tuple|I.16|122>>
+    <associate|eq:filtered-deterministic-displacement|<tuple|J.14|141>>
+    <associate|eq:finite-Fourier-sandwich|<tuple|F.11|101>>
+    <associate|eq:finite-Gaussian-mgf|<tuple|E.4|87>>
+    <associate|eq:finite-drift|<tuple|8.5|25>>
+    <associate|eq:finite-field-exponential-tail|<tuple|I.14|122>>
+    <associate|eq:finite-field-static-Pekar|<tuple|I.17|122>>
+    <associate|eq:finite-field-static-energy|<tuple|I.15|122>>
+    <associate|eq:finite-time-mass-criterion|<tuple|H.23|116>>
+    <associate|eq:finite-upper|<tuple|4.5|10>>
+    <associate|eq:finite-window-diffusivity|<tuple|D.1|83>>
+    <associate|eq:fixed-contact-convergence|<tuple|16.18|63>>
+    <associate|eq:fixed-shape-probability-target|<tuple|I.50|136>>
+    <associate|eq:fixed-shape-recovery|<tuple|I.49|135>>
+    <associate|eq:flow-criterion|<tuple|E.30|97>>
+    <associate|eq:flow-mgf-upper|<tuple|E.8|88>>
+    <associate|eq:force-Poisson|<tuple|H.4|108>>
+    <associate|eq:forward-density|<tuple|E.17|91>>
+    <associate|eq:free-bounds|<tuple|5.2|12>>
+    <associate|eq:free-variance-uniform|<tuple|F.1|98>>
+    <associate|eq:freezing-error|<tuple|11.10|39>>
+    <associate|eq:frozen-Gibbs|<tuple|13.3|43>>
+    <associate|eq:frozen-Pekar-drift-identity|<tuple|H.9|109>>
+    <associate|eq:frozen-cloud|<tuple|11.6|38>>
+    <associate|eq:full-bounded-deficit-tail|<tuple|17.5|66>>
+    <associate|eq:full-past-Brownian-component|<tuple|15.3|55>>
+    <associate|eq:gap-hit-probability|<tuple|E.24|95>>
+    <associate|eq:gap-multiplicity-bound|<tuple|E.25|95>>
+    <associate|eq:global-average-UI-target|<tuple|I.48|135>>
+    <associate|eq:global-average-derivatives|<tuple|I.42|132>>
+    <associate|eq:global-average-local-estimates|<tuple|I.45|133>>
+    <associate|eq:global-average-moments|<tuple|I.43|132>>
+    <associate|eq:global-recovery-in-probability|<tuple|I.47|134>>
+    <associate|eq:good-shape-relative-tail|<tuple|I.52|136>>
+    <associate|eq:green-kubo|<tuple|15.8|56>>
+    <associate|eq:higher-corrector-functional|<tuple|I.31|128>>
+    <associate|eq:hk|<tuple|5.8|14>>
+    <associate|eq:ibp|<tuple|8.6|26>>
+    <associate|eq:increment-boundary-reward|<tuple|L.2|152>>
+    <associate|eq:increment-density-bound|<tuple|16.4|58>>
+    <associate|eq:increment-prediction|<tuple|15.1|54>>
+    <associate|eq:infinite-drift|<tuple|8.7|28>>
+    <associate|eq:initial-cloud-forgetting|<tuple|6.11|19>>
+    <associate|eq:initial-cloud-law|<tuple|6.2|16>>
+    <associate|eq:initial-cloud-reward|<tuple|6.1|16>>
+    <associate|eq:inverse-moments|<tuple|M.8|155>>
+    <associate|eq:iterated-contact-limit|<tuple|D.10|85>>
+    <associate|eq:joint-past-frozen-reference|<tuple|14.8|52>>
+    <associate|eq:kernel-entropy-continuity|<tuple|6.10|18>>
+    <associate|eq:kernel-minorization|<tuple|6.9|18>>
+    <associate|eq:khas|<tuple|12.6|40>>
+    <associate|eq:lambda-radius|<tuple|12.16|42>>
+    <associate|eq:layer-recovery-targets|<tuple|I.37|130>>
+    <associate|eq:linear-mass-lower|<tuple|E.11|89>>
+    <associate|eq:linear-mgf-upper|<tuple|E.12|89>>
+    <associate|eq:local-contact-mass-upper|<tuple|16.20|64>>
+    <associate|eq:local-drift|<tuple|M.1|154>>
+    <associate|eq:localized-density|<tuple|16.9|61>>
+    <associate|eq:localized-density-Holder|<tuple|16.10|61>>
+    <associate|eq:longer-cloud-residence|<tuple|H.19|114>>
+    <associate|eq:main-current-estimates|<tuple|G.6|104>>
+    <associate|eq:main-exceptional-energy-bounds|<tuple|18.21|76>>
+    <associate|eq:main-residual-spectrum|<tuple|G.8|104>>
+    <associate|eq:main-resistance-cost|<tuple|G.7|104>>
+    <associate|eq:many-chain-cost|<tuple|E.20|94>>
+    <associate|eq:many-chain-failure|<tuple|E.23|95>>
+    <associate|eq:many-chain-gap-tail|<tuple|E.22|95>>
+    <associate|eq:many-chain-geometry|<tuple|E.21|94>>
+    <associate|eq:martingale-corrector|<tuple|15.4|55>>
+    <associate|eq:martingale-diffusivity|<tuple|15.5|55>>
+    <associate|eq:martingale-interpolation-error|<tuple|B.3|80>>
+    <associate|eq:mass-Gamma|<tuple|C.2|81>>
+    <associate|eq:mass-divergence|<tuple|D.2|83>>
+    <associate|eq:mass-entropy-iterated-Gamma|<tuple|I.30|128>>
+    <associate|eq:mass-exponential-upper|<tuple|16.6|59>>
+    <associate|eq:mass-scaled-mgf|<tuple|E.1|87>>
+    <associate|eq:mass-scaled-mgf-limit|<tuple|E.2|87>>
+    <associate|eq:mass-window-bound|<tuple|D.3|83>>
+    <associate|eq:master|<tuple|13.6|43>>
+    <associate|eq:matched-cloud-contraction|<tuple|6.12|19>>
+    <associate|eq:mean-K|<tuple|12.21|42>>
+    <associate|eq:mean-contrast-uniform-bounds|<tuple|18.3|67>>
+    <associate|eq:mean-radius|<tuple|12.20|42>>
+    <associate|eq:memory-lag-Coulomb-limit|<tuple|I.27|126>>
+    <associate|eq:memory-time-centre|<tuple|H.21|115>>
+    <associate|eq:microscopic-survival|<tuple|H.12|112>>
+    <associate|eq:midpoint-density|<tuple|16.12|62>>
+    <associate|eq:midpoint-reward-modulus|<tuple|16.13|62>>
+    <associate|eq:missing-score-efficiency|<tuple|Q.3|159>>
+    <associate|eq:moving-profile-deficit|<tuple|J.6|138>>
+    <associate|eq:negative-increment-correlation|<tuple|9.3|29>>
+    <associate|eq:negative-resistance-entropy|<tuple|F.12|101>>
+    <associate|eq:no-log-rate|<tuple|14.4|48>>
+    <associate|eq:one-chain-energy|<tuple|E.16|91>>
+    <associate|eq:one-edge-resistance-drop|<tuple|F.2|99>>
+    <associate|eq:optimal-field-centre|<tuple|I.8|119>>
+    <associate|eq:optimized-layer-capacity|<tuple|I.36|130>>
+    <associate|eq:original-Poisson-intensity|<tuple|G.1|103>>
+    <associate|eq:overview-mass-bounds|<tuple|2.1|5>>
+    <associate|eq:parallel-chain-energy|<tuple|E.19|93>>
+    <associate|eq:partition-almost-multiplicative|<tuple|7.5|21>>
+    <associate|eq:past-centre-L0-law|<tuple|J.25|145>>
+    <associate|eq:past-future-centre-alignment|<tuple|I.21|124>>
+    <associate|eq:path-convergence|<tuple|14.12|54>>
+    <associate|eq:path-deficit|<tuple|13.4|43>>
+    <associate|eq:path-identification-error-ledger|<tuple|14.10|53>>
+    <associate|eq:pekar-generator|<tuple|10.6|34>>
+    <associate|eq:polarization-translation-metric|<tuple|18.1|67>>
+    <associate|eq:positive-Duhamel-identity|<tuple|12.12|41>>
+    <associate|eq:positive-diffusivity|<tuple|15.6|55>>
+    <associate|eq:pressure-derivative|<tuple|K.9|149>>
+    <associate|eq:pressure-path-convergence|<tuple|K.11|150>>
+    <associate|eq:profile-rigidity|<tuple|10.7|34>>
+    <associate|eq:quadratic-finite-resistance|<tuple|E.18|92>>
+    <associate|eq:quadratic-mass-lower|<tuple|E.14|91>>
+    <associate|eq:quadratic-mgf-upper|<tuple|E.15|91>>
+    <associate|eq:quant-lower|<tuple|13.7|44>>
+    <associate|eq:quantitative-cloud-alignment|<tuple|18.10|72>>
+    <associate|eq:quartic-block-current|<tuple|E.29|96>>
+    <associate|eq:quartic-order-lower|<tuple|E.26|96>>
+    <associate|eq:quartic-order-mgf|<tuple|E.28|96>>
+    <associate|eq:quartic-order-sandwich|<tuple|E.27|96>>
+    <associate|eq:quartic-upper|<tuple|16.15|63>>
+    <associate|eq:radial-decay-for-Wronskian|<tuple|10.11|36>>
+    <associate|eq:radial-order-propagation|<tuple|10.10|36>>
+    <associate|eq:radial-rigidity-system|<tuple|10.9|35>>
+    <associate|eq:rare-displacement|<tuple|H.22|115>>
+    <associate|eq:reflection-positive|<tuple|9.2|29>>
+    <associate|eq:replacement|<tuple|K.4|148>>
+    <associate|eq:resistance-tilt-sandwich|<tuple|F.3|99>>
+    <associate|eq:restarted-cloud-residence|<tuple|H.18|114>>
+    <associate|eq:scaled-actual-contact|<tuple|Q.1|159>>
+    <associate|eq:scaled-contact-bound|<tuple|16.17|63>>
+    <associate|eq:scaling-free|<tuple|1.5|4>>
+    <associate|eq:score-deficit|<tuple|D.8|85>>
+    <associate|eq:score-information|<tuple|16.7|60>>
+    <associate|eq:score-variance|<tuple|16.8|60>>
+    <associate|eq:second-corrector|<tuple|M.2|154>>
+    <associate|eq:second-corrector-small|<tuple|K.2|147>>
+    <associate|eq:semigroup-bound|<tuple|12.2|39>>
+    <associate|eq:separate-energies|<tuple|14.3|45>>
+    <associate|eq:sharp-field-hypotheses|<tuple|I.12|120>>
+    <associate|eq:sharp-field-local-cost|<tuple|I.9|119>>
+    <associate|eq:sharp-probabilistic-mass|<tuple|18.19|76>>
+    <associate|eq:shifted-mean-contrast-bound|<tuple|J.21|143>>
+    <associate|eq:short-energy|<tuple|11.5|38>>
+    <associate|eq:slow-averaged-centre|<tuple|J.4|137>>
+    <associate|eq:slow-translation-cost|<tuple|J.10|140>>
+    <associate|eq:small-alpha|<tuple|M.6|155>>
+    <associate|eq:smoothed-cloud-contact|<tuple|D.11|86>>
+    <associate|eq:smoothed-contact-limit|<tuple|D.9|85>>
+    <associate|eq:smoothed-field-phase|<tuple|I.18|123>>
+    <associate|eq:smoothed-field-phase-estimates|<tuple|I.19|123>>
+    <associate|eq:smoothed-noise-tail|<tuple|I.20|123>>
+    <associate|eq:stationary-Gaussian-mgf|<tuple|E.5|88>>
+    <associate|eq:stationary-bd|<tuple|5.11|14>>
+    <associate|eq:stationary-conditional-proof|<tuple|5.4|12>>
+    <associate|eq:stationary-drift-energy|<tuple|5.5|12>>
+    <associate|eq:stopped-centre-maximal|<tuple|H.20|115>>
+    <associate|eq:stopped-mass-hypotheses|<tuple|H.24|116>>
+    <associate|eq:strong-drift-L2|<tuple|H.6|109>>
+    <associate|eq:surface-density-uniform-integrability|<tuple|7.7|23>>
+    <associate|eq:surface-entropy|<tuple|7.4|21>>
+    <associate|eq:surface-entropy-ledger|<tuple|7.6|22>>
+    <associate|eq:surface-free-energy|<tuple|7.3|21>>
+    <associate|eq:tilted-displacement-mean|<tuple|C.4|81>>
+    <associate|eq:tilted-edge-law|<tuple|17.2|65>>
+    <associate|eq:tilted-resistance-means|<tuple|F.4|99>>
+    <associate|eq:toy-Gamma-limit|<tuple|I.39|130>>
+    <associate|eq:toy-exact-diffusivity|<tuple|I.38|130>>
+    <associate|eq:toy-leading-coefficient|<tuple|I.40|130>>
+    <associate|eq:transfer|<tuple|K.7|149>>
+    <associate|eq:transfer-L2|<tuple|K.10|149>>
+    <associate|eq:translated-profile-separation|<tuple|I.26|125>>
+    <associate|eq:translation-Newton-remainder|<tuple|J.12|140>>
+    <associate|eq:translation-entropy-exact|<tuple|J.11|140>>
+    <associate|eq:translation-entropy-rigidity|<tuple|J.22|143>>
+    <associate|eq:trial-average-fourth-moment|<tuple|J.9|139>>
+    <associate|eq:trial-centre-process|<tuple|J.8|138>>
+    <associate|eq:trial-curvature|<tuple|D.4|84>>
+    <associate|eq:trial-mass-formula|<tuple|D.5|84>>
+    <associate|eq:trial-mesoscopic-window|<tuple|J.7|138>>
+    <associate|eq:trial-quartic|<tuple|D.6|84>>
+    <associate|eq:trial-velocity-entropy|<tuple|D.7|84>>
+    <associate|eq:two-corrector-time-tail|<tuple|K.3|147>>
+    <associate|eq:two-corrector-ui|<tuple|K.1|147>>
+    <associate|eq:two-estimators-occupation|<tuple|I.25|125>>
+    <associate|eq:two-sided-bridge-exponential|<tuple|16.11|61>>
+    <associate|eq:two-sided-cloud-energy-limit|<tuple|I.23|124>>
+    <associate|eq:two-sided-shape-rate|<tuple|18.11|72>>
+    <associate|eq:typical-past-escape|<tuple|H.13|112>>
+    <associate|eq:ui|<tuple|5.9|14>>
+    <associate|eq:uniform-conditional-forgetting|<tuple|15.2|55>>
+    <associate|eq:uniform-joint-Fourier-mass|<tuple|F.13|102>>
+    <associate|eq:uniform-pressure|<tuple|K.8|149>>
+    <associate|eq:unit-energy-mgf|<tuple|H.15|113>>
+    <associate|eq:unsmoothed-meso-contact|<tuple|J.13|140>>
+    <associate|eq:upper-mass-finite-epsilon|<tuple|16.19|64>>
+    <associate|eq:vanishing-identification-deficits|<tuple|14.7|51>>
+    <associate|eq:variance-limit-rate|<tuple|15.9|56>>
+    <associate|eq:volterra|<tuple|M.4|154>>
+    <associate|eq:weak-L3|<tuple|12.10|40>>
+    <associate|eq:window-entropy-inequality|<tuple|K.12|150>>
+    <associate|lem:BD-pair-confinement|<tuple|17.3|66>>
+    <associate|lem:FK-stability|<tuple|N.1|156>>
+    <associate|lem:Gaussian-domination|<tuple|9.1|29>>
+    <associate|lem:Kac-corrector|<tuple|11.1|38>>
+    <associate|lem:Pekar-difference-density|<tuple|16.1|58>>
+    <associate|lem:Pekar-force-corrector|<tuple|H.2|108>>
+    <associate|lem:Pekar-foundations|<tuple|10.1|31>>
+    <associate|lem:Pekar-kernel-continuity|<tuple|14.7|49>>
+    <associate|lem:Poisson-subcollection|<tuple|E.3|89>>
+    <associate|lem:actual-field-reflection|<tuple|18.2|68>>
+    <associate|lem:all-coupling-moments|<tuple|8.2|24>>
+    <associate|lem:bounded-Pekar-drift|<tuple|H.3|108>>
+    <associate|lem:bridge-density|<tuple|16.2|58>>
+    <associate|lem:broad-anchor-costs|<tuple|18.6|74>>
+    <associate|lem:centre-test|<tuple|14.3|46>>
+    <associate|lem:cloud-centre-velocity|<tuple|H.1|107>>
+    <associate|lem:cloud-concentration|<tuple|14.1|45>>
+    <associate|lem:cloud-energy-exponential|<tuple|H.12|113>>
+    <associate|lem:cloud-identities|<tuple|11.2|38>>
+    <associate|lem:cloud-kernel|<tuple|6.3|18>>
+    <associate|lem:cloud-modulus|<tuple|14.2|46>>
+    <associate|lem:cloud-value-bootstrap|<tuple|6.2|17>>
+    <associate|lem:coarse-cloud-confinement|<tuple|18.5|73>>
+    <associate|lem:conditional-FK-stability|<tuple|14.8|49>>
+    <associate|lem:contact-monotonicity|<tuple|9.3|30>>
+    <associate|lem:corrector|<tuple|4.1|10>>
+    <associate|lem:distributional-field-phase|<tuple|I.7|123>>
+    <associate|lem:entropy-drift|<tuple|4.3|11>>
+    <associate|lem:field-centre-cutoff-cost|<tuple|I.3|120>>
+    <associate|lem:field-centre-translation|<tuple|J.6|142>>
+    <associate|lem:field-centre-variance-saturation|<tuple|J.5|142>>
+    <associate|lem:free-variance-continuity|<tuple|F.1|98>>
+    <associate|lem:freezing|<tuple|11.3|39>>
+    <associate|lem:global-average-domain|<tuple|I.14|132>>
+    <associate|lem:increment-DLR-limit|<tuple|L.2|152>>
+    <associate|lem:interaction-intensity-comparison|<tuple|17.2|65>>
+    <associate|lem:inverse-moments|<tuple|M.2|155>>
+    <associate|lem:joint-edge-representation|<tuple|17.1|65>>
+    <associate|lem:kernel-Lp|<tuple|8.1|23>>
+    <associate|lem:localization-density|<tuple|16.4|61>>
+    <associate|lem:many-chains|<tuple|E.7|94>>
+    <associate|lem:mass-Gaussian-envelope|<tuple|18.1|68>>
+    <associate|lem:no-global-noisy-contrast|<tuple|I.10|127>>
+    <associate|lem:occupation-sup|<tuple|L.1|151>>
+    <associate|lem:one-chain|<tuple|E.6|91>>
+    <associate|lem:one-edge-resistance-drop|<tuple|F.2|99>>
+    <associate|lem:optimal-field-centre|<tuple|I.2|119>>
+    <associate|lem:profile-global-regularity|<tuple|10.3|37>>
+    <associate|lem:radius|<tuple|12.2|42>>
+    <associate|lem:rare-displacement|<tuple|H.15|115>>
+    <associate|lem:reflection-positivity|<tuple|9.2|29>>
+    <associate|lem:replacement|<tuple|K.2|148>>
+    <associate|lem:short-range-entropy|<tuple|5.3|14>>
+    <associate|lem:slow-centres|<tuple|14.4|46>>
+    <associate|lem:translation-entropy-rigidity|<tuple|J.7|143>>
+    <associate|lem:two-discount-alignment|<tuple|18.4|72>>
+    <associate|lem:uniform-prediction|<tuple|15.1|54>>
+    <associate|lem:window-pressure|<tuple|K.3|149>>
+    <associate|prop:Gaussian-increment-mixture|<tuple|E.1|87>>
+    <associate|prop:actual-reflection-field-test|<tuple|18.3|70>>
+    <associate|prop:almost-maximizers|<tuple|A.1|78>>
+    <associate|prop:averaged-bulk|<tuple|5.6|15>>
+    <associate|prop:averaged-centre-dynamics|<tuple|J.1|137>>
+    <associate|prop:bd|<tuple|4.2|10>>
+    <associate|prop:boundary-criterion|<tuple|7.1|20>>
+    <associate|prop:bulk-ibp|<tuple|8.4|26>>
+    <associate|prop:centre-localization|<tuple|14.5|47>>
+    <associate|prop:centre-transfer-criterion|<tuple|H.6|110>>
+    <associate|prop:cloud-forgetting|<tuple|6.4|19>>
+    <associate|prop:cloud-residence|<tuple|H.10|112>>
+    <associate|prop:conditional-Hamiltonian-mass|<tuple|F.6|102>>
+    <associate|prop:direct-cutoff|<tuple|6.1|16>>
+    <associate|prop:energy-ui|<tuple|5.4|14>>
+    <associate|prop:exceptional-region-Gamma|<tuple|I.13|130>>
+    <associate|prop:extension-recovery-criterion|<tuple|I.12|129>>
+    <associate|prop:field-test-gluing|<tuple|I.5|121>>
+    <associate|prop:finite-Coulomb-drift|<tuple|8.3|25>>
+    <associate|prop:finite-field-concentration|<tuple|I.6|121>>
+    <associate|prop:finite-window-diffusivity|<tuple|D.1|83>>
+    <associate|prop:fixed-coupling-escape|<tuple|H.8|111>>
+    <associate|prop:fixed-shape-recovery|<tuple|I.17|135>>
+    <associate|prop:flow-mass-criterion|<tuple|E.9|97>>
+    <associate|prop:global-average-local-limit|<tuple|I.15|133>>
+    <associate|prop:hk|<tuple|5.2|14>>
+    <associate|prop:increment-flow-variational|<tuple|E.2|88>>
+    <associate|prop:infinite-drift|<tuple|8.6|28>>
+    <associate|prop:longer-cloud-residence|<tuple|H.13|114>>
+    <associate|prop:martingale-corrector|<tuple|15.2|55>>
+    <associate|prop:maximizing-set|<tuple|O.1|157>>
+    <associate|prop:microscopic-escape|<tuple|H.9|112>>
+    <associate|prop:moving-profile-competitor|<tuple|J.2|138>>
+    <associate|prop:no-log-rate|<tuple|14.6|48>>
+    <associate|prop:optimal-phase-extension|<tuple|I.11|128>>
+    <associate|prop:pekar-lower|<tuple|13.2|44>>
+    <associate|prop:resistance-tilt-comparison|<tuple|F.3|99>>
+    <associate|prop:reversible-field-test|<tuple|I.1|118>>
+    <associate|prop:sharp-field-criterion|<tuple|I.4|120>>
+    <associate|prop:small-coupling|<tuple|M.1|155>>
+    <associate|prop:smoothed-contact-limit|<tuple|D.5|85>>
+    <associate|prop:stopped-centre-maximal|<tuple|H.14|115>>
+    <associate|prop:stopped-mass-criterion|<tuple|H.16|116>>
+    <associate|prop:strong-drift-identification|<tuple|H.4|109>>
+    <associate|prop:surface-entropy|<tuple|7.3|21>>
+    <associate|prop:trial-mass-curvature|<tuple|D.3|84>>
+    <associate|prop:two-corrector-ui|<tuple|K.1|147>>
+    <associate|prop:two-sided-cloud-alignment|<tuple|I.8|124>>
+    <associate|sec:Gamma|<tuple|A|78>>
+    <associate|sec:Gaussian-positivity|<tuple|9|29>>
+    <associate|sec:block-inputs|<tuple|11|37>>
+    <associate|sec:broad-anchor-closure|<tuple|18.4|74>>
+    <associate|sec:centre-supplement|<tuple|H|106>>
+    <associate|sec:cloud|<tuple|P|158>>
+    <associate|sec:cloud-control|<tuple|6|16>>
+    <associate|sec:current-audit|<tuple|R.1|162>>
+    <associate|sec:direct-actual-field-bound|<tuple|18.2|68>>
+    <associate|sec:editorial|<tuple|R|162>>
+    <associate|sec:effective-mass|<tuple|15|54>>
+    <associate|sec:field-centre-entropy-Gamma|<tuple|J.6|145>>
+    <associate|sec:field-centre-limit|<tuple|J.5|142>>
+    <associate|sec:finite|<tuple|4|10>>
+    <associate|sec:global-averaged-test|<tuple|I.5|131>>
+    <associate|sec:global-field-progress|<tuple|I.2|121>>
+    <associate|sec:higher-order-recovery|<tuple|I.4|128>>
+    <associate|sec:identification|<tuple|14|45>>
+    <associate|sec:infinite|<tuple|8|23>>
+    <associate|sec:mass-confinement|<tuple|17|64>>
+    <associate|sec:mass-escape-route|<tuple|H.2|111>>
+    <associate|sec:mass-increment-mgf|<tuple|E|87>>
+    <associate|sec:mesoscopic-centre|<tuple|J|137>>
+    <associate|sec:model|<tuple|1|4>>
+    <associate|sec:open-problems|<tuple|19|77>>
+    <associate|sec:overview|<tuple|2|5>>
+    <associate|sec:pekar|<tuple|10|31>>
+    <associate|sec:previous-work|<tuple|3|8>>
+    <associate|sec:quadratic-chain|<tuple|E.4|91>>
+    <associate|sec:quartic-chains|<tuple|E.5|93>>
+    <associate|sec:radius|<tuple|12.1|42>>
+    <associate|sec:semigroup|<tuple|12|39>>
+    <associate|sec:sharp-coefficient-program|<tuple|18|67>>
+    <associate|sec:sharp-field-test|<tuple|I.1|117>>
+    <associate|sec:source-comparison|<tuple|R.6|168>>
+    <associate|sec:stationary|<tuple|5|12>>
+    <associate|sec:status|<tuple|R.9|170>>
+    <associate|sec:strong-free-energy|<tuple|13|43>>
+    <associate|sec:strong-mass|<tuple|16|57>>
+    <associate|sec:thermodynamic|<tuple|7|20>>
+    <associate|sec:two-sided-alignment|<tuple|I.3|124>>
+    <associate|sec:window-pressure|<tuple|K.3|148>>
+    <associate|thm:Fourier-mass-identification|<tuple|F.4|100>>
+    <associate|thm:Gamma-localization|<tuple|A.2|78>>
+    <associate|thm:actual-mass-response|<tuple|16.3|59>>
+    <associate|thm:adaptive-mass-lower|<tuple|G.1|103>>
+    <associate|thm:block|<tuple|13.1|43>>
+    <associate|thm:boundary-stability|<tuple|7.2|21>>
+    <associate|thm:diffusive-limit|<tuple|B.1|79>>
+    <associate|thm:field-centre-Brownian|<tuple|J.8|144>>
+    <associate|thm:full-polaron-limit|<tuple|14.10|54>>
+    <associate|thm:increment-DLR-uniqueness|<tuple|L.3|153>>
+    <associate|thm:linear-mass-lower|<tuple|E.4|89>>
+    <associate|thm:mass-Gamma|<tuple|C.1|81>>
+    <associate|thm:mass-divergence|<tuple|D.2|83>>
+    <associate|thm:path-identification|<tuple|14.9|51>>
+    <associate|thm:pressure-path-identification|<tuple|K.4|150>>
+    <associate|thm:profile-rigidity|<tuple|10.2|34>>
+    <associate|thm:quadratic-mass-lower|<tuple|E.5|91>>
+    <associate|thm:quartic-order-lower|<tuple|E.8|96>>
+    <associate|thm:quartic-upper|<tuple|16.5|62>>
+    <associate|thm:semigroup|<tuple|12.1|39>>
+    <associate|thm:sharp-probabilistic-mass|<tuple|18.7|76>>
+    <associate|thm:slow-translation-cost|<tuple|J.3|140>>
+    <associate|thm:stationary|<tuple|5.5|14>>
+    <associate|thm:stationary-entropy|<tuple|5.1|12>>
+    <associate|thm:variance-characterization|<tuple|15.3|56>>
   </collection>
 </references>
 
@@ -17770,31 +17785,31 @@
       BrooksSharp
     </associate>
     <\associate|toc>
-      <with|par-left|<quote|3tab>|Tools and scope
+      <with|par-left|<quote|2tab>|Tools and scope
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-1>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Model,
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Model,
       normalization, and the two limits> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-2><vspace|0.5fn>
+      <no-break><pageref|auto-2><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Overview:
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>Overview:
       main results and proof ideas> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-3><vspace|0.5fn>
+      <no-break><pageref|auto-3><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>The main results
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|3tab>|Infinite volume at fixed coupling
+      <with|par-left|<quote|2tab>|Infinite volume at fixed coupling
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|<quote|3tab>|Strong coupling on fixed windows
+      <with|par-left|<quote|2tab>|Strong coupling on fixed windows
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|<quote|3tab>|Diffusion and mass
+      <with|par-left|<quote|2tab>|Diffusion and mass
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
@@ -17814,10 +17829,10 @@
       of side results <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Previous
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Previous
       work and the role of this approach>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|0.5fn>
+      <no-break><pageref|auto-12><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>Pekar energy, profile, and
       path measures <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17831,10 +17846,10 @@
       already known <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
       corrector and finite-volume variational bounds>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.5fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>A bounded-gradient resolvent
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17852,10 +17867,10 @@
       optimizer <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Free
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Free
       energy and stationary increment laws>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.5fn>
+      <no-break><pageref|auto-21><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|5.1<space|2spc>Existence and elementary
       bounds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17873,9 +17888,9 @@
       and bulk averages <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Finite-horizon
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Finite-horizon
       cloud control and forgetting> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.5fn>
+      <no-break><pageref|auto-26><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|6.1<space|2spc>Initial clouds, conditional
       values, and local control <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17885,10 +17900,10 @@
       their coupling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-28>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>The
       infinite-volume limit and its uniqueness>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29><vspace|0.5fn>
+      <no-break><pageref|auto-29><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|7.1<space|2spc>Boundary stability and
       construction <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17898,10 +17913,10 @@
       of the maximizer <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-31>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Coulomb
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Coulomb
       characterization of the infinite-volume law>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-32><vspace|0.5fn>
+      <no-break><pageref|auto-32><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|8.1<space|2spc>Conditional densities and
       moment bounds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17919,15 +17934,15 @@
       infinite-volume drift <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-36>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>Gaussian
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Gaussian
       domination and reflection positivity>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37><vspace|0.5fn>
+      <no-break><pageref|auto-37><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>The
       Pekar variational problem and its diffusion>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-38><vspace|0.5fn>
+      <no-break><pageref|auto-38><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>Coulomb energy and the
       variational target <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17937,10 +17952,10 @@
       profile <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-40>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>Kac
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Kac
       scaling and stationary cloud identities>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-41><vspace|0.5fn>
+      <no-break><pageref|auto-41><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|11.1<space|2spc>Rescaled corrector bounds
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -17954,28 +17969,28 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-44>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|12<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>A
       spectral-gap-free estimate for a frozen Coulomb cloud>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-45><vspace|0.5fn>
+      <no-break><pageref|auto-45><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|1. A universal Kato estimate
+      <with|par-left|<quote|2tab>|1. A universal Kato estimate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-46>>
 
-      <with|par-left|<quote|3tab>|2. Short-time smoothing
+      <with|par-left|<quote|2tab>|2. Short-time smoothing
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-47>>
 
-      <with|par-left|<quote|3tab>|3. The only global spectral input
+      <with|par-left|<quote|2tab>|3. The only global spectral input
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-48>>
 
-      <with|par-left|<quote|3tab>|4. An elementary bound on potential level
+      <with|par-left|<quote|2tab>|4. An elementary bound on potential level
       sets <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49>>
 
-      <with|par-left|<quote|3tab>|5. Duhamel splitting
+      <with|par-left|<quote|2tab>|5. Duhamel splitting
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50>>
 
@@ -17991,10 +18006,10 @@
       stationary Kac cloud <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-53>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|13<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>The
       block identity and quantitative free-energy limit>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-54><vspace|0.5fn>
+      <no-break><pageref|auto-54><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|13.1<space|2spc>Two explicit nonnegative
       deficits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18008,9 +18023,9 @@
       bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-57>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|14<space|2spc>Strong-coupling
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Strong-coupling
       convergence of path laws> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-58><vspace|0.5fn>
+      <no-break><pageref|auto-58><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|14.1<space|2spc>From the cloud deficit to a
       Pekar-shaped potential <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18036,10 +18051,10 @@
       path-law limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-64>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|15<space|2spc>Long-time
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Long-time
       diffusion and probabilistic effective mass>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65><vspace|0.5fn>
+      <no-break><pageref|auto-65><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|15.1<space|2spc>Uniform prediction bounds
       and a bounded corrector <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18053,9 +18068,9 @@
       strong-coupling target <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-68>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|16<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>The
       sharp mass upper bound> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-69><vspace|0.5fn>
+      <no-break><pageref|auto-69><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|16.1<space|2spc>Pekar increment densities
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18073,10 +18088,10 @@
       and the sharp upper bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-73>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|17<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>The
       confinement input for the sharp lower bound>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-74><vspace|0.5fn>
+      <no-break><pageref|auto-74><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|17.1<space|2spc>An exact positive Gaussian
       expansion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18090,16 +18105,16 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-77>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|18<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>The
       sharp lower coefficient and the mass formula>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-78><vspace|0.5fn>
+      <no-break><pageref|auto-78><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|18.1<space|2spc>Polarization profiles and
       the two-sided cloud <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-79>>
 
-      <with|par-left|<quote|3tab>|The translation metric
+      <with|par-left|<quote|2tab>|The translation metric
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-80>>
 
@@ -18115,37 +18130,37 @@
       conclusion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-83>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|19<space|2spc>Conclusions
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Conclusions
       and open problems> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-84><vspace|0.5fn>
+      <no-break><pageref|auto-84><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The mass conclusion is intrinsic to path
+      <with|par-left|<quote|2tab>|The mass conclusion is intrinsic to path
       space <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-85>>
 
-      <with|par-left|<quote|3tab>|Questions beyond the main theorems
+      <with|par-left|<quote|2tab>|Questions beyond the main theorems
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-86>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       A<space|2spc>Almost maximizers and path-space
       <with|mode|<quote|math>|\<Gamma\>>-convergence>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-87><vspace|0.5fn>
+      <no-break><pageref|auto-87><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Side result: variational reformulation
+      <with|par-left|<quote|2tab>|Side result: variational reformulation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-88>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       B<space|2spc>The functional central limit theorem at fixed coupling>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-89><vspace|0.5fn>
+      <no-break><pageref|auto-89><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       C<space|2spc>Entropy costs and alternative mass formulations>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-90><vspace|0.5fn>
+      <no-break><pageref|auto-90><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|C.1<space|2spc>Side result: a quadratic
       entropy-cost limit for the mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18155,14 +18170,14 @@
       say about strong-coupling mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-92>>
 
-      <with|par-left|<quote|3tab>|Consequence for the higher-order
+      <with|par-left|<quote|2tab>|Consequence for the higher-order
       formulation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-93>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       D<space|2spc>Further response identities and trial calculations>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-94><vspace|0.5fn>
+      <no-break><pageref|auto-94><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|D.1<space|2spc>A finite-window diffusivity
       bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18172,7 +18187,7 @@
       probabilistic mass <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-96>>
 
-      <with|par-left|<quote|3tab>|Side result within the mass analysis
+      <with|par-left|<quote|2tab>|Side result within the mass analysis
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-97>>
 
@@ -18194,10 +18209,10 @@
       coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-101>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       E<space|2spc>Variational currents and quartic mass order>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-102><vspace|0.5fn>
+      <no-break><pageref|auto-102><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|E.1<space|2spc>The generating function of
       the Gaussian mixture <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18211,7 +18226,7 @@
       lower bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-105>>
 
-      <with|par-left|<quote|3tab>|Intermediate bound
+      <with|par-left|<quote|2tab>|Intermediate bound
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-106>>
 
@@ -18219,11 +18234,11 @@
       a confining BD competitor <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-107>>
 
-      <with|par-left|<quote|3tab>|Intermediate bound with reusable
+      <with|par-left|<quote|2tab>|Intermediate bound with reusable
       ingredients <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-108>>
 
-      <with|par-left|<quote|3tab>|What the quadratic proof does and does not
+      <with|par-left|<quote|2tab>|What the quadratic proof does and does not
       require <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-109>>
 
@@ -18231,7 +18246,7 @@
       chains and controlled exploration <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-110>>
 
-      <with|par-left|<quote|3tab>|Limitation of the current construction
+      <with|par-left|<quote|2tab>|Limitation of the current construction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-111>>
 
@@ -18239,10 +18254,10 @@
       criterion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-112>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       F<space|2spc>Momentum tilts and curvature of the Fourier pressure>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-113><vspace|0.5fn>
+      <no-break><pageref|auto-113><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|F.1<space|2spc>Free boundaries and
       continuity in coupling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18260,7 +18275,7 @@
       expansion of the Fourier pressure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-117>>
 
-      <with|par-left|<quote|3tab>|Entropy interpretation and the estimate
+      <with|par-left|<quote|2tab>|Entropy interpretation and the estimate
       that is no longer needed <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-118>>
 
@@ -18272,15 +18287,15 @@
       with a Hamiltonian <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-120>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       G<space|2spc>Side result: an adaptive current and a logarithmic
       improvement> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-121><vspace|0.5fn>
+      <no-break><pageref|auto-121><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       H<space|2spc>Supplementary centre dynamics and escape estimates>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-122><vspace|0.5fn>
+      <no-break><pageref|auto-122><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|H.1<space|2spc>A centre coordinate and the
       candidate lower-bound mechanism <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18299,24 +18314,24 @@
       mass bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-126>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       I<space|2spc>Alternative field tests and variational extensions>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-127><vspace|0.5fn>
+      <no-break><pageref|auto-127><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|I.1<space|2spc>A reversible field test for
       the sharp coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-128>>
 
-      <with|par-left|<quote|3tab>|An exact Gaussian extension at finite
+      <with|par-left|<quote|2tab>|An exact Gaussian extension at finite
       cutoffs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-129>>
 
-      <with|par-left|<quote|3tab>|The local optimization at the Pekar orbit
+      <with|par-left|<quote|2tab>|The local optimization at the Pekar orbit
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-130>>
 
-      <with|par-left|<quote|3tab>|The remaining estimate is not supplied by
+      <with|par-left|<quote|2tab>|The remaining estimate is not supplied by
       concentration alone <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-131>>
 
@@ -18325,7 +18340,7 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-132>>
 
-      <with|par-left|<quote|3tab>|Why the preceding Hilbert-norm tail cannot
+      <with|par-left|<quote|2tab>|Why the preceding Hilbert-norm tail cannot
       be uniform in all modes <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-133>>
 
@@ -18333,7 +18348,7 @@
       and the actual mean field <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-134>>
 
-      <with|par-left|<quote|3tab>|What this closes, and the remaining
+      <with|par-left|<quote|2tab>|What this closes, and the remaining
       estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-135>>
 
@@ -18341,23 +18356,23 @@
       limits and optimal extension <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-136>>
 
-      <with|par-left|<quote|3tab>|The displacement-entropy formulation
+      <with|par-left|<quote|2tab>|The displacement-entropy formulation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-137>>
 
-      <with|par-left|<quote|3tab>|The corrector formulation
+      <with|par-left|<quote|2tab>|The corrector formulation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-138>>
 
-      <with|par-left|<quote|3tab>|An explicit optimization of a transition
+      <with|par-left|<quote|2tab>|An explicit optimization of a transition
       layer <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-139>>
 
-      <with|par-left|<quote|3tab>|An exact higher-order limit with an
+      <with|par-left|<quote|2tab>|An exact higher-order limit with an
       exceptional-region cost <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-140>>
 
-      <with|par-left|<quote|3tab>|The resulting target for the actual polaron
+      <with|par-left|<quote|2tab>|The resulting target for the actual polaron
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-141>>
 
@@ -18365,7 +18380,7 @@
       averaging the centres <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-142>>
 
-      <with|par-left|<quote|3tab>|The narrowed recovery problem
+      <with|par-left|<quote|2tab>|The narrowed recovery problem
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-143>>
 
@@ -18373,14 +18388,14 @@
       its unresolved shape error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-144>>
 
-      <with|par-left|<quote|3tab>|A wider averaging parameter controls large
+      <with|par-left|<quote|2tab>|A wider averaging parameter controls large
       relative positions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-145>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       J<space|2spc>Mesoscopic position averages and dynamical recovery>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-146><vspace|0.5fn>
+      <no-break><pageref|auto-146><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|J.1<space|2spc>A centre which is defined on
       every configuration <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18407,10 +18422,10 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-152>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       K<space|2spc>Alternative entropy estimates and window-pressure
       identification> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-153><vspace|0.5fn>
+      <no-break><pageref|auto-153><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|K.1<space|2spc>The two-corrector estimate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18428,10 +18443,10 @@
       fixed-window law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-157>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       L<space|2spc>Variational uniqueness for the increment specification>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-158><vspace|0.5fn>
+      <no-break><pageref|auto-158><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|L.1<space|2spc>Occupation potentials and
       boundary control <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18445,10 +18460,10 @@
       triviality <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-161>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       M<space|2spc>Small-coupling refinements>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-162><vspace|0.5fn>
+      <no-break><pageref|auto-162><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|M.1<space|2spc>A second corrector and a
       pointwise drift bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18462,15 +18477,15 @@
       estimates <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-165>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       N<space|2spc>Fixed-horizon stability of frozen-cloud laws>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-166><vspace|0.5fn>
+      <no-break><pageref|auto-166><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       O<space|2spc>Additional variational consequences>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-167><vspace|0.5fn>
+      <no-break><pageref|auto-167><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|O.1<space|2spc>What follows without profile
       uniqueness <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18484,15 +18499,15 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-170>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       P<space|2spc>A formal cloud HJB formulation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-171><vspace|0.5fn>
+      <no-break><pageref|auto-171><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       Q<space|2spc>Detailed open questions and alternative formulations>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-172><vspace|0.5fn>
+      <no-break><pageref|auto-172><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|Q.1<space|2spc>Remainders and alternative
       sharp variational constructions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18519,10 +18534,10 @@
       and other interactions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-178>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Appendix
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|Appendix
       R<space|2spc>Editorial and mathematical clarifications>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-179><vspace|0.5fn>
+      <no-break><pageref|auto-179><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|R.1<space|2spc>Audit of the current result
       hierarchy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -18540,31 +18555,31 @@
       in the audit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-183>>
 
-      <with|par-left|<quote|3tab>|Diffusion, correctors, and positivity of
+      <with|par-left|<quote|2tab>|Diffusion, correctors, and positivity of
       the mass coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-184>>
 
-      <with|par-left|<quote|3tab>|Frozen-cloud normalization and the
+      <with|par-left|<quote|2tab>|Frozen-cloud normalization and the
       strong-coupling energy error <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-185>>
 
-      <with|par-left|<quote|3tab>|Pekar compactness and classification of
+      <with|par-left|<quote|2tab>|Pekar compactness and classification of
       maximizing profiles <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-186>>
 
-      <with|par-left|<quote|3tab>|Cloud forgetting and uniqueness in infinite
+      <with|par-left|<quote|2tab>|Cloud forgetting and uniqueness in infinite
       volume <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-187>>
 
-      <with|par-left|<quote|3tab>|Conditional entropy and the Pekar path law
+      <with|par-left|<quote|2tab>|Conditional entropy and the Pekar path law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-188>>
 
-      <with|par-left|<quote|3tab>|Exceptional-energy ledger for the sharp
+      <with|par-left|<quote|2tab>|Exceptional-energy ledger for the sharp
       coefficient <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-189>>
 
-      <with|par-left|<quote|3tab>|Dependencies and domains
+      <with|par-left|<quote|2tab>|Dependencies and domains
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-190>>
 
@@ -18589,9 +18604,9 @@
       register <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-195>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-196><vspace|0.5fn>
+      <no-break><pageref|auto-196><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

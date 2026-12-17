@@ -9,7 +9,7 @@ The main paper [B]:
 
 Nine [companion notes](#companion-notes-on-the-kpz-fixed-point) with later results are described at the end of this page.
 
-Draft of 17 December 2026, generated with AI. The PDF is typeset from the TeXmacs source.
+Draft of 17 December 2026, generated with AI. The PDF is typeset from the TeXmacs source. The TeXmacs documents use the style package `stochfieldsopedia.ts` of [Stochfieldsopedia](https://github.com/stochfields/stochfieldsopedia), which has to stay in the same folder.
 
 ## Content
 

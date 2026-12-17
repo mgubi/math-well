@@ -3,7 +3,7 @@
 - [PDF](polaron-variational-framework.pdf)
 - [TeXmacs source](polaron-variational-framework.tm)
 
-Draft of 23 October 2026, generated with AI. The draft was written in LaTeX and converted to TeXmacs; the PDF is typeset from the TeXmacs source. A missing line break in one formula of the LaTeX (the display (I.33)–(I.34)) was repaired in the conversion.
+Draft of 23 October 2026, generated with AI. The draft was written in LaTeX and converted to TeXmacs; the PDF is typeset from the TeXmacs source. A missing line break in one formula of the LaTeX (the display (I.33)–(I.34)) was repaired in the conversion. The TeXmacs document uses the style package `stochfieldsopedia.ts` of [Stochfieldsopedia](https://github.com/stochfields/stochfieldsopedia), which has to stay in the same folder.
 
 ## Content
 

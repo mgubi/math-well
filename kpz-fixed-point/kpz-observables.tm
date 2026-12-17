@@ -1,12 +1,8 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-  </hide-preamble>
-
   <doc-data|<doc-title|The KPZ fixed point from<next-line>stochastic Burgers
   observables>|<doc-subtitle|A continuous renormalisation group on the
   stationary slope>|<doc-date|17 December 2026 \U revised research draft>>
@@ -38,6 +34,444 @@
       limit by comparison with exclusion dynamics.
     </abstract>
   </abstract-data>
+
+  <\table-of-contents|toc>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Introduction>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-1><vspace|0.2fn>
+
+    <with|par-left|1tab|1.1<space|2spc>Which fixed point?
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-2>>
+
+    <with|par-left|1tab|1.2<space|2spc>From stochastic observables to
+    effective equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-3>>
+
+    <with|par-left|2tab|Conditioning an equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-4>>
+
+    <with|par-left|2tab|A Gaussian example
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-5>>
+
+    <with|par-left|2tab|Repairing an approximation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-6>>
+
+    <with|par-left|1tab|1.3<space|2spc>The main result and the comparison
+    estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7>>
+
+    <with|par-left|2tab|Why the estimate is uniform
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-8>>
+
+    <with|par-left|2tab|From weak comparison to strong convergence
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9>>
+
+    <with|par-left|1tab|1.4<space|2spc>The equation at the fixed point
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10>>
+
+    <with|par-left|2tab|An equation with no viscosity parameter
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-11>>
+
+    <with|par-left|1tab|1.5<space|2spc>Observing the path and recovering the
+    height <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
+
+    <with|par-left|2tab|The additive coordinate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-13>>
+
+    <with|par-left|1tab|1.6<space|2spc>Relation to other work and
+    organisation of the proof <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-14>>
+
+    <with|par-left|2tab|Proof structure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>Removing
+    the spatial mesh> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16><vspace|0.2fn>
+
+    <with|par-left|1tab|2.1<space|2spc>Equations for observations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17>>
+
+    <with|par-left|1tab|2.2<space|2spc>Two microscopic realisations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-18>>
+
+    <with|par-left|2tab|Exclusion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19>>
+
+    <with|par-left|2tab|Gaussian slopes <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-20>>
+
+    <with|par-left|1tab|2.3<space|2spc>The cost of separating the two legs
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
+
+    <with|par-left|1tab|2.4<space|2spc>Passage to scalar processes
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-22>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Uniqueness
+    at positive viscosity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-23><vspace|0.2fn>
+
+    <with|par-left|1tab|3.1<space|2spc>An integrated generator
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-24>>
+
+    <with|par-left|1tab|3.2<space|2spc>The gain and the number of fields
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-25>>
+
+    <with|par-left|1tab|3.3<space|2spc>Duality and differentiability
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
+    continuum comparison> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-27><vspace|0.2fn>
+
+    <with|par-left|1tab|4.1<space|2spc>A measure of height sensitivity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-28>>
+
+    <with|par-left|1tab|4.2<space|2spc>Small lattice increments
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29>>
+
+    <with|par-left|1tab|4.3<space|2spc>Order and logarithmic sensitivity of
+    the positive response <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30>>
+
+    <with|par-left|2tab|First and second variations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-31>>
+
+    <with|par-left|2tab|Passage of bounds to the Gaussian input
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-32>>
+
+    <with|par-left|1tab|4.4<space|2spc>Pairing the two responses
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-33>>
+
+    <with|par-left|1tab|4.5<space|2spc>The range of the continuum response
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-34>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Continuous
+    resolution and repair> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-35><vspace|0.2fn>
+
+    <with|par-left|1tab|5.1<space|2spc>Transport and its norms
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-36>>
+
+    <with|par-left|1tab|5.2<space|2spc>Two complementary estimates
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-37>>
+
+    <with|par-left|1tab|5.3<space|2spc>The observable limit
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-38>>
+
+    <with|par-left|1tab|5.4<space|2spc>The drift of the changing prediction
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-39>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>The
+    current at the fixed point> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-40><vspace|0.2fn>
+
+    <with|par-left|1tab|6.1<space|2spc>Local response to an arbitrary test of
+    the revealed state <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-41>>
+
+    <with|par-left|1tab|6.2<space|2spc>The projected square at all physical
+    times <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-42>>
+
+    <with|par-left|1tab|6.3<space|2spc>Randomness given the entire initial
+    slope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-43>>
+
+    <with|par-left|2tab|An isometry of profiles
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-44>>
+
+    <with|par-left|2tab|Compact perturbations at spatial infinity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-45>>
+
+    <with|par-left|2tab|Contradiction with the quadratic current
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-46>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>An
+    inviscid observable problem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-47><vspace|0.2fn>
+
+    <with|par-left|1tab|7.1<space|2spc>The response class and the equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-48>>
+
+    <with|par-left|1tab|7.2<space|2spc>A trace estimate with only one
+    response derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-49>>
+
+    <with|par-left|2tab|The lowering part
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-50>>
+
+    <with|par-left|2tab|The raising part <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-51>>
+
+    <with|par-left|1tab|7.3<space|2spc>The overlap at a common input point
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-52>>
+
+    <with|par-left|1tab|7.4<space|2spc>Comparison by the inviscid equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-53>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>A
+    closed equation at every resolution> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-54><vspace|0.2fn>
+
+    <with|par-left|1tab|8.1<space|2spc>Coordinates and transport
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-55>>
+
+    <with|par-left|1tab|8.2<space|2spc>The resolution-dependent vertex
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-56>>
+
+    <with|par-left|1tab|8.3<space|2spc>One probe at all resolutions
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-57>>
+
+    <with|par-left|1tab|8.4<space|2spc>Renormalising the transition equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-58>>
+
+    <with|par-left|2tab|Changing the resolution
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-59>>
+
+    <with|par-left|2tab|Restoring units <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-60>>
+
+    <with|par-left|2tab|The rate along the physical flow
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-61>>
+
+    <with|par-left|2tab|Invariance of the admissible class
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-62>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>An
+    equation for the observed slope path>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-63><vspace|0.2fn>
+
+    <with|par-left|1tab|9.1<space|2spc>Reading the path at continuous
+    resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-64>>
+
+    <with|par-left|1tab|9.2<space|2spc>The quadratic force and its repair
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-65>>
+
+    <with|par-left|2tab|One covariance leg in a path test
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-66>>
+
+    <with|par-left|2tab|Identification and repair
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-67>>
+
+    <with|par-left|2tab|Divergence before time integration
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-68>>
+
+    <with|par-left|1tab|9.3<space|2spc>A converse using the slope alone
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-69>>
+
+    <with|par-left|2tab|Stability for the constructed law
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-70>>
+
+    <with|par-left|2tab|Testing before and at the start of an increment
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-71>>
+
+    <with|par-left|2tab|Vanishing quadratic variation in mean
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-72>>
+
+    <with|par-left|2tab|Recovery of all cylinder equations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-73>>
+
+    <with|par-left|1tab|9.4<space|2spc>Construction on a prescribed Brownian
+    space in resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-74>>
+
+    <with|par-left|2tab|A forward equation for any given candidate law
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-75>>
+
+    <with|par-left|2tab|Uniqueness of the conditional law
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-76>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Recovering
+    the height> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-77><vspace|0.2fn>
+
+    <with|par-left|1tab|10.1<space|2spc>The additive coordinate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-78>>
+
+    <with|par-left|1tab|10.2<space|2spc>Time regularity uniform down to zero
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-79>>
+
+    <with|par-left|1tab|10.3<space|2spc>Two checks on nondegeneracy and
+    scaling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-80>>
+
+    <with|par-left|1tab|10.4<space|2spc>Heights on the Gaussian lattice
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-81>>
+
+    <with|par-left|2tab|Reversal of height increments
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-82>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>The
+    entrance from continuous profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-83><vspace|0.2fn>
+
+    <with|par-left|1tab|11.1<space|2spc>Comparison with several profiles
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-84>>
+
+    <with|par-left|2tab|A monotone continuation for large increments
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-85>>
+
+    <with|par-left|1tab|11.2<space|2spc>Local stability uniformly in the
+    initial density <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-86>>
+
+    <with|par-left|1tab|11.3<space|2spc>Construction, restart and convergence
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-87>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>A
+    simultaneous Gaussian limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-88><vspace|0.2fn>
+
+    <with|par-left|1tab|12.1<space|2spc>Uniform response and a local estimate
+    for the square <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-89>>
+
+    <with|par-left|1tab|12.2<space|2spc>Uniform time increments and spatial
+    localisation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-90>>
+
+    <with|par-left|1tab|12.3<space|2spc>Compactness on the common input space
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-91>>
+
+    <with|par-left|1tab|12.4<space|2spc>Identification by the observable
+    equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-92>>
+
+    <with|par-left|1tab|12.5<space|2spc>Deterministic data on the same meshes
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-93>>
+
+    <with|par-left|2tab|Uniform tilted references
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-94>>
+
+    <with|par-left|2tab|Comparison before taking the limit
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-95>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>Comparison
+    by corner responses> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-96><vspace|0.2fn>
+
+    <with|par-left|1tab|13.1<space|2spc>Two inequalities preserved by the
+    same generator <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-97>>
+
+    <with|par-left|1tab|13.2<space|2spc>Mass and opposite order
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-98>>
+
+    <with|par-left|1tab|13.3<space|2spc>Changing the viscosity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-99>>
+
+    <with|par-left|1tab|13.4<space|2spc>Uniform height increments on the mesh
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-100>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>A
+    joint limit and its identification> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-101><vspace|0.2fn>
+
+    <with|par-left|1tab|14.1<space|2spc>The mesh and the viscosity can vanish
+    together <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-102>>
+
+    <with|par-left|1tab|14.2<space|2spc>Direct convergence for deterministic
+    TASEP inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-103>>
+
+    <with|par-left|2tab|Tilted product laws
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-104>>
+
+    <with|par-left|2tab|Comparison at zero upward rate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-105>>
+
+    <with|par-left|1tab|14.3<space|2spc>The name and normalisation of the
+    limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-106>>
+
+    <with|par-left|1tab|14.4<space|2spc>Translation to the usual KPZ scaling
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-107>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>What
+    the observable equation determines> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-108><vspace|0.2fn>
+
+    <with|par-left|2tab|The remaining variance
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-109>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-110><vspace|0.2fn>
+  </table-of-contents>
 
   <section|Introduction><label|sec:intro>
 
@@ -272,32 +706,34 @@
   the limiting transition below. Hence uniqueness on bounded smooth probes
   determines the linear prediction in the opening question.
 
-  <\theorem>
-    <dueto|Stationary transition operators><label|thm:main> For every
-    <math|\<nu\>\<gtr\>0> there is a unique stationary Burgers law satisfying
-    the forward and backward conditions of
-    Definition<nbsp><reference|def:burgers>. Its transition operators
-    <math|P<rsub|t><rsup|\<nu\>>> extend to <math|\<nu\>=0> by strong
-    convergence on <math|L<rsup|2><around|(|\<gamma\>|)>>, uniformly for
-    <math|t> in compact intervals. The extension is a strongly continuous,
-    conservative, <math|\<gamma\>>-invariant Markov semigroup. For
-    <math|\<mu\>,\<nu\>\<geqslant\>0>, probes <math|F,G> and
-    <math|1/p+1/q=1>,
+  <\key-result>
+    <\theorem>
+      <dueto|Stationary transition operators><label|thm:main> For every
+      <math|\<nu\>\<gtr\>0> there is a unique stationary Burgers law
+      satisfying the forward and backward conditions of
+      Definition<nbsp><reference|def:burgers>. Its transition operators
+      <math|P<rsub|t><rsup|\<nu\>>> extend to <math|\<nu\>=0> by strong
+      convergence on <math|L<rsup|2><around|(|\<gamma\>|)>>, uniformly for
+      <math|t> in compact intervals. The extension is a strongly continuous,
+      conservative, <math|\<gamma\>>-invariant Markov semigroup. For
+      <math|\<mu\>,\<nu\>\<geqslant\>0>, probes <math|F,G> and
+      <math|1/p+1/q=1>,
 
-    <\equation>
-      <around|\||<around|\<langle\>|F,<around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<rangle\>>|\|>\<leqslant\>\<sigma\><rsup|2>*t<around|\||\<nu\>-\<mu\>|\|><space|0.17em>M<rsub|p><around|(|F|)>*M<rsub|q><around|(|G|)>,<label|eq:mainweak>
-    </equation>
+      <\equation>
+        <around|\||<around|\<langle\>|F,<around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<rangle\>>|\|>\<leqslant\>\<sigma\><rsup|2>*t<around|\||\<nu\>-\<mu\>|\|><space|0.17em>M<rsub|p><around|(|F|)>*M<rsub|q><around|(|G|)>,<label|eq:mainweak>
+      </equation>
 
-    <\equation>
-      <around|\<\|\|\>|<around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<\|\|\>><rsub|L<rsup|1><around|(|\<gamma\>|)>>\<leqslant\>C*\<sigma\>*M<rsub|1><around|(|G|)><around|(|t<around|\||\<nu\>-\<mu\>|\|>|)><rsup|1/4>.<label|eq:mainstrong>
-    </equation>
+      <\equation>
+        <around|\<\|\|\>|<around|(|P<rsub|t><rsup|\<nu\>>-P<rsub|t><rsup|\<mu\>>|)>*G|\<\|\|\>><rsub|L<rsup|1><around|(|\<gamma\>|)>>\<leqslant\>C*\<sigma\>*M<rsub|1><around|(|G|)><around|(|t<around|\||\<nu\>-\<mu\>|\|>|)><rsup|1/4>.<label|eq:mainstrong>
+      </equation>
 
-    For every <math|L\<gtr\>0>, <math|\<cal-G\><rsub|L>*P<rsup|0>=P<rsup|0>>.
-    For fixed <math|\<nu\>\<gtr\>0> the rescaled transitions
-    <math|\<cal-G\><rsub|L>*P<rsup|\<nu\>>> converge strongly to
-    <math|P<rsup|0>> as <math|L\<to\>\<infty\>>, uniformly on compact time
-    intervals.
-  </theorem>
+      For every <math|L\<gtr\>0>, <math|\<cal-G\><rsub|L>*P<rsup|0>=P<rsup|0>>.
+      For fixed <math|\<nu\>\<gtr\>0> the rescaled transitions
+      <math|\<cal-G\><rsub|L>*P<rsup|\<nu\>>> converge strongly to
+      <math|P<rsup|0>> as <math|L\<to\>\<infty\>>, uniformly on compact time
+      intervals.
+    </theorem>
+  </key-result>
 
   In particular the estimate on a single prediction after rescaling is
 
@@ -6004,331 +6440,331 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|1.4|5>>
-    <associate|auto-100|<tuple|13.4|60>>
-    <associate|auto-101|<tuple|14|60>>
-    <associate|auto-102|<tuple|14.1|61>>
-    <associate|auto-103|<tuple|14.2|62>>
-    <associate|auto-104|<tuple|1|62>>
-    <associate|auto-105|<tuple|2|62>>
-    <associate|auto-106|<tuple|14.3|63>>
-    <associate|auto-107|<tuple|14.4|64>>
-    <associate|auto-108|<tuple|15|65>>
-    <associate|auto-109|<tuple|1|65>>
-    <associate|auto-11|<tuple|1|5>>
-    <associate|auto-110|<tuple|15.1|65>>
-    <associate|auto-12|<tuple|1.5|6>>
-    <associate|auto-13|<tuple|1|6>>
-    <associate|auto-14|<tuple|1.6|7>>
-    <associate|auto-15|<tuple|1|7>>
-    <associate|auto-16|<tuple|2|7>>
-    <associate|auto-17|<tuple|2.1|8>>
-    <associate|auto-18|<tuple|2.2|8>>
-    <associate|auto-19|<tuple|1|8>>
-    <associate|auto-2|<tuple|1.1|1>>
-    <associate|auto-20|<tuple|2|9>>
-    <associate|auto-21|<tuple|2.3|9>>
-    <associate|auto-22|<tuple|2.4|10>>
-    <associate|auto-23|<tuple|3|11>>
-    <associate|auto-24|<tuple|3.1|11>>
-    <associate|auto-25|<tuple|3.2|12>>
-    <associate|auto-26|<tuple|3.3|14>>
-    <associate|auto-27|<tuple|4|15>>
-    <associate|auto-28|<tuple|4.1|15>>
-    <associate|auto-29|<tuple|4.2|15>>
-    <associate|auto-3|<tuple|1.2|2>>
-    <associate|auto-30|<tuple|4.3|15>>
-    <associate|auto-31|<tuple|1|16>>
-    <associate|auto-32|<tuple|2|17>>
-    <associate|auto-33|<tuple|4.4|17>>
-    <associate|auto-34|<tuple|4.5|18>>
-    <associate|auto-35|<tuple|5|19>>
-    <associate|auto-36|<tuple|5.1|19>>
-    <associate|auto-37|<tuple|5.2|20>>
-    <associate|auto-38|<tuple|5.3|21>>
+    <associate|auto-1|<tuple|1|2>>
+    <associate|auto-10|<tuple|1.4|6>>
+    <associate|auto-100|<tuple|13.4|62>>
+    <associate|auto-101|<tuple|14|62>>
+    <associate|auto-102|<tuple|14.1|62>>
+    <associate|auto-103|<tuple|14.2|63>>
+    <associate|auto-104|<tuple|1|64>>
+    <associate|auto-105|<tuple|2|64>>
+    <associate|auto-106|<tuple|14.3|65>>
+    <associate|auto-107|<tuple|14.4|66>>
+    <associate|auto-108|<tuple|15|67>>
+    <associate|auto-109|<tuple|1|67>>
+    <associate|auto-11|<tuple|1|6>>
+    <associate|auto-110|<tuple|15.1|67>>
+    <associate|auto-12|<tuple|1.5|7>>
+    <associate|auto-13|<tuple|1|8>>
+    <associate|auto-14|<tuple|1.6|8>>
+    <associate|auto-15|<tuple|1|8>>
+    <associate|auto-16|<tuple|2|9>>
+    <associate|auto-17|<tuple|2.1|9>>
+    <associate|auto-18|<tuple|2.2|9>>
+    <associate|auto-19|<tuple|1|9>>
+    <associate|auto-2|<tuple|1.1|3>>
+    <associate|auto-20|<tuple|2|10>>
+    <associate|auto-21|<tuple|2.3|10>>
+    <associate|auto-22|<tuple|2.4|12>>
+    <associate|auto-23|<tuple|3|12>>
+    <associate|auto-24|<tuple|3.1|13>>
+    <associate|auto-25|<tuple|3.2|14>>
+    <associate|auto-26|<tuple|3.3|15>>
+    <associate|auto-27|<tuple|4|16>>
+    <associate|auto-28|<tuple|4.1|16>>
+    <associate|auto-29|<tuple|4.2|16>>
+    <associate|auto-3|<tuple|1.2|3>>
+    <associate|auto-30|<tuple|4.3|17>>
+    <associate|auto-31|<tuple|1|17>>
+    <associate|auto-32|<tuple|2|18>>
+    <associate|auto-33|<tuple|4.4|18>>
+    <associate|auto-34|<tuple|4.5|19>>
+    <associate|auto-35|<tuple|5|20>>
+    <associate|auto-36|<tuple|5.1|20>>
+    <associate|auto-37|<tuple|5.2|21>>
+    <associate|auto-38|<tuple|5.3|22>>
     <associate|auto-39|<tuple|5.4|22>>
-    <associate|auto-4|<tuple|1|2>>
-    <associate|auto-40|<tuple|6|22>>
-    <associate|auto-41|<tuple|6.1|22>>
-    <associate|auto-42|<tuple|6.2|23>>
+    <associate|auto-4|<tuple|1|4>>
+    <associate|auto-40|<tuple|6|23>>
+    <associate|auto-41|<tuple|6.1|23>>
+    <associate|auto-42|<tuple|6.2|24>>
     <associate|auto-43|<tuple|6.3|25>>
-    <associate|auto-44|<tuple|1|25>>
+    <associate|auto-44|<tuple|1|26>>
     <associate|auto-45|<tuple|2|26>>
-    <associate|auto-46|<tuple|3|26>>
-    <associate|auto-47|<tuple|7|27>>
-    <associate|auto-48|<tuple|7.1|27>>
-    <associate|auto-49|<tuple|7.2|28>>
-    <associate|auto-5|<tuple|2|3>>
-    <associate|auto-50|<tuple|1|28>>
-    <associate|auto-51|<tuple|2|28>>
-    <associate|auto-52|<tuple|7.3|29>>
-    <associate|auto-53|<tuple|7.4|31>>
-    <associate|auto-54|<tuple|8|32>>
-    <associate|auto-55|<tuple|8.1|32>>
-    <associate|auto-56|<tuple|8.2|32>>
-    <associate|auto-57|<tuple|8.3|33>>
-    <associate|auto-58|<tuple|8.4|34>>
-    <associate|auto-59|<tuple|1|34>>
-    <associate|auto-6|<tuple|3|3>>
-    <associate|auto-60|<tuple|2|34>>
-    <associate|auto-61|<tuple|3|35>>
-    <associate|auto-62|<tuple|4|35>>
-    <associate|auto-63|<tuple|9|36>>
-    <associate|auto-64|<tuple|9.1|36>>
-    <associate|auto-65|<tuple|9.2|37>>
-    <associate|auto-66|<tuple|1|38>>
-    <associate|auto-67|<tuple|2|39>>
-    <associate|auto-68|<tuple|3|39>>
-    <associate|auto-69|<tuple|9.3|40>>
-    <associate|auto-7|<tuple|1.3|3>>
-    <associate|auto-70|<tuple|1|41>>
-    <associate|auto-71|<tuple|2|41>>
-    <associate|auto-72|<tuple|3|41>>
-    <associate|auto-73|<tuple|4|42>>
-    <associate|auto-74|<tuple|9.4|42>>
-    <associate|auto-75|<tuple|1|43>>
-    <associate|auto-76|<tuple|2|44>>
-    <associate|auto-77|<tuple|10|45>>
-    <associate|auto-78|<tuple|10.1|45>>
-    <associate|auto-79|<tuple|10.2|46>>
-    <associate|auto-8|<tuple|1|4>>
-    <associate|auto-80|<tuple|10.3|47>>
-    <associate|auto-81|<tuple|10.4|47>>
-    <associate|auto-82|<tuple|1|47>>
-    <associate|auto-83|<tuple|11|48>>
-    <associate|auto-84|<tuple|11.1|48>>
-    <associate|auto-85|<tuple|1|48>>
-    <associate|auto-86|<tuple|11.2|50>>
-    <associate|auto-87|<tuple|11.3|51>>
-    <associate|auto-88|<tuple|12|52>>
-    <associate|auto-89|<tuple|12.1|52>>
-    <associate|auto-9|<tuple|2|4>>
-    <associate|auto-90|<tuple|12.2|53>>
-    <associate|auto-91|<tuple|12.3|55>>
-    <associate|auto-92|<tuple|12.4|55>>
-    <associate|auto-93|<tuple|12.5|56>>
-    <associate|auto-94|<tuple|1|56>>
-    <associate|auto-95|<tuple|2|57>>
-    <associate|auto-96|<tuple|13|57>>
-    <associate|auto-97|<tuple|13.1|57>>
-    <associate|auto-98|<tuple|13.2|58>>
-    <associate|auto-99|<tuple|13.3|59>>
-    <associate|bib-BCG|<tuple|BCG|65>>
-    <associate|bib-CQR|<tuple|CQR|65>>
-    <associate|bib-D|<tuple|D|66>>
-    <associate|bib-DS|<tuple|DS|65>>
-    <associate|bib-GJ|<tuple|GJ|66>>
-    <associate|bib-GP1|<tuple|GP1|66>>
-    <associate|bib-GP2|<tuple|GP2|66>>
-    <associate|bib-HP|<tuple|HP|66>>
-    <associate|bib-K|<tuple|K|66>>
-    <associate|bib-KM|<tuple|KM|66>>
-    <associate|bib-KPZ|<tuple|KPZ|66>>
-    <associate|bib-MQR|<tuple|MQR|66>>
-    <associate|bib-O|<tuple|O|65>>
-    <associate|bib-QS|<tuple|QS|66>>
-    <associate|bib-SS|<tuple|SS|66>>
-    <associate|bib-V|<tuple|V|66>>
-    <associate|bib-W|<tuple|W|66>>
-    <associate|bib-Wu|<tuple|Wu|66>>
+    <associate|auto-46|<tuple|3|27>>
+    <associate|auto-47|<tuple|7|28>>
+    <associate|auto-48|<tuple|7.1|28>>
+    <associate|auto-49|<tuple|7.2|29>>
+    <associate|auto-5|<tuple|2|4>>
+    <associate|auto-50|<tuple|1|29>>
+    <associate|auto-51|<tuple|2|29>>
+    <associate|auto-52|<tuple|7.3|30>>
+    <associate|auto-53|<tuple|7.4|32>>
+    <associate|auto-54|<tuple|8|33>>
+    <associate|auto-55|<tuple|8.1|33>>
+    <associate|auto-56|<tuple|8.2|33>>
+    <associate|auto-57|<tuple|8.3|34>>
+    <associate|auto-58|<tuple|8.4|35>>
+    <associate|auto-59|<tuple|1|35>>
+    <associate|auto-6|<tuple|3|4>>
+    <associate|auto-60|<tuple|2|35>>
+    <associate|auto-61|<tuple|3|36>>
+    <associate|auto-62|<tuple|4|36>>
+    <associate|auto-63|<tuple|9|37>>
+    <associate|auto-64|<tuple|9.1|37>>
+    <associate|auto-65|<tuple|9.2|38>>
+    <associate|auto-66|<tuple|1|39>>
+    <associate|auto-67|<tuple|2|40>>
+    <associate|auto-68|<tuple|3|40>>
+    <associate|auto-69|<tuple|9.3|41>>
+    <associate|auto-7|<tuple|1.3|5>>
+    <associate|auto-70|<tuple|1|42>>
+    <associate|auto-71|<tuple|2|42>>
+    <associate|auto-72|<tuple|3|42>>
+    <associate|auto-73|<tuple|4|43>>
+    <associate|auto-74|<tuple|9.4|43>>
+    <associate|auto-75|<tuple|1|44>>
+    <associate|auto-76|<tuple|2|45>>
+    <associate|auto-77|<tuple|10|46>>
+    <associate|auto-78|<tuple|10.1|46>>
+    <associate|auto-79|<tuple|10.2|47>>
+    <associate|auto-8|<tuple|1|6>>
+    <associate|auto-80|<tuple|10.3|48>>
+    <associate|auto-81|<tuple|10.4|48>>
+    <associate|auto-82|<tuple|1|48>>
+    <associate|auto-83|<tuple|11|49>>
+    <associate|auto-84|<tuple|11.1|49>>
+    <associate|auto-85|<tuple|1|50>>
+    <associate|auto-86|<tuple|11.2|51>>
+    <associate|auto-87|<tuple|11.3|52>>
+    <associate|auto-88|<tuple|12|53>>
+    <associate|auto-89|<tuple|12.1|53>>
+    <associate|auto-9|<tuple|2|6>>
+    <associate|auto-90|<tuple|12.2|55>>
+    <associate|auto-91|<tuple|12.3|56>>
+    <associate|auto-92|<tuple|12.4|57>>
+    <associate|auto-93|<tuple|12.5|58>>
+    <associate|auto-94|<tuple|1|58>>
+    <associate|auto-95|<tuple|2|58>>
+    <associate|auto-96|<tuple|13|59>>
+    <associate|auto-97|<tuple|13.1|59>>
+    <associate|auto-98|<tuple|13.2|60>>
+    <associate|auto-99|<tuple|13.3|61>>
+    <associate|bib-BCG|<tuple|BCG|68>>
+    <associate|bib-CQR|<tuple|CQR|68>>
+    <associate|bib-D|<tuple|D|68>>
+    <associate|bib-DS|<tuple|DS|68>>
+    <associate|bib-GJ|<tuple|GJ|68>>
+    <associate|bib-GP1|<tuple|GP1|68>>
+    <associate|bib-GP2|<tuple|GP2|68>>
+    <associate|bib-HP|<tuple|HP|68>>
+    <associate|bib-K|<tuple|K|68>>
+    <associate|bib-KM|<tuple|KM|68>>
+    <associate|bib-KPZ|<tuple|KPZ|68>>
+    <associate|bib-MQR|<tuple|MQR|68>>
+    <associate|bib-O|<tuple|O|67>>
+    <associate|bib-QS|<tuple|QS|68>>
+    <associate|bib-SS|<tuple|SS|68>>
+    <associate|bib-V|<tuple|V|68>>
+    <associate|bib-W|<tuple|W|68>>
+    <associate|bib-Wu|<tuple|Wu|68>>
     <associate|cor:random|<tuple|6.3|25>>
-    <associate|def:burgers|<tuple|2.1|8>>
+    <associate|def:burgers|<tuple|2.1|9>>
     <associate|def:inv|<tuple|7.1|28>>
-    <associate|eq:Aprod|<tuple|7.13|30>>
-    <associate|eq:GH|<tuple|13.1|58>>
-    <associate|eq:Hminus|<tuple|3.1|12>>
-    <associate|eq:Jdef|<tuple|2.1|8>>
-    <associate|eq:V|<tuple|13.2|58>>
-    <associate|eq:backintegrand|<tuple|9.17|43>>
+    <associate|eq:Aprod|<tuple|7.13|31>>
+    <associate|eq:GH|<tuple|13.1|59>>
+    <associate|eq:Hminus|<tuple|3.1|13>>
+    <associate|eq:Jdef|<tuple|2.1|9>>
+    <associate|eq:V|<tuple|13.2|59>>
+    <associate|eq:backintegrand|<tuple|9.17|44>>
     <associate|eq:beta|<tuple|5.6|22>>
-    <associate|eq:brack|<tuple|2.13|10>>
-    <associate|eq:brwide|<tuple|12.6|54>>
-    <associate|eq:burgers|<tuple|1.1|1>>
-    <associate|eq:cancel|<tuple|7.17|31>>
-    <associate|eq:carre|<tuple|4.6|16>>
-    <associate|eq:classlip|<tuple|7.1|27>>
-    <associate|eq:classtv|<tuple|7.2|27>>
-    <associate|eq:closedeq|<tuple|8.8|33>>
-    <associate|eq:coarse|<tuple|5.5|20>>
-    <associate|eq:combinedrg|<tuple|8.10|34>>
-    <associate|eq:continuation|<tuple|11.1|49>>
-    <associate|eq:coord|<tuple|8.1|32>>
-    <associate|eq:create|<tuple|3.3|12>>
-    <associate|eq:currentintro|<tuple|1.6|5>>
-    <associate|eq:diagcond|<tuple|12.1|52>>
-    <associate|eq:diatail|<tuple|12.7|54>>
-    <associate|eq:diffshell|<tuple|8.7|33>>
-    <associate|eq:dir|<tuple|4.9|18>>
-    <associate|eq:discheight|<tuple|13.8|60>>
-    <associate|eq:disjoint|<tuple|12.2|52>>
-    <associate|eq:diss|<tuple|3.9|14>>
-    <associate|eq:dom|<tuple|4.3|15>>
-    <associate|eq:driftmod|<tuple|10.3|46>>
-    <associate|eq:driftnorm|<tuple|5.7|22>>
-    <associate|eq:duhamel|<tuple|13.7|59>>
-    <associate|eq:energy|<tuple|3.7|13>>
-    <associate|eq:envelope|<tuple|1.2|3>>
-    <associate|eq:fb|<tuple|13.9|60>>
+    <associate|eq:brack|<tuple|2.13|12>>
+    <associate|eq:brwide|<tuple|12.6|56>>
+    <associate|eq:burgers|<tuple|1.1|3>>
+    <associate|eq:cancel|<tuple|7.17|32>>
+    <associate|eq:carre|<tuple|4.6|17>>
+    <associate|eq:classlip|<tuple|7.1|28>>
+    <associate|eq:classtv|<tuple|7.2|28>>
+    <associate|eq:closedeq|<tuple|8.8|34>>
+    <associate|eq:coarse|<tuple|5.5|21>>
+    <associate|eq:combinedrg|<tuple|8.10|35>>
+    <associate|eq:continuation|<tuple|11.1|50>>
+    <associate|eq:coord|<tuple|8.1|33>>
+    <associate|eq:create|<tuple|3.3|14>>
+    <associate|eq:currentintro|<tuple|1.6|6>>
+    <associate|eq:diagcond|<tuple|12.1|53>>
+    <associate|eq:diatail|<tuple|12.7|56>>
+    <associate|eq:diffshell|<tuple|8.7|34>>
+    <associate|eq:dir|<tuple|4.9|19>>
+    <associate|eq:discheight|<tuple|13.8|62>>
+    <associate|eq:disjoint|<tuple|12.2|54>>
+    <associate|eq:diss|<tuple|3.9|15>>
+    <associate|eq:dom|<tuple|4.3|17>>
+    <associate|eq:driftmod|<tuple|10.3|47>>
+    <associate|eq:driftnorm|<tuple|5.7|23>>
+    <associate|eq:duhamel|<tuple|13.7|61>>
+    <associate|eq:energy|<tuple|3.7|15>>
+    <associate|eq:envelope|<tuple|1.2|5>>
+    <associate|eq:fb|<tuple|13.9|62>>
     <associate|eq:filter|<tuple|9.4|37>>
-    <associate|eq:fine|<tuple|5.4|20>>
-    <associate|eq:finite|<tuple|3.6|13>>
+    <associate|eq:fine|<tuple|5.4|21>>
+    <associate|eq:finite|<tuple|3.6|14>>
     <associate|eq:firsttrace|<tuple|7.8|29>>
-    <associate|eq:fkglocal|<tuple|7.14|30>>
-    <associate|eq:forwardinnov|<tuple|9.19|43>>
-    <associate|eq:fullresolved|<tuple|8.9|34>>
-    <associate|eq:gain|<tuple|3.4|13>>
-    <associate|eq:gainK|<tuple|3.5|13>>
-    <associate|eq:galilean|<tuple|10.9|47>>
-    <associate|eq:gausslat|<tuple|2.5|9>>
-    <associate|eq:good|<tuple|4.2|15>>
-    <associate|eq:growth|<tuple|10.4|46>>
-    <associate|eq:hcontract|<tuple|9.13|40>>
-    <associate|eq:hderiv|<tuple|12.5|54>>
-    <associate|eq:heightbound|<tuple|10.1|45>>
-    <associate|eq:heightlift|<tuple|10.2|45>>
-    <associate|eq:hessian|<tuple|4.7|16>>
-    <associate|eq:histode|<tuple|9.8|37>>
-    <associate|eq:historyforce|<tuple|9.6|37>>
-    <associate|eq:histrepair|<tuple|9.9|38>>
-    <associate|eq:histtail|<tuple|9.7|37>>
-    <associate|eq:initorder|<tuple|11.2|49>>
+    <associate|eq:fkglocal|<tuple|7.14|31>>
+    <associate|eq:forwardinnov|<tuple|9.19|44>>
+    <associate|eq:fullresolved|<tuple|8.9|35>>
+    <associate|eq:gain|<tuple|3.4|14>>
+    <associate|eq:gainK|<tuple|3.5|14>>
+    <associate|eq:galilean|<tuple|10.9|48>>
+    <associate|eq:gausslat|<tuple|2.5|10>>
+    <associate|eq:good|<tuple|4.2|16>>
+    <associate|eq:growth|<tuple|10.4|47>>
+    <associate|eq:hcontract|<tuple|9.13|41>>
+    <associate|eq:hderiv|<tuple|12.5|55>>
+    <associate|eq:heightbound|<tuple|10.1|46>>
+    <associate|eq:heightlift|<tuple|10.2|46>>
+    <associate|eq:hessian|<tuple|4.7|17>>
+    <associate|eq:histode|<tuple|9.8|38>>
+    <associate|eq:historyforce|<tuple|9.6|38>>
+    <associate|eq:histrepair|<tuple|9.9|39>>
+    <associate|eq:histtail|<tuple|9.7|38>>
+    <associate|eq:initorder|<tuple|11.2|50>>
     <associate|eq:innov|<tuple|9.3|37>>
-    <associate|eq:introhistory|<tuple|1.7|6>>
+    <associate|eq:introhistory|<tuple|1.7|7>>
     <associate|eq:inv|<tuple|7.5|28>>
-    <associate|eq:ito|<tuple|2.9|9>>
-    <associate|eq:jointmod|<tuple|12.4|53>>
-    <associate|eq:kern|<tuple|13.3|59>>
-    <associate|eq:kernp|<tuple|4.8|17>>
-    <associate|eq:latform|<tuple|2.8|9>>
-    <associate|eq:lawsde|<tuple|9.16|42>>
-    <associate|eq:likelihood|<tuple|9.18|43>>
-    <associate|eq:linlambda|<tuple|9.12|40>>
-    <associate|eq:lip|<tuple|4.11|18>>
-    <associate|eq:local|<tuple|11.4|50>>
-    <associate|eq:localibp|<tuple|12.3|53>>
-    <associate|eq:localmass|<tuple|6.1|22>>
-    <associate|eq:loglip|<tuple|4.4|16>>
-    <associate|eq:low|<tuple|2.11|10>>
-    <associate|eq:lowercomp|<tuple|11.6|50>>
-    <associate|eq:mainstrong|<tuple|1.4|4>>
-    <associate|eq:mainweak|<tuple|1.3|4>>
-    <associate|eq:mart|<tuple|3.2|12>>
+    <associate|eq:ito|<tuple|2.9|10>>
+    <associate|eq:jointmod|<tuple|12.4|55>>
+    <associate|eq:kern|<tuple|13.3|60>>
+    <associate|eq:kernp|<tuple|4.8|18>>
+    <associate|eq:latform|<tuple|2.8|10>>
+    <associate|eq:lawsde|<tuple|9.16|43>>
+    <associate|eq:likelihood|<tuple|9.18|44>>
+    <associate|eq:linlambda|<tuple|9.12|41>>
+    <associate|eq:lip|<tuple|4.11|19>>
+    <associate|eq:local|<tuple|11.4|51>>
+    <associate|eq:localibp|<tuple|12.3|54>>
+    <associate|eq:localmass|<tuple|6.1|23>>
+    <associate|eq:loglip|<tuple|4.4|17>>
+    <associate|eq:low|<tuple|2.11|11>>
+    <associate|eq:lowercomp|<tuple|11.6|52>>
+    <associate|eq:mainstrong|<tuple|1.4|5>>
+    <associate|eq:mainweak|<tuple|1.3|5>>
+    <associate|eq:mart|<tuple|3.2|13>>
     <associate|eq:massscale|<tuple|8.12|36>>
-    <associate|eq:massweight|<tuple|4.12|18>>
-    <associate|eq:mehler|<tuple|7.11|29>>
-    <associate|eq:microdrift|<tuple|2.4|8>>
-    <associate|eq:micromain|<tuple|13.6|59>>
-    <associate|eq:mixed|<tuple|7.12|29>>
-    <associate|eq:mqr|<tuple|14.2|63>>
-    <associate|eq:multitime|<tuple|14.1|61>>
+    <associate|eq:massweight|<tuple|4.12|19>>
+    <associate|eq:mehler|<tuple|7.11|30>>
+    <associate|eq:microdrift|<tuple|2.4|10>>
+    <associate|eq:micromain|<tuple|13.6|61>>
+    <associate|eq:mixed|<tuple|7.12|30>>
+    <associate|eq:mqr|<tuple|14.2|65>>
+    <associate|eq:multitime|<tuple|14.1|63>>
     <associate|eq:noisetrace|<tuple|7.9|29>>
-    <associate|eq:nonclosed|<tuple|9.11|39>>
-    <associate|eq:opposite|<tuple|13.5|59>>
-    <associate|eq:outer|<tuple|7.3|27>>
-    <associate|eq:pairing|<tuple|7.4|27>>
-    <associate|eq:partclaim|<tuple|9.14|41>>
-    <associate|eq:pointpower|<tuple|10.7|47>>
-    <associate|eq:posttail|<tuple|9.20|44>>
-    <associate|eq:profile|<tuple|5.1|19>>
-    <associate|eq:projnu|<tuple|6.5|24>>
-    <associate|eq:projtime|<tuple|6.3|23>>
-    <associate|eq:qgauss|<tuple|2.6|9>>
+    <associate|eq:nonclosed|<tuple|9.11|40>>
+    <associate|eq:opposite|<tuple|13.5|61>>
+    <associate|eq:outer|<tuple|7.3|28>>
+    <associate|eq:pairing|<tuple|7.4|28>>
+    <associate|eq:partclaim|<tuple|9.14|42>>
+    <associate|eq:pointpower|<tuple|10.7|48>>
+    <associate|eq:posttail|<tuple|9.20|45>>
+    <associate|eq:profile|<tuple|5.1|20>>
+    <associate|eq:projnu|<tuple|6.5|25>>
+    <associate|eq:projtime|<tuple|6.3|24>>
+    <associate|eq:qgauss|<tuple|2.6|10>>
     <associate|eq:random|<tuple|6.7|25>>
     <associate|eq:range|<tuple|4.13|19>>
-    <associate|eq:rates|<tuple|2.3|8>>
-    <associate|eq:ratio|<tuple|8.3|32>>
-    <associate|eq:reads|<tuple|9.2|36>>
-    <associate|eq:readweight|<tuple|9.15|42>>
-    <associate|eq:refgood|<tuple|11.5|50>>
-    <associate|eq:regvertex|<tuple|8.2|32>>
-    <associate|eq:remainingvariance|<tuple|15.1|65>>
-    <associate|eq:repairintro|<tuple|1.5|5>>
-    <associate|eq:replace|<tuple|2.10|10>>
-    <associate|eq:res|<tuple|3.8|13>>
-    <associate|eq:residualcov|<tuple|9.5|37>>
-    <associate|eq:residue|<tuple|2.14|11>>
-    <associate|eq:response|<tuple|4.1|15>>
-    <associate|eq:rgattraction|<tuple|8.11|35>>
-    <associate|eq:scalar|<tuple|2.2|8>>
-    <associate|eq:scorehist|<tuple|9.10|38>>
-    <associate|eq:secondclass|<tuple|13.4|59>>
-    <associate|eq:shell|<tuple|8.5|33>>
+    <associate|eq:rates|<tuple|2.3|10>>
+    <associate|eq:ratio|<tuple|8.3|33>>
+    <associate|eq:reads|<tuple|9.2|37>>
+    <associate|eq:readweight|<tuple|9.15|43>>
+    <associate|eq:refgood|<tuple|11.5|51>>
+    <associate|eq:regvertex|<tuple|8.2|33>>
+    <associate|eq:remainingvariance|<tuple|15.1|67>>
+    <associate|eq:repairintro|<tuple|1.5|6>>
+    <associate|eq:replace|<tuple|2.10|11>>
+    <associate|eq:res|<tuple|3.8|15>>
+    <associate|eq:residualcov|<tuple|9.5|38>>
+    <associate|eq:residue|<tuple|2.14|12>>
+    <associate|eq:response|<tuple|4.1|16>>
+    <associate|eq:rgattraction|<tuple|8.11|36>>
+    <associate|eq:scalar|<tuple|2.2|9>>
+    <associate|eq:scorehist|<tuple|9.10|39>>
+    <associate|eq:secondclass|<tuple|13.4|60>>
+    <associate|eq:shell|<tuple|8.5|34>>
     <associate|eq:shiftatinfinity|<tuple|6.8|26>>
-    <associate|eq:signal|<tuple|9.1|36>>
-    <associate|eq:slopemod|<tuple|4.10|18>>
-    <associate|eq:slopepower|<tuple|10.8|47>>
-    <associate|eq:smallh|<tuple|2.12|10>>
-    <associate|eq:softorder|<tuple|11.3|49>>
-    <associate|eq:splittrace|<tuple|7.7|28>>
-    <associate|eq:stepbound|<tuple|12.8|55>>
-    <associate|eq:tailA|<tuple|7.15|30>>
-    <associate|eq:tangent|<tuple|4.5|16>>
-    <associate|eq:testreg|<tuple|7.16|31>>
+    <associate|eq:signal|<tuple|9.1|37>>
+    <associate|eq:slopemod|<tuple|4.10|19>>
+    <associate|eq:slopepower|<tuple|10.8|48>>
+    <associate|eq:smallh|<tuple|2.12|11>>
+    <associate|eq:softorder|<tuple|11.3|50>>
+    <associate|eq:splittrace|<tuple|7.7|29>>
+    <associate|eq:stepbound|<tuple|12.8|56>>
+    <associate|eq:tailA|<tuple|7.15|31>>
+    <associate|eq:tangent|<tuple|4.5|17>>
+    <associate|eq:testreg|<tuple|7.16|32>>
     <associate|eq:testtrace|<tuple|7.10|29>>
-    <associate|eq:tilt|<tuple|2.7|9>>
-    <associate|eq:timecurrent|<tuple|6.6|24>>
-    <associate|eq:trace|<tuple|7.6|28>>
-    <associate|eq:tracerate|<tuple|8.6|33>>
-    <associate|eq:transportnorm|<tuple|5.2|20>>
-    <associate|eq:uniquecomparison|<tuple|7.18|31>>
-    <associate|eq:unitbound|<tuple|10.5|46>>
-    <associate|eq:usual|<tuple|14.3|64>>
-    <associate|eq:varpoint|<tuple|10.6|47>>
+    <associate|eq:tilt|<tuple|2.7|10>>
+    <associate|eq:timecurrent|<tuple|6.6|25>>
+    <associate|eq:trace|<tuple|7.6|29>>
+    <associate|eq:tracerate|<tuple|8.6|34>>
+    <associate|eq:transportnorm|<tuple|5.2|21>>
+    <associate|eq:uniquecomparison|<tuple|7.18|32>>
+    <associate|eq:unitbound|<tuple|10.5|47>>
+    <associate|eq:usual|<tuple|14.3|66>>
+    <associate|eq:varpoint|<tuple|10.6|48>>
     <associate|eq:vertexnorm|<tuple|8.4|33>>
-    <associate|eq:wickibp|<tuple|6.4|23>>
-    <associate|eq:wicktest|<tuple|6.2|23>>
-    <associate|eq:wtbound|<tuple|5.3|20>>
-    <associate|lem:barrier|<tuple|11.1|49>>
-    <associate|lem:corner|<tuple|13.1|58>>
-    <associate|lem:ene|<tuple|3.3|13>>
-    <associate|lem:local|<tuple|11.2|50>>
-    <associate|lem:localmass|<tuple|6.1|22>>
-    <associate|lem:mass|<tuple|13.2|59>>
-    <associate|lem:mixed|<tuple|7.3|29>>
-    <associate|lem:orderbound|<tuple|4.1|15>>
-    <associate|lem:replace|<tuple|2.2|10>>
-    <associate|lem:response|<tuple|4.3|18>>
-    <associate|lem:tight|<tuple|10.1|46>>
-    <associate|lem:time|<tuple|3.1|12>>
-    <associate|lem:vertex|<tuple|3.2|12>>
-    <associate|prop:atall|<tuple|6.2|23>>
-    <associate|prop:combinedrg|<tuple|8.3|35>>
-    <associate|prop:direct|<tuple|4.2|17>>
-    <associate|prop:duality|<tuple|3.4|14>>
-    <associate|prop:exist|<tuple|2.3|10>>
-    <associate|prop:micro|<tuple|13.3|59>>
-    <associate|prop:transport|<tuple|8.1|33>>
-    <associate|sec:closed|<tuple|8|32>>
-    <associate|sec:conclusion|<tuple|15|65>>
-    <associate|sec:corners|<tuple|13|57>>
-    <associate|sec:current|<tuple|6|22>>
-    <associate|sec:diagonal|<tuple|12|52>>
-    <associate|sec:entrance|<tuple|11|48>>
-    <associate|sec:history|<tuple|9|36>>
-    <associate|sec:intrinsic|<tuple|7|27>>
-    <associate|sec:intro|<tuple|1|1>>
-    <associate|sec:lift|<tuple|10|45>>
-    <associate|sec:name|<tuple|14|60>>
-    <associate|sec:rg|<tuple|5|19>>
-    <associate|sec:spatial|<tuple|4|15>>
-    <associate|sec:unique|<tuple|3|11>>
-    <associate|sec:uv|<tuple|2|7>>
-    <associate|subsec:equationrg|<tuple|8.4|34>>
+    <associate|eq:wickibp|<tuple|6.4|24>>
+    <associate|eq:wicktest|<tuple|6.2|24>>
+    <associate|eq:wtbound|<tuple|5.3|21>>
+    <associate|lem:barrier|<tuple|11.1|50>>
+    <associate|lem:corner|<tuple|13.1|59>>
+    <associate|lem:ene|<tuple|3.3|15>>
+    <associate|lem:local|<tuple|11.2|51>>
+    <associate|lem:localmass|<tuple|6.1|23>>
+    <associate|lem:mass|<tuple|13.2|60>>
+    <associate|lem:mixed|<tuple|7.3|30>>
+    <associate|lem:orderbound|<tuple|4.1|17>>
+    <associate|lem:replace|<tuple|2.2|11>>
+    <associate|lem:response|<tuple|4.3|19>>
+    <associate|lem:tight|<tuple|10.1|47>>
+    <associate|lem:time|<tuple|3.1|13>>
+    <associate|lem:vertex|<tuple|3.2|14>>
+    <associate|prop:atall|<tuple|6.2|24>>
+    <associate|prop:combinedrg|<tuple|8.3|36>>
+    <associate|prop:direct|<tuple|4.2|18>>
+    <associate|prop:duality|<tuple|3.4|15>>
+    <associate|prop:exist|<tuple|2.3|12>>
+    <associate|prop:micro|<tuple|13.3|61>>
+    <associate|prop:transport|<tuple|8.1|34>>
+    <associate|sec:closed|<tuple|8|33>>
+    <associate|sec:conclusion|<tuple|15|67>>
+    <associate|sec:corners|<tuple|13|59>>
+    <associate|sec:current|<tuple|6|23>>
+    <associate|sec:diagonal|<tuple|12|53>>
+    <associate|sec:entrance|<tuple|11|49>>
+    <associate|sec:history|<tuple|9|37>>
+    <associate|sec:intrinsic|<tuple|7|28>>
+    <associate|sec:intro|<tuple|1|2>>
+    <associate|sec:lift|<tuple|10|46>>
+    <associate|sec:name|<tuple|14|62>>
+    <associate|sec:rg|<tuple|5|20>>
+    <associate|sec:spatial|<tuple|4|16>>
+    <associate|sec:unique|<tuple|3|12>>
+    <associate|sec:uv|<tuple|2|9>>
+    <associate|subsec:equationrg|<tuple|8.4|35>>
     <associate|subsec:random|<tuple|6.3|25>>
-    <associate|thm:detlat|<tuple|12.2|56>>
-    <associate|thm:diagonal|<tuple|12.1|52>>
-    <associate|thm:height|<tuple|1.4|6>>
-    <associate|thm:history|<tuple|9.1|37>>
-    <associate|thm:histuniq|<tuple|9.2|40>>
-    <associate|thm:introinv|<tuple|1.3|5>>
+    <associate|thm:detlat|<tuple|12.2|58>>
+    <associate|thm:diagonal|<tuple|12.1|53>>
+    <associate|thm:height|<tuple|1.4|8>>
+    <associate|thm:history|<tuple|9.1|38>>
+    <associate|thm:histuniq|<tuple|9.2|41>>
+    <associate|thm:introinv|<tuple|1.3|7>>
     <associate|thm:inv|<tuple|7.2|28>>
-    <associate|thm:joint|<tuple|14.1|61>>
-    <associate|thm:main|<tuple|1.1|4>>
-    <associate|thm:obs|<tuple|1.2|5>>
-    <associate|thm:obsclosed|<tuple|8.2|33>>
-    <associate|thm:strong|<tuple|9.3|43>>
-    <associate|thm:tasep|<tuple|14.2|62>>
+    <associate|thm:joint|<tuple|14.1|62>>
+    <associate|thm:main|<tuple|1.1|5>>
+    <associate|thm:obs|<tuple|1.2|6>>
+    <associate|thm:obsclosed|<tuple|8.2|34>>
+    <associate|thm:strong|<tuple|9.3|44>>
+    <associate|thm:tasep|<tuple|14.2|64>>
   </collection>
 </references>
 
@@ -6392,9 +6828,9 @@
       O
     </associate>
     <\associate|toc>
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Introduction>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Introduction>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|1.1<space|2spc>Which fixed point?
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6404,15 +6840,15 @@
       to effective equations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <with|par-left|<quote|3tab>|Conditioning an equation
+      <with|par-left|<quote|2tab>|Conditioning an equation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
-      <with|par-left|<quote|3tab>|A Gaussian example
+      <with|par-left|<quote|2tab>|A Gaussian example
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|<quote|3tab>|Repairing an approximation
+      <with|par-left|<quote|2tab>|Repairing an approximation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
@@ -6420,11 +6856,11 @@
       comparison estimate <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
-      <with|par-left|<quote|3tab>|Why the estimate is uniform
+      <with|par-left|<quote|2tab>|Why the estimate is uniform
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <with|par-left|<quote|3tab>|From weak comparison to strong convergence
+      <with|par-left|<quote|2tab>|From weak comparison to strong convergence
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
@@ -6432,7 +6868,7 @@
       point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-10>>
 
-      <with|par-left|<quote|3tab>|An equation with no viscosity parameter
+      <with|par-left|<quote|2tab>|An equation with no viscosity parameter
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
@@ -6440,7 +6876,7 @@
       recovering the height <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|<quote|3tab>|The additive coordinate
+      <with|par-left|<quote|2tab>|The additive coordinate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
@@ -6448,13 +6884,13 @@
       organisation of the proof <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|<quote|3tab>|Proof structure
+      <with|par-left|<quote|2tab>|Proof structure
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Removing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>Removing
       the spatial mesh> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.5fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Equations for observations
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6464,11 +6900,11 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-18>>
 
-      <with|par-left|<quote|3tab>|Exclusion
+      <with|par-left|<quote|2tab>|Exclusion
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19>>
 
-      <with|par-left|<quote|3tab>|Gaussian slopes
+      <with|par-left|<quote|2tab>|Gaussian slopes
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
@@ -6480,9 +6916,9 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Uniqueness
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Uniqueness
       at positive viscosity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.5fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>An integrated generator
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6496,9 +6932,9 @@
       differentiability <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
       continuum comparison> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.5fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>A measure of height
       sensitivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6513,11 +6949,11 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-30>>
 
-      <with|par-left|<quote|3tab>|First and second variations
+      <with|par-left|<quote|2tab>|First and second variations
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-31>>
 
-      <with|par-left|<quote|3tab>|Passage of bounds to the Gaussian input
+      <with|par-left|<quote|2tab>|Passage of bounds to the Gaussian input
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
@@ -6529,9 +6965,9 @@
       response <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Continuous
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Continuous
       resolution and repair> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35><vspace|0.5fn>
+      <no-break><pageref|auto-35><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|5.1<space|2spc>Transport and its norms
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6549,9 +6985,9 @@
       prediction <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-39>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>The
       current at the fixed point> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-40><vspace|0.5fn>
+      <no-break><pageref|auto-40><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|6.1<space|2spc>Local response to an
       arbitrary test of the revealed state
@@ -6566,21 +7002,21 @@
       initial slope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-43>>
 
-      <with|par-left|<quote|3tab>|An isometry of profiles
+      <with|par-left|<quote|2tab>|An isometry of profiles
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-44>>
 
-      <with|par-left|<quote|3tab>|Compact perturbations at spatial infinity
+      <with|par-left|<quote|2tab>|Compact perturbations at spatial infinity
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-45>>
 
-      <with|par-left|<quote|3tab>|Contradiction with the quadratic current
+      <with|par-left|<quote|2tab>|Contradiction with the quadratic current
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-46>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>An
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>An
       inviscid observable problem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-47><vspace|0.5fn>
+      <no-break><pageref|auto-47><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|7.1<space|2spc>The response class and the
       equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6590,11 +7026,11 @@
       one response derivative <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-49>>
 
-      <with|par-left|<quote|3tab>|The lowering part
+      <with|par-left|<quote|2tab>|The lowering part
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-50>>
 
-      <with|par-left|<quote|3tab>|The raising part
+      <with|par-left|<quote|2tab>|The raising part
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-51>>
 
@@ -6606,10 +7042,10 @@
       equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-53>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>A
       closed equation at every resolution>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-54><vspace|0.5fn>
+      <no-break><pageref|auto-54><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|8.1<space|2spc>Coordinates and transport
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6627,26 +7063,26 @@
       equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-58>>
 
-      <with|par-left|<quote|3tab>|Changing the resolution
+      <with|par-left|<quote|2tab>|Changing the resolution
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-59>>
 
-      <with|par-left|<quote|3tab>|Restoring units
+      <with|par-left|<quote|2tab>|Restoring units
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-60>>
 
-      <with|par-left|<quote|3tab>|The rate along the physical flow
+      <with|par-left|<quote|2tab>|The rate along the physical flow
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-61>>
 
-      <with|par-left|<quote|3tab>|Invariance of the admissible class
+      <with|par-left|<quote|2tab>|Invariance of the admissible class
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-62>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>An
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>An
       equation for the observed slope path>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-63><vspace|0.5fn>
+      <no-break><pageref|auto-63><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|9.1<space|2spc>Reading the path at
       continuous resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6656,15 +7092,15 @@
       repair <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-65>>
 
-      <with|par-left|<quote|3tab>|One covariance leg in a path test
+      <with|par-left|<quote|2tab>|One covariance leg in a path test
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-66>>
 
-      <with|par-left|<quote|3tab>|Identification and repair
+      <with|par-left|<quote|2tab>|Identification and repair
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-67>>
 
-      <with|par-left|<quote|3tab>|Divergence before time integration
+      <with|par-left|<quote|2tab>|Divergence before time integration
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-68>>
 
@@ -6672,19 +7108,19 @@
       alone <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-69>>
 
-      <with|par-left|<quote|3tab>|Stability for the constructed law
+      <with|par-left|<quote|2tab>|Stability for the constructed law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-70>>
 
-      <with|par-left|<quote|3tab>|Testing before and at the start of an
+      <with|par-left|<quote|2tab>|Testing before and at the start of an
       increment <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-71>>
 
-      <with|par-left|<quote|3tab>|Vanishing quadratic variation in mean
+      <with|par-left|<quote|2tab>|Vanishing quadratic variation in mean
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-72>>
 
-      <with|par-left|<quote|3tab>|Recovery of all cylinder equations
+      <with|par-left|<quote|2tab>|Recovery of all cylinder equations
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-73>>
 
@@ -6692,17 +7128,17 @@
       Brownian space in resolution <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-74>>
 
-      <with|par-left|<quote|3tab>|A forward equation for any given candidate
+      <with|par-left|<quote|2tab>|A forward equation for any given candidate
       law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-75>>
 
-      <with|par-left|<quote|3tab>|Uniqueness of the conditional law
+      <with|par-left|<quote|2tab>|Uniqueness of the conditional law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-76>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Recovering
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Recovering
       the height> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-77><vspace|0.5fn>
+      <no-break><pageref|auto-77><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>The additive coordinate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6720,19 +7156,19 @@
       lattice <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-81>>
 
-      <with|par-left|<quote|3tab>|Reversal of height increments
+      <with|par-left|<quote|2tab>|Reversal of height increments
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-82>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>The
       entrance from continuous profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-83><vspace|0.5fn>
+      <no-break><pageref|auto-83><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|11.1<space|2spc>Comparison with several
       profiles <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-84>>
 
-      <with|par-left|<quote|3tab>|A monotone continuation for large
+      <with|par-left|<quote|2tab>|A monotone continuation for large
       increments <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-85>>
 
@@ -6744,9 +7180,9 @@
       convergence <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-87>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|12<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>A
       simultaneous Gaussian limit> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-88><vspace|0.5fn>
+      <no-break><pageref|auto-88><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|12.1<space|2spc>Uniform response and a
       local estimate for the square <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6768,17 +7204,17 @@
       same meshes <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-93>>
 
-      <with|par-left|<quote|3tab>|Uniform tilted references
+      <with|par-left|<quote|2tab>|Uniform tilted references
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-94>>
 
-      <with|par-left|<quote|3tab>|Comparison before taking the limit
+      <with|par-left|<quote|2tab>|Comparison before taking the limit
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-95>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|13<space|2spc>Comparison
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>Comparison
       by corner responses> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-96><vspace|0.5fn>
+      <no-break><pageref|auto-96><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|13.1<space|2spc>Two inequalities preserved
       by the same generator <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6796,10 +7232,10 @@
       on the mesh <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-100>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|14<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>A
       joint limit and its identification>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-101><vspace|0.5fn>
+      <no-break><pageref|auto-101><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|14.1<space|2spc>The mesh and the viscosity
       can vanish together <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -6809,11 +7245,11 @@
       deterministic TASEP inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-103>>
 
-      <with|par-left|<quote|3tab>|Tilted product laws
+      <with|par-left|<quote|2tab>|Tilted product laws
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-104>>
 
-      <with|par-left|<quote|3tab>|Comparison at zero upward rate
+      <with|par-left|<quote|2tab>|Comparison at zero upward rate
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-105>>
 
@@ -6825,18 +7261,18 @@
       KPZ scaling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-107>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|15<space|2spc>What
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>What
       the observable equation determines>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-108><vspace|0.5fn>
+      <no-break><pageref|auto-108><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The remaining variance
+      <with|par-left|<quote|2tab>|The remaining variance
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-109>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-110><vspace|0.5fn>
+      <no-break><pageref|auto-110><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

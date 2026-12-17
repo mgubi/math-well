@@ -1,12 +1,8 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-  </hide-preamble>
-
   <doc-data|<doc-title|Local reconstruction of the directed
   landscape<next-line>from a single KPZ fixed
   point>|<doc-subtitle|Conditional resampling and the stationary
@@ -36,6 +32,180 @@
       force a common landscape for all runs up to Wiener null sets.
     </abstract>
   </abstract-data>
+
+  <\table-of-contents|toc>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>The
+    local inverse problem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-1><vspace|0.2fn>
+
+    <with|par-left|1tab|1.1<space|2spc>Relation to earlier results
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-2>>
+
+    <with|par-left|1tab|1.2<space|2spc>The estimate to be proved
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-3>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>Landscape
+    estimates and comparison profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-4><vspace|0.2fn>
+
+    <with|par-left|1tab|2.1<space|2spc>Bounds used below
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-5>>
+
+    <with|par-left|2tab|Order <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-6>>
+
+    <with|par-left|2tab|One slice <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7>>
+
+    <with|par-left|1tab|2.2<space|2spc>Two copies of the stationary horizon
+    pair <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-8>>
+
+    <with|par-left|2tab|Elementary Brownian bounds
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Resampling
+    from bounded observations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10><vspace|0.2fn>
+
+    <with|par-left|1tab|3.1<space|2spc>The subdivision and the coupling
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-11>>
+
+    <with|par-left|1tab|3.2<space|2spc>What the second evolution matches
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>Changing
+    a single transition> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-13><vspace|0.2fn>
+
+    <with|par-left|1tab|4.1<space|2spc>The covariance identity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-14>>
+
+    <with|par-left|1tab|4.2<space|2spc>Localising Brownian optimisers
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Two
+    nearby maxima> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16><vspace|0.2fn>
+
+    <with|par-left|2tab|The cone <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Comparison
+    with the observed height> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-18><vspace|0.2fn>
+
+    <with|par-left|2tab|Ordering the starting positions
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19>>
+
+    <with|par-left|2tab|The short transition
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-20>>
+
+    <with|par-left|2tab|When the test can change
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
+
+    <with|par-left|2tab|Summing the changes
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-22>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>From
+    Brownian inputs to landscape values> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-23><vspace|0.2fn>
+
+    <with|par-left|2tab|An envelope for the two profiles
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-24>>
+
+    <with|par-left|2tab|Probability of testing the start
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-25>>
+
+    <with|par-left|2tab|A deterministic function of the observations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Composition
+    inside an open region> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-27><vspace|0.2fn>
+
+    <with|par-left|1tab|8.1<space|2spc>Two geometric consequences of the
+    parabolic bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-28>>
+
+    <with|par-left|1tab|8.2<space|2spc>Reconstruction by finite maxima
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>A
+    flow on Brownian inputs> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30><vspace|0.2fn>
+
+    <with|par-left|1tab|9.1<space|2spc>Data and conclusion
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-31>>
+
+    <with|par-left|1tab|9.2<space|2spc>An order estimate with two random
+    inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-32>>
+
+    <with|par-left|2tab|Holding the tails fixed
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-33>>
+
+    <with|par-left|2tab|A shared pair of tails
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-34>>
+
+    <with|par-left|2tab|General inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-35>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Two
+    runs with the same randomness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-36><vspace|0.2fn>
+
+    <with|par-left|1tab|10.1<space|2spc>One replacement
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-37>>
+
+    <with|par-left|1tab|10.2<space|2spc>A bound at the two ends of the step
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-38>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>An
+    interior estimate and identification of the flow>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-39><vspace|0.2fn>
+
+    <with|par-left|2tab|The common past <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-40>>
+
+    <with|par-left|2tab|A route to an observation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-41>>
+
+    <with|par-left|2tab|Counting the cells
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-42>>
+
+    <with|par-left|1tab|11.1<space|2spc>Recovering the common randomness
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-43>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-44><vspace|0.2fn>
+  </table-of-contents>
 
   <section|The local inverse problem><label|sec:problem>
 
@@ -77,20 +247,22 @@
   recovering the unrestricted value between these points would ask a
   different question.
 
-  <\theorem>
-    <dueto|Local reconstruction><label|thm:local> For every deterministic
-    open <math|U> as above,
+  <\key-result>
+    <\theorem>
+      <dueto|Local reconstruction><label|thm:local> For every deterministic
+      open <math|U> as above,
 
-    <\equation>
-      \<sigma\><around|(|\<cal-L\><rsub|U><around|(|p,q|)>:p,q\<in\>U,s\<less\>t|)>\<subset\>\<sigma\><around|(|H<around|(|p|)>-H<around|(|q|)>:p,q\<in\>U|)><label|eq:fields>
-    </equation>
+      <\equation>
+        \<sigma\><around|(|\<cal-L\><rsub|U><around|(|p,q|)>:p,q\<in\>U,s\<less\>t|)>\<subset\>\<sigma\><around|(|H<around|(|p|)>-H<around|(|q|)>:p,q\<in\>U|)><label|eq:fields>
+      </equation>
 
-    after completion, where <math|H<around|(|x,s|)>=H<rsub|s><around|(|x|)>>.
-    For each such <math|p,q> a measurable rule using only increments within
-    compact rectangles in <math|U> recovers
-    <math|\<cal-L\><rsub|U><around|(|p,q|)>>. The rule is the same for all
-    the initial data in<nbsp><eqref|eq:fixed>.
-  </theorem>
+      after completion, where <math|H<around|(|x,s|)>=H<rsub|s><around|(|x|)>>.
+      For each such <math|p,q> a measurable rule using only increments within
+      compact rectangles in <math|U> recovers
+      <math|\<cal-L\><rsub|U><around|(|p,q|)>>. The rule is the same for all
+      the initial data in<nbsp><eqref|eq:fixed>.
+    </theorem>
+  </key-result>
 
   For a random input the assertion follows by conditioning from the one for
   each fixed <math|f>, since the rule is independent of <math|f>. The almost
@@ -1875,49 +2047,49 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|3|5>>
-    <associate|auto-11|<tuple|3.1|5>>
-    <associate|auto-12|<tuple|3.2|6>>
+    <associate|auto-1|<tuple|1|2>>
+    <associate|auto-10|<tuple|3|6>>
+    <associate|auto-11|<tuple|3.1|6>>
+    <associate|auto-12|<tuple|3.2|7>>
     <associate|auto-13|<tuple|4|7>>
-    <associate|auto-14|<tuple|4.1|7>>
+    <associate|auto-14|<tuple|4.1|8>>
     <associate|auto-15|<tuple|4.2|8>>
-    <associate|auto-16|<tuple|5|8>>
-    <associate|auto-17|<tuple|1|9>>
+    <associate|auto-16|<tuple|5|9>>
+    <associate|auto-17|<tuple|1|10>>
     <associate|auto-18|<tuple|6|10>>
     <associate|auto-19|<tuple|2|10>>
-    <associate|auto-2|<tuple|1.1|2>>
-    <associate|auto-20|<tuple|3|10>>
+    <associate|auto-2|<tuple|1.1|3>>
+    <associate|auto-20|<tuple|3|11>>
     <associate|auto-21|<tuple|4|11>>
     <associate|auto-22|<tuple|5|11>>
-    <associate|auto-23|<tuple|7|11>>
-    <associate|auto-24|<tuple|6|11>>
+    <associate|auto-23|<tuple|7|12>>
+    <associate|auto-24|<tuple|6|12>>
     <associate|auto-25|<tuple|7|12>>
-    <associate|auto-26|<tuple|8|12>>
-    <associate|auto-27|<tuple|8|12>>
+    <associate|auto-26|<tuple|8|13>>
+    <associate|auto-27|<tuple|8|13>>
     <associate|auto-28|<tuple|8.1|13>>
-    <associate|auto-29|<tuple|8.2|13>>
-    <associate|auto-3|<tuple|1.2|2>>
-    <associate|auto-30|<tuple|9|14>>
-    <associate|auto-31|<tuple|9.1|14>>
-    <associate|auto-32|<tuple|9.2|15>>
+    <associate|auto-29|<tuple|8.2|14>>
+    <associate|auto-3|<tuple|1.2|3>>
+    <associate|auto-30|<tuple|9|15>>
+    <associate|auto-31|<tuple|9.1|15>>
+    <associate|auto-32|<tuple|9.2|16>>
     <associate|auto-33|<tuple|1|16>>
     <associate|auto-34|<tuple|2|17>>
     <associate|auto-35|<tuple|3|17>>
     <associate|auto-36|<tuple|10|17>>
-    <associate|auto-37|<tuple|10.1|17>>
+    <associate|auto-37|<tuple|10.1|18>>
     <associate|auto-38|<tuple|10.2|18>>
     <associate|auto-39|<tuple|11|19>>
-    <associate|auto-4|<tuple|2|3>>
-    <associate|auto-40|<tuple|1|19>>
-    <associate|auto-41|<tuple|2|19>>
-    <associate|auto-42|<tuple|3|19>>
-    <associate|auto-43|<tuple|11.1|20>>
+    <associate|auto-4|<tuple|2|4>>
+    <associate|auto-40|<tuple|1|20>>
+    <associate|auto-41|<tuple|2|20>>
+    <associate|auto-42|<tuple|3|20>>
+    <associate|auto-43|<tuple|11.1|21>>
     <associate|auto-44|<tuple|11.1|21>>
-    <associate|auto-5|<tuple|2.1|3>>
+    <associate|auto-5|<tuple|2.1|4>>
     <associate|auto-6|<tuple|1|4>>
     <associate|auto-7|<tuple|2|4>>
-    <associate|auto-8|<tuple|2.2|4>>
+    <associate|auto-8|<tuple|2.2|5>>
     <associate|auto-9|<tuple|1|5>>
     <associate|bib-BSS|<tuple|BSS|21>>
     <associate|bib-Bh|<tuple|Bh|21>>
@@ -1927,63 +2099,63 @@
     <associate|bib-K|<tuple|K|21>>
     <associate|bib-R|<tuple|R|21>>
     <associate|cor:strip|<tuple|1.2|2>>
-    <associate|eq:FminusG|<tuple|10.5|18>>
-    <associate|eq:barriers|<tuple|5.3|9>>
+    <associate|eq:FminusG|<tuple|10.5|19>>
+    <associate|eq:barriers|<tuple|5.3|10>>
     <associate|eq:bmod|<tuple|2.9|5>>
-    <associate|eq:boundary|<tuple|4.5|8>>
+    <associate|eq:boundary|<tuple|4.5|9>>
     <associate|eq:cocycle|<tuple|9.2|15>>
-    <associate|eq:common|<tuple|9.4|15>>
-    <associate|eq:coupled|<tuple|7.3|12>>
-    <associate|eq:dpm|<tuple|2.8|4>>
-    <associate|eq:drift|<tuple|2.6|4>>
+    <associate|eq:common|<tuple|9.4|16>>
+    <associate|eq:coupled|<tuple|7.3|13>>
+    <associate|eq:dpm|<tuple|2.8|5>>
+    <associate|eq:drift|<tuple|2.6|5>>
     <associate|eq:dygeo|<tuple|8.2|13>>
-    <associate|eq:envelope|<tuple|7.1|11>>
-    <associate|eq:exc|<tuple|3.4|6>>
-    <associate|eq:fields|<tuple|1.3|1>>
-    <associate|eq:firstchange|<tuple|10.4|18>>
-    <associate|eq:fixed|<tuple|1.1|1>>
-    <associate|eq:flowdiff|<tuple|10.2|17>>
+    <associate|eq:envelope|<tuple|7.1|12>>
+    <associate|eq:exc|<tuple|3.4|7>>
+    <associate|eq:fields|<tuple|1.3|2>>
+    <associate|eq:firstchange|<tuple|10.4|19>>
+    <associate|eq:fixed|<tuple|1.1|2>>
+    <associate|eq:flowdiff|<tuple|10.2|18>>
     <associate|eq:flowparams|<tuple|10.3|18>>
     <associate|eq:force|<tuple|7.2|12>>
-    <associate|eq:formula|<tuple|8.3|13>>
-    <associate|eq:future|<tuple|5.1|8>>
+    <associate|eq:formula|<tuple|8.3|14>>
+    <associate|eq:future|<tuple|5.1|9>>
     <associate|eq:gain|<tuple|6.6|11>>
     <associate|eq:gap|<tuple|6.5|11>>
-    <associate|eq:growth|<tuple|2.3|3>>
-    <associate|eq:horizon|<tuple|2.7|4>>
+    <associate|eq:growth|<tuple|2.3|4>>
+    <associate|eq:horizon|<tuple|2.7|5>>
     <associate|eq:innerorder|<tuple|9.7|16>>
     <associate|eq:inside|<tuple|4.3|8>>
-    <associate|eq:match|<tuple|3.5|6>>
-    <associate|eq:mod|<tuple|2.2|3>>
+    <associate|eq:match|<tuple|3.5|7>>
+    <associate|eq:mod|<tuple|2.2|4>>
     <associate|eq:monge|<tuple|2.4|4>>
-    <associate|eq:one|<tuple|3.2|5>>
+    <associate|eq:one|<tuple|3.2|6>>
     <associate|eq:onelaw|<tuple|9.1|15>>
     <associate|eq:order|<tuple|2.5|4>>
     <associate|eq:orderabs|<tuple|9.6|16>>
-    <associate|eq:orderloss|<tuple|9.5|15>>
-    <associate|eq:osc|<tuple|6.4|10>>
+    <associate|eq:orderloss|<tuple|9.5|16>>
+    <associate|eq:osc|<tuple|6.4|11>>
     <associate|eq:pair|<tuple|3.3|6>>
-    <associate|eq:par|<tuple|2.1|3>>
+    <associate|eq:par|<tuple|2.1|4>>
     <associate|eq:record|<tuple|5.2|9>>
-    <associate|eq:restricted|<tuple|1.2|1>>
+    <associate|eq:restricted|<tuple|1.2|2>>
     <associate|eq:secondchange|<tuple|11.1|19>>
     <associate|eq:shiftorder|<tuple|9.3|15>>
     <associate|eq:short|<tuple|1.5|3>>
     <associate|eq:shortB|<tuple|4.4|8>>
-    <associate|eq:shortdist|<tuple|6.3|10>>
-    <associate|eq:stepcouple|<tuple|10.1|17>>
+    <associate|eq:shortdist|<tuple|6.3|11>>
+    <associate|eq:stepcouple|<tuple|10.1|18>>
     <associate|eq:strip|<tuple|1.4|2>>
-    <associate|eq:tel|<tuple|4.2|7>>
+    <associate|eq:tel|<tuple|4.2|8>>
     <associate|eq:test|<tuple|4.1|7>>
     <associate|eq:testerr|<tuple|6.1|10>>
-    <associate|eq:times|<tuple|3.1|5>>
-    <associate|eq:trapped|<tuple|6.2|10>>
+    <associate|eq:times|<tuple|3.1|6>>
+    <associate|eq:trapped|<tuple|6.2|11>>
     <associate|eq:tube|<tuple|8.1|13>>
-    <associate|eq:unroll|<tuple|3.6|6>>
-    <associate|lem:cov|<tuple|4.1|7>>
-    <associate|lem:firstchange|<tuple|10.2|18>>
-    <associate|lem:match|<tuple|3.1|6>>
-    <associate|lem:orderloss|<tuple|9.2|15>>
+    <associate|eq:unroll|<tuple|3.6|7>>
+    <associate|lem:cov|<tuple|4.1|8>>
+    <associate|lem:firstchange|<tuple|10.2|19>>
+    <associate|lem:match|<tuple|3.1|7>>
+    <associate|lem:orderloss|<tuple|9.2|16>>
     <associate|lem:record|<tuple|5.1|9>>
     <associate|lem:secondchange|<tuple|11.1|19>>
     <associate|prop:pairflow|<tuple|10.1|17>>
@@ -1991,17 +2163,17 @@
     <associate|prop:test|<tuple|6.1|10>>
     <associate|sec:change|<tuple|4|7>>
     <associate|sec:comparison|<tuple|6|10>>
-    <associate|sec:flow|<tuple|9|14>>
+    <associate|sec:flow|<tuple|9|15>>
     <associate|sec:flowend|<tuple|11|19>>
-    <associate|sec:geometry|<tuple|2|3>>
-    <associate|sec:paths|<tuple|8|12>>
-    <associate|sec:problem|<tuple|1|1>>
-    <associate|sec:records|<tuple|5|8>>
-    <associate|sec:resample|<tuple|3|5>>
+    <associate|sec:geometry|<tuple|2|4>>
+    <associate|sec:paths|<tuple|8|13>>
+    <associate|sec:problem|<tuple|1|2>>
+    <associate|sec:records|<tuple|5|9>>
+    <associate|sec:resample|<tuple|3|6>>
     <associate|sec:two|<tuple|10|17>>
-    <associate|sec:values|<tuple|7|11>>
-    <associate|thm:flow|<tuple|9.1|15>>
-    <associate|thm:local|<tuple|1.1|1>>
+    <associate|sec:values|<tuple|7|12>>
+    <associate|thm:flow|<tuple|9.1|16>>
+    <associate|thm:local|<tuple|1.1|2>>
   </collection>
 </references>
 
@@ -2045,9 +2217,9 @@
       R
     </associate>
     <\associate|toc>
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
       local inverse problem> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|1.1<space|2spc>Relation to earlier results
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2057,18 +2229,18 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Landscape
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>Landscape
       estimates and comparison profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.5fn>
+      <no-break><pageref|auto-4><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Bounds used below
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-5>>
 
-      <with|par-left|<quote|3tab>|Order <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|2tab>|Order <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <with|par-left|<quote|3tab>|One slice
+      <with|par-left|<quote|2tab>|One slice
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-7>>
 
@@ -2076,13 +2248,13 @@
       horizon pair <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-8>>
 
-      <with|par-left|<quote|3tab>|Elementary Brownian bounds
+      <with|par-left|<quote|2tab>|Elementary Brownian bounds
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Resampling
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Resampling
       from bounded observations> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.5fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>The subdivision and the
       coupling <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2092,9 +2264,9 @@
       matches <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>Changing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>Changing
       a single transition> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.5fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>The covariance identity
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2104,54 +2276,54 @@
       optimisers <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Two
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Two
       nearby maxima> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.5fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The cone
+      <with|par-left|<quote|2tab>|The cone
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Comparison
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Comparison
       with the observed height> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.5fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Ordering the starting positions
+      <with|par-left|<quote|2tab>|Ordering the starting positions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19>>
 
-      <with|par-left|<quote|3tab>|The short transition
+      <with|par-left|<quote|2tab>|The short transition
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
-      <with|par-left|<quote|3tab>|When the test can change
+      <with|par-left|<quote|2tab>|When the test can change
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
 
-      <with|par-left|<quote|3tab>|Summing the changes
+      <with|par-left|<quote|2tab>|Summing the changes
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>From
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>From
       Brownian inputs to landscape values>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.5fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|An envelope for the two profiles
+      <with|par-left|<quote|2tab>|An envelope for the two profiles
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <with|par-left|<quote|3tab>|Probability of testing the start
+      <with|par-left|<quote|2tab>|Probability of testing the start
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
-      <with|par-left|<quote|3tab>|A deterministic function of the
+      <with|par-left|<quote|2tab>|A deterministic function of the
       observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>Composition
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Composition
       inside an open region> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.5fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|8.1<space|2spc>Two geometric consequences
       of the parabolic bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2161,9 +2333,9 @@
       maxima <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-29>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>A
       flow on Brownian inputs> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30><vspace|0.5fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|9.1<space|2spc>Data and conclusion
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2173,21 +2345,21 @@
       random inputs <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-32>>
 
-      <with|par-left|<quote|3tab>|Holding the tails fixed
+      <with|par-left|<quote|2tab>|Holding the tails fixed
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-33>>
 
-      <with|par-left|<quote|3tab>|A shared pair of tails
+      <with|par-left|<quote|2tab>|A shared pair of tails
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-34>>
 
-      <with|par-left|<quote|3tab>|General inputs
+      <with|par-left|<quote|2tab>|General inputs
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-35>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>Two
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Two
       runs with the same randomness> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36><vspace|0.5fn>
+      <no-break><pageref|auto-36><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>One replacement
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -2197,20 +2369,20 @@
       the step <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-38>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|11<space|2spc>An
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>An
       interior estimate and identification of the flow>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39><vspace|0.5fn>
+      <no-break><pageref|auto-39><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The common past
+      <with|par-left|<quote|2tab>|The common past
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-40>>
 
-      <with|par-left|<quote|3tab>|A route to an observation
+      <with|par-left|<quote|2tab>|A route to an observation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-41>>
 
-      <with|par-left|<quote|3tab>|Counting the cells
+      <with|par-left|<quote|2tab>|Counting the cells
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-42>>
 
@@ -2218,9 +2390,9 @@
       randomness <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-43>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-44><vspace|0.5fn>
+      <no-break><pageref|auto-44><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

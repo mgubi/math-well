@@ -1,12 +1,8 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-  </hide-preamble>
-
   <doc-data|<doc-title|Reading a Brownian profile<next-line>from the spatial
   bracket>|<doc-subtitle|An inverse theorem for the noise of the KPZ fixed
   point>|<doc-date|17 December 2026 \U research draft>>
@@ -27,6 +23,127 @@
       prescribed white noise in a coordinate that changes with the state.
     </abstract>
   </abstract-data>
+
+  <\table-of-contents|toc>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>What
+    does the bracket observe?> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-1><vspace|0.2fn>
+
+    <with|par-left|2tab|Strategy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-2>>
+
+    <with|par-left|2tab|Application in physical time
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-3>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>One
+    Brownian comparison> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-4><vspace|0.2fn>
+
+    <with|par-left|1tab|2.1<space|2spc>Positive Brownian paths
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-5>>
+
+    <with|par-left|1tab|2.2<space|2spc>The profile at a maximum
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-6>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Two
+    comparisons on a cell> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7><vspace|0.2fn>
+
+    <with|par-left|1tab|3.1<space|2spc>Inputs from the two-comparison
+    calculation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-8>>
+
+    <with|par-left|1tab|3.2<space|2spc>Rescaling a mass
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>Removing
+    a common continuation probability> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10><vspace|0.2fn>
+
+    <with|par-left|1tab|4.1<space|2spc>Gaps at a cut
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-11>>
+
+    <with|par-left|1tab|4.2<space|2spc>The comparison estimate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
+
+    <with|par-left|2tab|First condition at distance two
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-13>>
+
+    <with|par-left|2tab|Controlling the large gaps
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-14>>
+
+    <with|par-left|2tab|Passing the norm inequality through weak limits
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
+    <with|par-left|2tab|Averaging over the exterior
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>A
+    single comparison on each side> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Convergence
+    of the truncated sums> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-18><vspace|0.2fn>
+
+    <with|par-left|2tab|Two separated positions
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19>>
+
+    <with|par-left|2tab|A uniform bound <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-20>>
+
+    <with|par-left|2tab|Convergence on one probability space
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Second
+    moments of the original masses> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-22><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>A
+    maximum principle for the intensity> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-23><vspace|0.2fn>
+
+    <with|par-left|2tab|Enlarging the interval
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-24>>
+
+    <with|par-left|2tab|The oscillation conditional on a win
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-25>>
+
+    <with|par-left|2tab|A small smooth change
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Stationarity
+    fixes the profile> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-27><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>The
+    current and its spatial martingale noise>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-28><vspace|0.2fn>
+
+    <with|par-left|1tab|10.1<space|2spc>Application to the stationary fixed
+    point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30><vspace|0.2fn>
+  </table-of-contents>
 
   <section|What does the bracket observe?><label|sec:intro>
 
@@ -59,18 +176,20 @@
   no spatial density to read at an ordinary fixed location. Our main result
   concerns just Brownian motion in space.
 
-  <\theorem>
-    <dueto|Inverse on Wiener space><label|thm:inverse> There is a Borel map
-    <math|\<cal-I\>> from locally finite positive measures on the line to
-    <math|E> such that
+  <\key-result>
+    <\theorem>
+      <dueto|Inverse on Wiener space><label|thm:inverse> There is a Borel map
+      <math|\<cal-I\>> from locally finite positive measures on the line to
+      <math|E> such that
 
-    <\equation>
-      \<cal-I\><around|(|A<around|(|F,\<cdot\>|)>|)>=F<space|2em><text|almost
-      surely>.<label|eq:inverse>
-    </equation>
+      <\equation>
+        \<cal-I\><around|(|A<around|(|F,\<cdot\>|)>|)>=F<space|2em><text|almost
+        surely>.<label|eq:inverse>
+      </equation>
 
-    Thus <math|A> is injective on a Borel set of full Wiener measure.
-  </theorem>
+      Thus <math|A> is injective on a Borel set of full Wiener measure.
+    </theorem>
+  </key-result>
 
   We give the intermediate observation explicitly. For a continuous function
   <math|g> let <math|\<cal-P\><around|(|g|)>> consist of the <math|x> for
@@ -1452,97 +1571,97 @@
     <associate|auto-1|<tuple|1|1>>
     <associate|auto-10|<tuple|4|6>>
     <associate|auto-11|<tuple|4.1|6>>
-    <associate|auto-12|<tuple|4.2|6>>
-    <associate|auto-13|<tuple|1|6>>
+    <associate|auto-12|<tuple|4.2|7>>
+    <associate|auto-13|<tuple|1|7>>
     <associate|auto-14|<tuple|2|7>>
-    <associate|auto-15|<tuple|3|7>>
-    <associate|auto-16|<tuple|4|7>>
+    <associate|auto-15|<tuple|3|8>>
+    <associate|auto-16|<tuple|4|8>>
     <associate|auto-17|<tuple|5|8>>
-    <associate|auto-18|<tuple|6|9>>
-    <associate|auto-19|<tuple|5|9>>
+    <associate|auto-18|<tuple|6|10>>
+    <associate|auto-19|<tuple|5|10>>
     <associate|auto-2|<tuple|1|2>>
     <associate|auto-20|<tuple|6|10>>
-    <associate|auto-21|<tuple|7|10>>
+    <associate|auto-21|<tuple|7|11>>
     <associate|auto-22|<tuple|7|11>>
-    <associate|auto-23|<tuple|8|12>>
-    <associate|auto-24|<tuple|8|12>>
-    <associate|auto-25|<tuple|9|13>>
-    <associate|auto-26|<tuple|10|13>>
-    <associate|auto-27|<tuple|9|14>>
-    <associate|auto-28|<tuple|10|15>>
-    <associate|auto-29|<tuple|10.1|16>>
+    <associate|auto-23|<tuple|8|13>>
+    <associate|auto-24|<tuple|8|13>>
+    <associate|auto-25|<tuple|9|14>>
+    <associate|auto-26|<tuple|10|14>>
+    <associate|auto-27|<tuple|9|15>>
+    <associate|auto-28|<tuple|10|16>>
+    <associate|auto-29|<tuple|10.1|17>>
     <associate|auto-3|<tuple|2|2>>
     <associate|auto-30|<tuple|10.2|17>>
-    <associate|auto-4|<tuple|2|2>>
+    <associate|auto-4|<tuple|2|3>>
     <associate|auto-5|<tuple|2.1|3>>
-    <associate|auto-6|<tuple|2.2|3>>
+    <associate|auto-6|<tuple|2.2|4>>
     <associate|auto-7|<tuple|3|4>>
-    <associate|auto-8|<tuple|3.1|4>>
-    <associate|auto-9|<tuple|3.2|5>>
+    <associate|auto-8|<tuple|3.1|5>>
+    <associate|auto-9|<tuple|3.2|6>>
     <associate|bib-C|<tuple|C|17>>
     <associate|bib-K|<tuple|K|17>>
     <associate|bib-N|<tuple|N|17>>
     <associate|bib-S|<tuple|S|17>>
     <associate|eq:A|<tuple|1.1|1>>
-    <associate|eq:B|<tuple|3.1|4>>
-    <associate|eq:Bmean|<tuple|3.2|5>>
+    <associate|eq:B|<tuple|3.1|5>>
+    <associate|eq:Bmean|<tuple|3.2|6>>
     <associate|eq:Cstar|<tuple|6.5|11>>
     <associate|eq:R|<tuple|4.2|6>>
     <associate|eq:T|<tuple|5.1|8>>
     <associate|eq:Terror|<tuple|5.2|8>>
-    <associate|eq:Tlimit|<tuple|6.1|9>>
-    <associate|eq:bounds|<tuple|3.3|5>>
-    <associate|eq:bracket|<tuple|10.1|15>>
+    <associate|eq:Tlimit|<tuple|6.1|10>>
+    <associate|eq:bounds|<tuple|3.3|6>>
+    <associate|eq:bracket|<tuple|10.1|16>>
     <associate|eq:clock|<tuple|1.5|2>>
-    <associate|eq:cm|<tuple|8.4|13>>
-    <associate|eq:conditional|<tuple|8.3|13>>
-    <associate|eq:constant|<tuple|5.4|8>>
-    <associate|eq:cross|<tuple|6.2|9>>
+    <associate|eq:cm|<tuple|8.4|14>>
+    <associate|eq:conditional|<tuple|8.3|14>>
+    <associate|eq:constant|<tuple|5.4|9>>
+    <associate|eq:cross|<tuple|6.2|10>>
     <associate|eq:cut|<tuple|4.5|7>>
-    <associate|eq:cutnorm|<tuple|4.7|7>>
-    <associate|eq:diag|<tuple|7.1|11>>
-    <associate|eq:factor|<tuple|4.4|6>>
-    <associate|eq:fields|<tuple|10.2|16>>
-    <associate|eq:first|<tuple|5.3|8>>
+    <associate|eq:cutnorm|<tuple|4.7|8>>
+    <associate|eq:diag|<tuple|7.1|12>>
+    <associate|eq:factor|<tuple|4.4|7>>
+    <associate|eq:fields|<tuple|10.2|17>>
+    <associate|eq:first|<tuple|5.3|9>>
     <associate|eq:gain|<tuple|8.5|14>>
-    <associate|eq:inverse|<tuple|1.2|1>>
-    <associate|eq:kappa|<tuple|1.3|1>>
+    <associate|eq:inverse|<tuple|1.2|2>>
+    <associate|eq:kappa|<tuple|1.3|2>>
     <associate|eq:killed|<tuple|2.2|3>>
     <associate|eq:large|<tuple|4.6|7>>
     <associate|eq:meander|<tuple|2.3|3>>
-    <associate|eq:mixed|<tuple|6.4|10>>
-    <associate|eq:pairS|<tuple|7.2|11>>
-    <associate|eq:perturb|<tuple|8.2|12>>
+    <associate|eq:mixed|<tuple|6.4|11>>
+    <associate|eq:pairS|<tuple|7.2|12>>
+    <associate|eq:perturb|<tuple|8.2|13>>
     <associate|eq:q|<tuple|4.1|6>>
-    <associate|eq:quasi|<tuple|9.1|14>>
-    <associate|eq:ratio|<tuple|8.1|12>>
-    <associate|eq:rest|<tuple|4.3|6>>
+    <associate|eq:quasi|<tuple|9.1|15>>
+    <associate|eq:ratio|<tuple|8.1|13>>
+    <associate|eq:rest|<tuple|4.3|7>>
     <associate|eq:root|<tuple|1.4|2>>
-    <associate|eq:sandwich|<tuple|2.1|2>>
-    <associate|eq:single|<tuple|2.4|3>>
+    <associate|eq:sandwich|<tuple|2.1|3>>
+    <associate|eq:single|<tuple|2.4|4>>
     <associate|eq:singlebound|<tuple|6.3|10>>
-    <associate|eq:split|<tuple|2.5|3>>
-    <associate|eq:sumq|<tuple|7.3|11>>
-    <associate|lem:B|<tuple|3.1|5>>
-    <associate|lem:diag|<tuple|7.1|11>>
-    <associate|lem:first|<tuple|5.1|8>>
-    <associate|lem:ratio|<tuple|8.1|12>>
-    <associate|lem:single|<tuple|2.1|3>>
-    <associate|prop:factor|<tuple|4.1|6>>
+    <associate|eq:split|<tuple|2.5|4>>
+    <associate|eq:sumq|<tuple|7.3|12>>
+    <associate|lem:B|<tuple|3.1|6>>
+    <associate|lem:diag|<tuple|7.1|12>>
+    <associate|lem:first|<tuple|5.1|9>>
+    <associate|lem:ratio|<tuple|8.1|13>>
+    <associate|lem:single|<tuple|2.1|4>>
+    <associate|prop:factor|<tuple|4.1|7>>
     <associate|prop:max|<tuple|8.2|14>>
-    <associate|prop:truncated|<tuple|6.1|9>>
-    <associate|sec:application|<tuple|10|15>>
+    <associate|prop:truncated|<tuple|6.1|10>>
+    <associate|sec:application|<tuple|10|16>>
     <associate|sec:continue|<tuple|4|6>>
     <associate|sec:intro|<tuple|1|1>>
     <associate|sec:marked|<tuple|5|8>>
-    <associate|sec:maximum|<tuple|8|12>>
-    <associate|sec:one|<tuple|2|2>>
-    <associate|sec:pair|<tuple|6|9>>
+    <associate|sec:maximum|<tuple|8|13>>
+    <associate|sec:one|<tuple|2|3>>
+    <associate|sec:pair|<tuple|6|10>>
     <associate|sec:second|<tuple|7|11>>
-    <associate|sec:stationary|<tuple|9|14>>
+    <associate|sec:stationary|<tuple|9|15>>
     <associate|sec:two|<tuple|3|4>>
-    <associate|thm:inverse|<tuple|1.1|1>>
-    <associate|thm:path|<tuple|10.1|15>>
+    <associate|thm:inverse|<tuple|1.1|2>>
+    <associate|thm:path|<tuple|10.1|16>>
     <associate|thm:root|<tuple|1.2|2>>
   </collection>
 </references>
@@ -1579,21 +1698,21 @@
       S
     </associate>
     <\associate|toc>
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>What
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>What
       does the bracket observe?> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Strategy
+      <with|par-left|<quote|2tab>|Strategy
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2>>
 
-      <with|par-left|<quote|3tab>|Application in physical time
+      <with|par-left|<quote|2tab>|Application in physical time
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>One
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>One
       Brownian comparison> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.5fn>
+      <no-break><pageref|auto-4><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Positive Brownian paths
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1603,9 +1722,9 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Two
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Two
       comparisons on a cell> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7><vspace|0.5fn>
+      <no-break><pageref|auto-7><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>Inputs from the
       two-comparison calculation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1615,9 +1734,9 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>Removing
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>Removing
       a common continuation probability> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.5fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>Gaps at a cut
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1627,79 +1746,79 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <with|par-left|<quote|3tab>|First condition at distance two
+      <with|par-left|<quote|2tab>|First condition at distance two
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-13>>
 
-      <with|par-left|<quote|3tab>|Controlling the large gaps
+      <with|par-left|<quote|2tab>|Controlling the large gaps
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-14>>
 
-      <with|par-left|<quote|3tab>|Passing the norm inequality through weak
+      <with|par-left|<quote|2tab>|Passing the norm inequality through weak
       limits <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-15>>
 
-      <with|par-left|<quote|3tab>|Averaging over the exterior
+      <with|par-left|<quote|2tab>|Averaging over the exterior
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-16>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>A
       single comparison on each side> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17><vspace|0.5fn>
+      <no-break><pageref|auto-17><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Convergence
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Convergence
       of the truncated sums> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.5fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Two separated positions
+      <with|par-left|<quote|2tab>|Two separated positions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19>>
 
-      <with|par-left|<quote|3tab>|A uniform bound
+      <with|par-left|<quote|2tab>|A uniform bound
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
-      <with|par-left|<quote|3tab>|Convergence on one probability space
+      <with|par-left|<quote|2tab>|Convergence on one probability space
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>Second
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Second
       moments of the original masses> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22><vspace|0.5fn>
+      <no-break><pageref|auto-22><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>A
       maximum principle for the intensity>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23><vspace|0.5fn>
+      <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|Enlarging the interval
+      <with|par-left|<quote|2tab>|Enlarging the interval
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <with|par-left|<quote|3tab>|The oscillation conditional on a win
+      <with|par-left|<quote|2tab>|The oscillation conditional on a win
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
-      <with|par-left|<quote|3tab>|A small smooth change
+      <with|par-left|<quote|2tab>|A small smooth change
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-26>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|9<space|2spc>Stationarity
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Stationarity
       fixes the profile> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27><vspace|0.5fn>
+      <no-break><pageref|auto-27><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|10<space|2spc>The
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>The
       current and its spatial martingale noise>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28><vspace|0.5fn>
+      <no-break><pageref|auto-28><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>Application to the
       stationary fixed point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-29>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30><vspace|0.5fn>
+      <no-break><pageref|auto-30><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -1,12 +1,8 @@
 <TeXmacs|2.1.5>
 
-<style|<tuple|article|number-long-article|british>>
+<style|<tuple|article|number-long-article|british|preview-ref|stochfieldsopedia>>
 
 <\body>
-  <\hide-preamble>
-    <assign|paragraph-post-sep|<macro|.<sectional-sep>>>
-  </hide-preamble>
-
   <doc-data|<doc-title|The origin of the white noise<next-line>for the KPZ
   fixed point>|<doc-subtitle|An obstruction to pathwise uniqueness for
   stochastic observables>|<doc-date|17 December 2026 \U research draft>>
@@ -30,6 +26,109 @@
       to every choice of origin.
     </abstract>
   </abstract-data>
+
+  <\table-of-contents|toc>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|1<space|2spc>Which
+    noise is prescribed?> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-1><vspace|0.2fn>
+
+    <with|par-left|1tab|1.1<space|2spc>The observable equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-2>>
+
+    <with|par-left|1tab|1.2<space|2spc>Why a small translation matters
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-3>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>Spatial
+    prediction and a coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-4><vspace|0.2fn>
+
+    <with|par-left|1tab|2.1<space|2spc>Inputs on one trajectory
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-5>>
+
+    <with|par-left|1tab|2.2<space|2spc>Two copies with some white noise in
+    common <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-6>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>Many
+    local predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7><vspace|0.2fn>
+
+    <with|par-left|1tab|3.1<space|2spc>One unit experiment
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-8>>
+
+    <with|par-left|1tab|3.2<space|2spc>The array on a short strip
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>A
+    consequence of agreement> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10><vspace|0.2fn>
+
+    <with|par-left|2tab|The martingale term
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-11>>
+
+    <with|par-left|2tab|The increasing term
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-12>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Encoding
+    a list of heights in one translation>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-13><vspace|0.2fn>
+
+    <with|par-left|1tab|5.1<space|2spc>The list
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-14>>
+
+    <with|par-left|1tab|5.2<space|2spc>A singular continuous step
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-15>>
+
+    <with|par-left|1tab|5.3<space|2spc>A smooth step
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-16>>
+
+    <with|par-left|1tab|5.4<space|2spc>Regularity in the input
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-17>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Disjoint
+    white regions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-18><vspace|0.2fn>
+
+    <with|par-left|1tab|6.1<space|2spc>Keeping the earlier digits for a short
+    time <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-19>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Comparison
+    across scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-20><vspace|0.2fn>
+
+    <with|par-left|2tab|The comparison on one strip
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-21>>
+
+    <with|par-left|2tab|The same prescribed white noise
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-22>>
+
+    <with|par-left|1tab|7.1<space|2spc>Consequence for the kinetic
+    observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-23>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>An
+    obstruction to order preservation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-24><vspace|0.2fn>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-25><vspace|0.2fn>
+  </table-of-contents>
 
   <section|Which noise is prescribed?><label|sec:intro>
 
@@ -121,28 +220,31 @@
   the filtration of the solution. A strong solution here would be adapted to
   the completed filtration of the initial state and this white noise.
 
-  <\theorem>
-    <dueto|A translation with no strong solution><label|thm:shift> Given
-    <math|0\<less\>\<epsilon\>\<less\>1> and
-    <math|0\<less\>\<alpha\>\<less\>1>, there is a nonnegative <math|c> with
-    <math|<around|\<\|\|\>|c|\<\|\|\>><rsub|\<infty\>>+<around|[|c|]><rsub|\<alpha\>>\<less\>\<epsilon\>>
-    such that the following holds on every interval <math|<around|[|0,T|]>>,
-    <math|T\<gtr\>0>. For every fixed <math|0\<less\>t\<leqslant\>T> and
-    <math|d\<gtr\>0>, the conditional law of
+  <\key-result>
+    <\theorem>
+      <dueto|A translation with no strong solution><label|thm:shift> Given
+      <math|0\<less\>\<epsilon\>\<less\>1> and
+      <math|0\<less\>\<alpha\>\<less\>1>, there is a nonnegative <math|c>
+      with <math|<around|\<\|\|\>|c|\<\|\|\>><rsub|\<infty\>>+<around|[|c|]><rsub|\<alpha\>>\<less\>\<epsilon\>>
+      such that the following holds on every interval
+      <math|<around|[|0,T|]>>, <math|T\<gtr\>0>. For every fixed
+      <math|0\<less\>t\<leqslant\>T> and <math|d\<gtr\>0>, the conditional
+      law of
 
-    <\equation>
-      X<rsub|t><around|\||<rsub|<around|[|0,d|]>><space|1em><text|given><space|1em>X<rsub|0>,\<cal-W\><rsup|c>|\|><rsub|<around|[|0,T|]>\<times\>\<bbb-R\>><label|eq:observation>
-    </equation>
+      <\equation>
+        X<rsub|t><around|\||<rsub|<around|[|0,d|]>><space|1em><text|given><space|1em>X<rsub|0>,\<cal-W\><rsup|c>|\|><rsub|<around|[|0,T|]>\<times\>\<bbb-R\>><label|eq:observation>
+      </equation>
 
-    has no atoms almost surely. In particular there is no strong solution and
-    pathwise uniqueness fails.
+      has no atoms almost surely. In particular there is no strong solution
+      and pathwise uniqueness fails.
 
-    The function <math|c> is increasing in the pointwise order on pinned
-    profiles. It uses only a countable set of positions in
-    <math|<around|(|0,\<epsilon\>|)>> with zero as their only accumulation
-    point. It is globally Hölder of every order strictly between zero and
-    one.
-  </theorem>
+      The function <math|c> is increasing in the pointwise order on pinned
+      profiles. It uses only a countable set of positions in
+      <math|<around|(|0,\<epsilon\>|)>> with zero as their only accumulation
+      point. It is globally Hölder of every order strictly between zero and
+      one.
+    </theorem>
+  </key-result>
 
   Here <math|<around|[|c|]><rsub|\<alpha\>>> denotes the global Hölder
   seminorm for <math|<around|\<\|\|\>|\<cdot\>|\<\|\|\>><rsub|E>>. The next
@@ -1197,7 +1299,7 @@
     <associate|auto-10|<tuple|4|6>>
     <associate|auto-11|<tuple|1|7>>
     <associate|auto-12|<tuple|2|7>>
-    <associate|auto-13|<tuple|5|7>>
+    <associate|auto-13|<tuple|5|8>>
     <associate|auto-14|<tuple|5.1|8>>
     <associate|auto-15|<tuple|5.2|8>>
     <associate|auto-16|<tuple|5.3|9>>
@@ -1205,19 +1307,19 @@
     <associate|auto-18|<tuple|6|9>>
     <associate|auto-19|<tuple|6.1|10>>
     <associate|auto-2|<tuple|1.1|2>>
-    <associate|auto-20|<tuple|7|10>>
+    <associate|auto-20|<tuple|7|11>>
     <associate|auto-21|<tuple|1|11>>
     <associate|auto-22|<tuple|2|11>>
     <associate|auto-23|<tuple|7.1|12>>
     <associate|auto-24|<tuple|8|12>>
     <associate|auto-25|<tuple|8.2|14>>
-    <associate|auto-3|<tuple|1.2|2>>
+    <associate|auto-3|<tuple|1.2|3>>
     <associate|auto-4|<tuple|2|3>>
     <associate|auto-5|<tuple|2.1|3>>
     <associate|auto-6|<tuple|2.2|4>>
     <associate|auto-7|<tuple|3|5>>
     <associate|auto-8|<tuple|3.1|5>>
-    <associate|auto-9|<tuple|3.2|5>>
+    <associate|auto-9|<tuple|3.2|6>>
     <associate|bib-A|<tuple|A|14>>
     <associate|bib-C|<tuple|C|14>>
     <associate|bib-DOV|<tuple|DOV|14>>
@@ -1236,37 +1338,37 @@
     <associate|eq:G|<tuple|3.4|6>>
     <associate|eq:a|<tuple|3.1|5>>
     <associate|eq:an|<tuple|3.5|6>>
-    <associate|eq:band|<tuple|6.4|9>>
+    <associate|eq:band|<tuple|6.4|10>>
     <associate|eq:c|<tuple|5.4|8>>
     <associate|eq:codeagree|<tuple|5.3|8>>
     <associate|eq:collision|<tuple|4.1|6>>
     <associate|eq:collisionlimit|<tuple|7.4|11>>
-    <associate|eq:coordinate|<tuple|1.3|1>>
+    <associate|eq:coordinate|<tuple|1.3|2>>
     <associate|eq:coupling|<tuple|2.3|4>>
     <associate|eq:digital|<tuple|6.1|9>>
     <associate|eq:exception|<tuple|7.3|11>>
     <associate|eq:good|<tuple|6.6|10>>
     <associate|eq:holder|<tuple|5.6|9>>
     <associate|eq:holder2|<tuple|5.7|9>>
-    <associate|eq:intensity|<tuple|1.2|1>>
+    <associate|eq:intensity|<tuple|1.2|2>>
     <associate|eq:localclock|<tuple|3.3|5>>
     <associate|eq:localerr|<tuple|3.2|5>>
     <associate|eq:loss|<tuple|8.1|12>>
     <associate|eq:observation|<tuple|1.5|2>>
-    <associate|eq:older|<tuple|5.5|8>>
-    <associate|eq:order|<tuple|8.2|12>>
+    <associate|eq:older|<tuple|5.5|9>>
+    <associate|eq:order|<tuple|8.2|13>>
     <associate|eq:persist|<tuple|6.8|10>>
-    <associate|eq:pn|<tuple|7.1|10>>
-    <associate|eq:push|<tuple|2.2|3>>
+    <associate|eq:pn|<tuple|7.1|11>>
+    <associate|eq:push|<tuple|2.2|4>>
     <associate|eq:readable|<tuple|6.7|10>>
     <associate|eq:readings|<tuple|5.2|8>>
     <associate|eq:rec|<tuple|7.2|11>>
     <associate|eq:retained|<tuple|4.5|7>>
     <associate|eq:root|<tuple|2.1|3>>
-    <associate|eq:scales|<tuple|5.1|7>>
+    <associate|eq:scales|<tuple|5.1|8>>
     <associate|eq:separation|<tuple|6.2|9>>
     <associate|eq:smallmass|<tuple|6.3|9>>
-    <associate|eq:squares|<tuple|4.2|6>>
+    <associate|eq:squares|<tuple|4.2|7>>
     <associate|eq:support|<tuple|3.6|6>>
     <associate|eq:time|<tuple|6.9|10>>
     <associate|eq:var|<tuple|1.1|1>>
@@ -1275,15 +1377,15 @@
     <associate|lem:coupling|<tuple|2.1|4>>
     <associate|sec:bands|<tuple|6|9>>
     <associate|sec:collision|<tuple|4|6>>
-    <associate|sec:digits|<tuple|5|7>>
-    <associate|sec:induction|<tuple|7|10>>
+    <associate|sec:digits|<tuple|5|8>>
+    <associate|sec:induction|<tuple|7|11>>
     <associate|sec:inputs|<tuple|2|3>>
     <associate|sec:intro|<tuple|1|1>>
     <associate|sec:local|<tuple|3|5>>
     <associate|sec:order|<tuple|8|12>>
     <associate|thm:order|<tuple|8.1|12>>
     <associate|thm:shift|<tuple|1.1|2>>
-    <associate|thm:smooth|<tuple|1.2|2>>
+    <associate|thm:smooth|<tuple|1.2|3>>
   </collection>
 </references>
 
@@ -1349,9 +1451,9 @@
       J
     </associate>
     <\associate|toc>
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|1<space|2spc>Which
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>Which
       noise is prescribed?> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-1><vspace|0.5fn>
+      <no-break><pageref|auto-1><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|1.1<space|2spc>The observable equation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1361,9 +1463,9 @@
       matters <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|2<space|2spc>Spatial
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>Spatial
       prediction and a coupling> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-4><vspace|0.5fn>
+      <no-break><pageref|auto-4><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Inputs on one trajectory
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1373,9 +1475,9 @@
       noise in common <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-6>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|3<space|2spc>Many
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>Many
       local predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7><vspace|0.5fn>
+      <no-break><pageref|auto-7><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>One unit experiment
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1385,22 +1487,22 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|4<space|2spc>A
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>A
       consequence of agreement> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10><vspace|0.5fn>
+      <no-break><pageref|auto-10><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The martingale term
+      <with|par-left|<quote|2tab>|The martingale term
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>>
 
-      <with|par-left|<quote|3tab>|The increasing term
+      <with|par-left|<quote|2tab>|The increasing term
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|5<space|2spc>Encoding
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Encoding
       a list of heights in one translation>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13><vspace|0.5fn>
+      <no-break><pageref|auto-13><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|5.1<space|2spc>The list
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
@@ -1418,23 +1520,23 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-17>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|6<space|2spc>Disjoint
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Disjoint
       white regions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18><vspace|0.5fn>
+      <no-break><pageref|auto-18><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|6.1<space|2spc>Keeping the earlier digits
       for a short time <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-19>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|7<space|2spc>Comparison
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Comparison
       across scales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20><vspace|0.5fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
-      <with|par-left|<quote|3tab>|The comparison on one strip
+      <with|par-left|<quote|2tab>|The comparison on one strip
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
 
-      <with|par-left|<quote|3tab>|The same prescribed white noise
+      <with|par-left|<quote|2tab>|The same prescribed white noise
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
@@ -1442,13 +1544,13 @@
       observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-23>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|8<space|2spc>An
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>An
       obstruction to order preservation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24><vspace|0.5fn>
+      <no-break><pageref|auto-24><vspace|0.2fn>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|References>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25><vspace|0.5fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
