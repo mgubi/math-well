@@ -3,7 +3,7 @@
 - [PDF](kpz-observables.pdf)
 - [TeXmacs source](kpz-observables.tm)
 
-Draft of 17 December 2026, generated with AI. The PDF was typeset from a parallel LaTeX version, so its page breaks differ from those of the TeXmacs file.
+Draft of 17 December 2026, generated with AI. The PDF is typeset from the TeXmacs source.
 
 ## Content
 

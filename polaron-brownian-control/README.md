@@ -1,9 +1,9 @@
 # The Coulomb polaron through Brownian control
 
 - [PDF](polaron-variational-framework.pdf)
-- [LaTeX source](polaron-variational-framework.tex) (there is no TeXmacs version of this paper)
+- [TeXmacs source](polaron-variational-framework.tm)
 
-Draft of 5 October 2026, generated with AI.
+Draft of 23 October 2026, generated with AI. The draft was written in LaTeX and converted to TeXmacs; the PDF is typeset from the TeXmacs source. A missing line break in one formula of the LaTeX (the display (I.33)–(I.34)) was repaired in the conversion.
 
 ## Content
 
@@ -26,7 +26,7 @@ The main results are in the body of the paper. The long appendices contain suppl
 ## Status of the proofs
 
 - The draft claims complete proofs of the three results above. They have **not been peer reviewed**, and no complete human verification is claimed.
-- The draft records an internal audit of 4 October 2026 and its corrections, in its final appendix. That audit is part of the same drafting process and does not replace independent checking.
+- The final appendix records internal audits of 4 and 23 October 2026 and the resulting changes. Among other things, the second one expanded the justification of the field bound used for the lower bound on the mass. These audits are part of the same drafting process and do not replace independent checking.
 - The delicate part is the lower bound for the mass (the sections on the confinement input and on the sharp lower coefficient).
 
 **Scope and what is not proved**

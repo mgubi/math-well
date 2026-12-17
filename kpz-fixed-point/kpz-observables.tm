@@ -5977,6 +5977,9 @@
   <\collection>
     <associate|font|TeX Gyre Pagella>
     <associate|font-base-size|11>
+    <associate|global-author| >
+    <associate|global-title|The KPZ fixed point from stochastic Burgers
+    observables>
     <associate|math-font|TeX Gyre Pagella>
     <associate|page-bot|26mm>
     <associate|page-even|26mm>
