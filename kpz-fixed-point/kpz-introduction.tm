@@ -10,16 +10,17 @@
 
   <\abstract-data>
     <\abstract>
-      We introduce two connected results on the KPZ fixed point on the line.
-      The first constructs it from the stationary stochastic Burgers
+      We introduce three connected results on the KPZ fixed point on the
+      line. The first constructs it from the stationary stochastic Burgers
       equation, by following predictions of the future slope as the viscosity
       disappears. The second describes its motion by a kinetic equation whose
       defect is a signed stochastic measure. The first velocity moment of
-      this measure carries the randomness of the evolution. We explain the
-      main ideas with short calculations, state what is proved and under
-      which hypotheses, and point to the place of each argument in the
-      detailed papers. We also explain why the equation alone does not select
-      the fixed point and which additional conditions do.
+      this measure carries the randomness of the evolution. The equation
+      alone does not determine the law. The third result selects the fixed
+      point among its solutions by a balance between two independent copies
+      over a short time step. We explain the main ideas with short
+      calculations, state what is proved and under which hypotheses, and
+      point to the place of each argument in the detailed papers.
     </abstract>
   </abstract-data>
 
@@ -28,7 +29,7 @@
     question> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-1><vspace|0.2fn>
 
-    <with|par-left|1tab|1.1<space|2spc>Two papers and how they fit
+    <with|par-left|1tab|1.1<space|2spc>The papers and how they fit
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-2>>
 
@@ -113,21 +114,41 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-22>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>How
-    the proofs depend on each other> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Selection
+    by exchanging two copies> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-23><vspace|0.2fn>
 
-    <with|par-left|1tab|8.1<space|2spc>Three ways to read the papers
+    <with|par-left|1tab|8.1<space|2spc>The balance
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-24>>
 
-    <with|par-left|1tab|8.2<space|2spc>Open points
+    <with|par-left|1tab|8.2<space|2spc>Why it is enough
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-25>>
 
+    <with|par-left|1tab|8.3<space|2spc>Uniqueness for a given current
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-26>>
+
+    <with|par-left|1tab|8.4<space|2spc>Without an equation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-27>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>How
+    the proofs depend on each other> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-28><vspace|0.2fn>
+
+    <with|par-left|1tab|9.1<space|2spc>Three ways to read the papers
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-29>>
+
+    <with|par-left|1tab|9.2<space|2spc>Open points
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-30>>
+
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26><vspace|0.2fn>
+    <no-break><pageref|auto-31><vspace|0.2fn>
   </table-of-contents>
 
   <section|The question>
@@ -178,7 +199,7 @@
   <em|prediction>. Given what we know of the slope now, what is the mean of a
   slope measurement later?
 
-  <subsection|Two papers and how they fit>
+  <subsection|The papers and how they fit>
 
   The paper<nbsp><cite|B> builds the fixed point from <eqref|eq:burgers>. Its
   objects are the transition operators and their conditional means. The
@@ -192,6 +213,11 @@
   path, converges without any conditioning, and proves the comparison at zero
   viscosity used for uniqueness. Sections 5\U7 follow this part.
 
+  The paper<nbsp><cite|F> concerns the choice of a law among the solutions of
+  the equation. It gives many solutions with all the symmetries of the fixed
+  point, and a condition on short time steps that only the fixed point
+  satisfies. Section 8 explains this condition.
+
   Throughout, a pointer such as <cite|B>,
   <hlink|Theorem<nbsp>1.1|kpz-observables.tm#thm:main>, p.<nbsp>5 gives the
   statement and its page in the PDF of the same folder. In the units of the
@@ -201,10 +227,11 @@
   <subsection|Status>
 
   These are research drafts generated with AI. They have been audited by AI
-  referees and revised, and they have not been peer reviewed. The word
-  <em|proved> below means that the cited draft contains a proof. The
-  heuristic calculations in this introduction are only meant to show the
-  mechanism.
+  referees and revised, and they have not been peer reviewed. The results in
+  Section 8 are the most recent. They have had a single audit, also by AI,
+  and were revised and extended after it. The word <em|proved> below means
+  that the cited draft contains a proof. The heuristic calculations in this
+  introduction are only meant to show the mechanism.
 
   <section|Predictions as the unknown><label|sec:obs>
 
@@ -726,8 +753,9 @@
   Then the law of <math|<around|(|u<rsub|0>,\<cal-N\>|)>> is unique. It is
   that of the fixed point, and the formulas <eqref|eq:solution> are a
   conclusion (<cite|K>, <hlink|Theorem<nbsp>9.2|kpz-kinetic.tm#thm:lifted>,
-  p.<nbsp>41). The response condition is essential for this, and the equation
-  alone is not enough.
+  p.<nbsp>41). The equation alone is not enough for this. The response
+  condition can be replaced by a condition on short time steps, explained in
+  Section<nbsp><reference|sec:exchange>.
 
   It is easy to see why the kinetic equation contains the Burgers equation.
   Test the second equation in <eqref|eq:lifted> with functions of <math|z>
@@ -830,6 +858,21 @@
     </with>>
   </cell>>|<row|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
+      Balance between two independent copies over a short time step, see
+      <eqref|eq:balance>, with stationarity in space and time, continuous
+      heights and a local fourth moment
+    </with>>
+  </cell>|<\cell>
+    <with|par-mode|left|<\with|par-mode|left>
+      The law is the fixed point. The Markov property follows.
+    </with>>
+  </cell>|<\cell>
+    <with|par-mode|left|<\with|par-mode|left>
+      <cite|F>, <hlink|Theorem<nbsp>24.1|kpz-feedback.tm#thm:exchange>,
+      p.<nbsp>59
+    </with>>
+  </cell>>|<row|<\cell>
+    <with|par-mode|left|<\with|par-mode|left>
       Exact scaling, stationarity and agreement of the states at any <math|k>
       given times
     </with>>
@@ -865,7 +908,7 @@
     </with>>
   </cell>|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
-      <cite|F>, <hlink|Theorem<nbsp>1.1|kpz-feedback.tm#thm:main>, p.<nbsp>3
+      <cite|F>, <hlink|Theorem<nbsp>1.1|kpz-feedback.tm#thm:main>, p.<nbsp>4
     </with>>
   </cell>>|<row|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
@@ -884,7 +927,7 @@
     </with>>
   </cell>|<\cell>
     <with|par-mode|left|<\with|par-mode|left>
-      <cite|F>, <hlink|Theorem<nbsp>1.2|kpz-feedback.tm#thm:class>, p.<nbsp>4
+      <cite|F>, <hlink|Theorem<nbsp>1.2|kpz-feedback.tm#thm:class>, p.<nbsp>6
     </with>>
   </cell>>>>>>
 
@@ -917,6 +960,214 @@
   This sign plays the role that the entropy inequality has for the classical
   equation.
 
+  <section|Selection by exchanging two copies><label|sec:exchange>
+
+  The conditions of the last section that select the fixed point concern the
+  response of predictions to a change of the present state. The
+  paper<nbsp><cite|F> replaces them by a condition on one short time step,
+  which compares the candidate only with an independent copy of itself. In
+  this section we use landscape units.
+
+  <subsection|The balance>
+
+  Let <math|H> and <math|H<rprime|'>> be the heights of two independent
+  copies of a candidate law, normalised to vanish at the space-time origin.
+  Then <math|H<rsub|0>> and <math|H<rprime|'><rsub|0>> are independent
+  Brownian profiles. Reflect the second copy in space, and for
+  <math|R\<gtr\>0> put
+
+  <\equation>
+    M<rsub|R><around|(|f,g|)>=max<rsub|<around|\||x|\|>\<leqslant\>R><around|(|f<around|(|x|)>+g<around|(|-x|)>|)>.<label|eq:maxsum>
+  </equation>
+
+  Now advance one of the copies by a time <math|h> and leave the other where
+  it is. For the fixed point it hardly matters which one we choose. By
+  <eqref|eq:landscape> with a landscape <math|\<cal-L\>> independent of both
+  profiles, advancing the first copy gives the supremum over <math|x> and
+  <math|y> of
+
+  <\equation>
+    H<rsub|0><around|(|x|)>+\<cal-L\><around|(|x,0;y,h|)>+H<rprime|'><rsub|0><around|(|-y|)><label|eq:flip>
+  </equation>
+
+  with <math|<around|\||y|\|>\<leqslant\>R>. Advancing the second gives the
+  supremum of the same expression with <math|<around|\||x|\|>\<leqslant\>R>
+  instead, and with <math|\<cal-L\><around|(|x,0;y,h|)>> replaced by
+  <math|\<cal-L\><around|(|-y,0;-x,h|)>>. This exchange of the two end points
+  does not change the law of the landscape. The two readings therefore differ
+  only through the restriction to <math|<around|[|-R,R|]>>. For small
+  <math|h> this matters only if the maximum is nearly attained at an end of
+  the interval. So we test on the event <math|B<rsub|R>> that at both ends
+  <math|x=\<pm\>R> the sum <math|H<rsub|0><around|(|x|)>+H<rprime|'><rsub|0><around|(|-x|)>>
+  lies below <math|-1/2> times the median of its absolute value on
+  <math|<around|[|-R,R|]>>. At <math|x=0> the sum is zero, and the ends
+  cannot compete.
+
+  <\theorem>
+    <dueto|Selection by exchange>Consider a law of the slope which is
+    stationary in time on the whole line and invariant under spatial
+    translations, with white one-time marginals and jointly continuous
+    heights. Assume that it solves the Burgers equation with its own centred
+    square, that is <eqref|eq:actual> for its own path and all bounded Borel
+    tests on bounded space-time windows, and that the supremum of
+    <math|<around|\||H<rsub|t><around|(|x|)>-H<rsub|0><around|(|x|)>|\|>>
+    over <math|0\<leqslant\>t\<leqslant\>T>,
+    <math|0\<leqslant\>x\<leqslant\>1> has a finite fourth moment for every
+    <math|T>. It is the law of the fixed point if and only if, for an
+    unbounded sequence of radii <math|R> and every fixed pair of bounded
+    observations <math|A> and <math|A<rprime|'>> of the pasts of the two
+    copies,
+
+    <\equation>
+      lim<rsub|h*\<downarrow\>*0> <frac|1|h>*\<bbb-E\><around|[|A*A<rprime|'>*\<b-1\><rsub|B<rsub|R>><around|(|M<rsub|R><around|(|H<rsub|h>,H<rprime|'><rsub|0>|)>-M<rsub|R><around|(|H<rsub|0>,H<rprime|'><rsub|h>|)>|)>|]>=0.<label|eq:balance>
+    </equation>
+
+    In that case the kinetic limits hold and <math|\<cal-N\>> is given by
+    <eqref|eq:solution>.
+  </theorem>
+
+  This is <cite|F>, <hlink|Theorem<nbsp>24.1|kpz-feedback.tm#thm:exchange>,
+  p.<nbsp>59. Nothing is assumed on responses, and the Markov property is a
+  conclusion. Three remarks on the condition are in order.
+
+  <\itemize>
+    <item>The weights carry the information. With <math|A=A<rprime|'>=1> the
+    expectation in <eqref|eq:balance> vanishes for every candidate, as one
+    sees by exchanging the names of the two copies.
+
+    <item>The maximum is local but the pasts are not. The observations
+    <math|A> and <math|A<rprime|'>> may use the whole spatial line and the
+    whole history. If they are restricted to a fixed number of deterministic
+    past times, the test fails to exclude some of the laws in the table of
+    Section<nbsp><reference|sec:select> that agree with the fixed point at
+    any given number of times (<cite|F>, <hlink|Section<nbsp>24.9|kpz-feedback.tm#sec:pairweight>,
+    p.<nbsp>70; <cite|K>, <hlink|Theorem<nbsp>13.1|kpz-kinetic.tm#thm:splice>,
+    p.<nbsp>72).
+
+    <item>For a Markov candidate it suffices to observe the two present
+    states, and under exact scaling it suffices to take <math|R=1>. Without
+    the fourth moment one can use the functions
+    <math|exp<around|(|i*\<lambda\>*M<rsub|R>|)>> in place of
+    <math|M<rsub|R>>.
+  </itemize>
+
+  <subsection|Why it is enough>
+
+  Three steps lead from <eqref|eq:balance> to the law.
+
+  <em|Transfer of time.> Let the first copy run for a time <math|s> and the
+  second for a time <math|s<rprime|'>>. The condition says that, to first
+  order, a small step can be moved from one copy to the other. Integrating in
+  both times one moves a whole interval <math|T>, and finds the same weighted
+  mean for <math|M<rsub|R><around|(|H<rsub|T>,H<rprime|'><rsub|0>|)>> and
+  <math|M<rsub|R><around|(|H<rsub|0>,H<rprime|'><rsub|T>|)>>, up to an error
+  from the ends of the interval that disappears as <math|R\<to\>\<infty\>>
+  (<cite|F>, <hlink|(24.9)|kpz-feedback.tm#eq:transfermax>, p.<nbsp>61).
+
+  <em|Cancellation of the Brownian parts.> Now choose the second profile as a
+  function of the first,
+
+  <\equation>
+    H<rprime|'><rsub|0><around|(|-x|)>=d<around|(|x|)>-d<around|(|0|)>-H<rsub|0><around|(|x|)>,<label|eq:pairing>
+  </equation>
+
+  where <math|d> is a deterministic function with derivative in
+  <math|L<rsup|2><around|(|\<bbb-R\>|)>> that tends to minus infinity at a
+  suitable rate. The law of <math|H<rprime|'><rsub|0>> remains absolutely
+  continuous, and the identity extends to this coupling by approximation. The
+  rough profiles cancel in the sum. With <math|J<rsub|T>=H<rsub|T>-H<rsub|0>>
+  and <math|J<rprime|'><rsub|T>> defined in the same way, and with
+  <math|\<cal-F\>> and <math|\<cal-F\><rprime|'>> the pasts of the two
+  copies, what remains is (<cite|F>, <hlink|Lemma<nbsp>24.2|kpz-feedback.tm#lem:currentdual>,
+  p.<nbsp>63)
+
+  <\equation>
+    \<bbb-E\><around|[|sup<rsub|x><around|(|d<around|(|x|)>+J<rsub|T><around|(|x|)>|)>\|\<cal-F\>|]>=\<bbb-E\><around|[|sup<rsub|x><around|(|d<around|(|x|)>+J<rprime|'><rsub|T><around|(|-x|)>|)>\|\<cal-F\><rprime|'>|]>.<label|eq:dual>
+  </equation>
+
+  Given the present state, the two pasts are independent. The left side
+  depends on one of them and the right side on the other, so both depend on
+  the present state only. Let <math|d> have narrow peaks of adjustable
+  heights at finitely many points. Then <eqref|eq:dual> gives the conditional
+  mean of every finite maximum of the <math|J<rsub|T><around|(|y<rsub|i>|)>>
+  with arbitrary offsets. These means determine the conditional law of the
+  future profile, and the Markov property follows.
+
+  <em|Order.> Raise <math|H<rsub|0>> and <math|d> together by <math|g>. By
+  <eqref|eq:pairing> the second profile does not change, apart from an
+  additive constant, and on the right side of <eqref|eq:dual> only <math|d>
+  is raised. A supremum increases when <math|d> is raised. If
+  <math|g,k\<geqslant\>0> have disjoint supports, then <math|g+k> is the
+  larger of the two at each point, so the supremum for <math|d+g+k> is the
+  larger of those for <math|d+g> and <math|d+k>, while the one for <math|d>
+  is below both. As after <eqref|eq:sign>, the mixed difference is
+  nonpositive. Hence the predictions on the left increase under a raise and
+  have nonpositive mixed differences. These are the order properties needed
+  for the comparison with the fixed point at zero viscosity in <cite|C>,
+  <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>, p.<nbsp>22, and this
+  identifies the law.
+
+  The condition can also be imposed on a finite time interval, with the two
+  steps starting at independent random times. Then the joint law of the
+  initial white slope and of <math|\<cal-N\>> is unique, and stationarity in
+  time is a conclusion (<cite|F>, <hlink|Corollary<nbsp>24.3|kpz-feedback.tm#cor:finiteN>,
+  p.<nbsp>67).
+
+  <subsection|Uniqueness for a given current>
+
+  The theorem concerns laws. One can ask instead whether a <em|realisation>
+  of <math|W> determines the slope. Here no balance is needed. Under two
+  conditions that are read from <math|W> itself, at most one slope with white
+  marginals solves the equation with this <math|W> and its own square. The
+  conditions hold for the fixed point, and also for each of the Markov
+  solutions in the table (<cite|F>, <hlink|Theorem<nbsp>24.7|kpz-feedback.tm#thm:energyinverse>,
+  p.<nbsp>75). The initial slope is recovered from <math|W> on arbitrarily
+  short time intervals. The first equation in <eqref|eq:lifted> gives
+  <math|u<rsub|t>-u<rsub|0>>, and <math|W> gives the time average of the
+  centred square of <math|u<rsub|t>>. Subtract from the latter the variance
+  in time of <math|u<rsub|t>-u<rsub|0>>. This leaves the square of the time
+  average of <math|u>. Two intervals of different length give two such
+  squares, and the difference of the averages themselves is known. One can
+  then solve for the averages, and hence for <math|u<rsub|0>>.
+
+  Thus <math|W> is not an external noise that can be prescribed independently
+  of the initial state. It contains that state together with the fresh
+  randomness, and what has to be selected is its law.
+
+  <subsection|Without an equation>
+
+  One can even start from the heights alone. Let <math|H> be a continuous
+  random height with <math|H<rsub|0><around|(|0|)>=0>, whose law is invariant
+  under translations in space and time followed by subtraction of the new
+  height at the origin. Assume that its profiles at fixed times are Brownian
+  with the variance of the fixed point, and that for some <math|p\<gtr\>6>
+
+  <\equation>
+    <around|\<\|\|\>|H<rsub|t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C*t<rsup|1/3>,<space|1em>t\<gtr\>0.<label|eq:growth>
+  </equation>
+
+  Then the balance <eqref|eq:balance> holds if and only if <math|H> is the
+  fixed point run at a constant speed <math|\<kappa\>\<geqslant\>0>, where
+  <math|\<kappa\>=0> is a frozen profile (<cite|F>,
+  <hlink|Theorem<nbsp>25.1|kpz-feedback.tm#thm:rigidity>, p.<nbsp>78). The
+  scaling and the quadratic equation are now conclusions. The bound
+  <eqref|eq:growth> is needed for large times also. A frozen profile plus an
+  independent Brownian motion in time, constant in space, satisfies the
+  balance and the bound for <math|t\<leqslant\>1>, but it is not of this
+  form.
+
+  In this formulation the balance can be verified before a scaling limit,
+  using one time step of each approximation, provided that the approximations
+  are tight and that their limits have the properties just listed (<cite|F>,
+  <hlink|Theorem<nbsp>26.1|kpz-feedback.tm#thm:rgselection>, p.<nbsp>86). For
+  the KPZ equation the symmetry of the heat kernel plays the role of the
+  exchange in <eqref|eq:flip>. The paper deduces that the stationary KPZ
+  equation converges, locally uniformly in space and time and under the
+  scaling <eqref|eq:scaling>, to the fixed point (<cite|F>,
+  <hlink|Theorem<nbsp>27.1|kpz-feedback.tm#thm:heatrg>, p.<nbsp>88). The
+  convergence was known from<nbsp><cite|V> and<nbsp><cite|Wu>. The proof here
+  is a different one, for stationary initial data.
+
   <section|How the proofs depend on each other><label|sec:map>
 
   The construction in<nbsp><cite|B> uses neither<nbsp><cite|C>
@@ -943,9 +1194,12 @@
   <hlink|Lemma<nbsp>10.2|kpz-kinetic.tm#lem:high>, p.<nbsp>46. The Markov
   examples of<nbsp><cite|S> depend on the local inverse in<nbsp><cite|L>, and
   those of<nbsp><cite|F> on the martingale results
-  of<nbsp><cite|K>,<nbsp><cite|J> and<nbsp><cite|N>. By the identification at
-  the end of<nbsp><cite|B> these results also apply to the limit constructed
-  there.
+  of<nbsp><cite|K>,<nbsp><cite|J> and<nbsp><cite|N>. The selection by
+  exchange in Section 24 of<nbsp><cite|F> does not use these examples. It
+  rests on the symmetry of the landscape for existence, and on<nbsp><cite|C>,
+  in particular <cite|C>, <hlink|Theorem<nbsp>9.1|kpz-current.tm#thm:direct>,
+  p.<nbsp>22, for uniqueness. By the identification at the end
+  of<nbsp><cite|B> these results also apply to the limit constructed there.
 
   <subsection|Three ways to read the papers>
 
@@ -967,8 +1221,10 @@
     <item><em|For uniqueness and its failure.> Read <cite|K>,
     <hlink|Section<nbsp>12.8|kpz-kinetic.tm#sec:onesign>, p.<nbsp>63;
     <hlink|Section<nbsp>13|kpz-kinetic.tm#sec:nonunique>, p.<nbsp>72, then
-    the introduction of<nbsp><cite|F>. The Markov examples in<nbsp><cite|S>
-    are a useful intermediate step, with fixed length scales.
+    the introduction of<nbsp><cite|F> and <cite|F>,
+    <hlink|Section<nbsp>24|kpz-feedback.tm#sec:exchange>, p.<nbsp>58. The
+    Markov examples in<nbsp><cite|S> are a useful intermediate step, with
+    fixed length scales.
   </itemize>
 
   The papers<nbsp><cite|J>,<nbsp><cite|N> and<nbsp><cite|A> represent the
@@ -990,9 +1246,14 @@
     <item>Outside the comparison class of<nbsp><cite|F> the Markov solutions
     are not classified.
 
-    <item>Attraction is proved along the Burgers family and for the two
-    lattice models. The papers make no claim of universality for other growth
-    models.
+    <item>For Markov solutions of the equation, it is open whether the two
+    signs for the prediction of the height at a <em|single> point select the
+    fixed point without a further hypothesis (<cite|F>,
+    <hlink|Theorem<nbsp>20.1|kpz-feedback.tm#thm:orderm>, p.<nbsp>48).
+
+    <item>Attraction is proved in<nbsp><cite|B> along the Burgers family and
+    for the two lattice models. The papers make no claim of universality for
+    other growth models.
 
     <item>In the white noise equation of<nbsp><cite|W>, one can construct
     arbitrarily small shifts of the origin, depending on the state, for which
@@ -1112,7 +1373,7 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|1|1>>
-    <associate|auto-10|<tuple|3.5|4>>
+    <associate|auto-10|<tuple|3.5|5>>
     <associate|auto-11|<tuple|4|5>>
     <associate|auto-12|<tuple|4.1|5>>
     <associate|auto-13|<tuple|4.2|5>>
@@ -1129,51 +1390,62 @@
     <associate|auto-23|<tuple|8|10>>
     <associate|auto-24|<tuple|8.1|10>>
     <associate|auto-25|<tuple|8.2|11>>
-    <associate|auto-26|<tuple|<with|mode|<quote|math>|\<bullet\>>|11>>
+    <associate|auto-26|<tuple|8.3|12>>
+    <associate|auto-27|<tuple|8.4|12>>
+    <associate|auto-28|<tuple|9|12>>
+    <associate|auto-29|<tuple|9.1|13>>
     <associate|auto-3|<tuple|1.2|2>>
+    <associate|auto-30|<tuple|9.2|13>>
+    <associate|auto-31|<tuple|<with|mode|<quote|math>|\<bullet\>>|13>>
     <associate|auto-4|<tuple|2|2>>
     <associate|auto-5|<tuple|3|3>>
     <associate|auto-6|<tuple|3.1|3>>
-    <associate|auto-7|<tuple|3.2|3>>
+    <associate|auto-7|<tuple|3.2|4>>
     <associate|auto-8|<tuple|3.3|4>>
     <associate|auto-9|<tuple|3.4|4>>
-    <associate|bib-A|<tuple|A|11>>
-    <associate|bib-B|<tuple|B|11>>
-    <associate|bib-C|<tuple|C|11>>
-    <associate|bib-DOV|<tuple|DOV|11>>
-    <associate|bib-F|<tuple|F|11>>
-    <associate|bib-GJ|<tuple|GJ|11>>
-    <associate|bib-GP1|<tuple|GP1|11>>
-    <associate|bib-GP2|<tuple|GP2|11>>
-    <associate|bib-J|<tuple|J|11>>
-    <associate|bib-K|<tuple|K|11>>
-    <associate|bib-KPZ|<tuple|KPZ|11>>
-    <associate|bib-L|<tuple|L|11>>
-    <associate|bib-LPT|<tuple|LPT|11>>
-    <associate|bib-MQR|<tuple|MQR|11>>
-    <associate|bib-N|<tuple|N|11>>
-    <associate|bib-QS|<tuple|QS|11>>
-    <associate|bib-R|<tuple|R|11>>
-    <associate|bib-S|<tuple|S|11>>
-    <associate|bib-V|<tuple|V|12>>
-    <associate|bib-W|<tuple|W|11>>
-    <associate|bib-Wu|<tuple|Wu|12>>
+    <associate|bib-A|<tuple|A|13>>
+    <associate|bib-B|<tuple|B|13>>
+    <associate|bib-C|<tuple|C|13>>
+    <associate|bib-DOV|<tuple|DOV|14>>
+    <associate|bib-F|<tuple|F|13>>
+    <associate|bib-GJ|<tuple|GJ|14>>
+    <associate|bib-GP1|<tuple|GP1|14>>
+    <associate|bib-GP2|<tuple|GP2|14>>
+    <associate|bib-J|<tuple|J|13>>
+    <associate|bib-K|<tuple|K|13>>
+    <associate|bib-KPZ|<tuple|KPZ|14>>
+    <associate|bib-L|<tuple|L|13>>
+    <associate|bib-LPT|<tuple|LPT|14>>
+    <associate|bib-MQR|<tuple|MQR|14>>
+    <associate|bib-N|<tuple|N|13>>
+    <associate|bib-QS|<tuple|QS|14>>
+    <associate|bib-R|<tuple|R|14>>
+    <associate|bib-S|<tuple|S|14>>
+    <associate|bib-V|<tuple|V|14>>
+    <associate|bib-W|<tuple|W|14>>
+    <associate|bib-Wu|<tuple|Wu|14>>
     <associate|eq:actual|<tuple|5.2|6>>
+    <associate|eq:balance|<tuple|8.3|10>>
     <associate|eq:burgers|<tuple|1.1|1>>
     <associate|eq:classical|<tuple|6.1|7>>
     <associate|eq:current|<tuple|4.1|5>>
+    <associate|eq:dual|<tuple|8.5|11>>
     <associate|eq:duhamel|<tuple|3.1|3>>
     <associate|eq:fkg|<tuple|3.3|4>>
+    <associate|eq:flip|<tuple|8.2|10>>
+    <associate|eq:growth|<tuple|8.6|12>>
     <associate|eq:hermite|<tuple|6.2|7>>
     <associate|eq:hessian|<tuple|3.2|4>>
     <associate|eq:inviscid|<tuple|1.3|2>>
-    <associate|eq:kinetic|<tuple|6.3|8>>
+    <associate|eq:kinetic|<tuple|6.3|7>>
     <associate|eq:landscape|<tuple|5.3|6>>
     <associate|eq:lifted|<tuple|6.5|8>>
-    <associate|eq:obs|<tuple|2.1|2>>
+    <associate|eq:maxsum|<tuple|8.1|10>>
+    <associate|eq:obs|<tuple|2.1|3>>
     <associate|eq:observed|<tuple|5.1|6>>
+    <associate|eq:pairing|<tuple|8.4|11>>
     <associate|eq:scaling|<tuple|1.2|1>>
-    <associate|eq:sign|<tuple|7.1|10>>
+    <associate|eq:sign|<tuple|7.1|9>>
     <associate|eq:solution|<tuple|6.4|8>>
     <associate|eq:split|<tuple|3.4|4>>
     <associate|eq:strong|<tuple|2.4|3>>
@@ -1182,8 +1454,9 @@
     <associate|eq:weakeq|<tuple|4.2|5>>
     <associate|sec:compare|<tuple|3|3>>
     <associate|sec:equation|<tuple|4|5>>
+    <associate|sec:exchange|<tuple|8|10>>
     <associate|sec:kinetic|<tuple|6|7>>
-    <associate|sec:map|<tuple|8|10>>
+    <associate|sec:map|<tuple|9|12>>
     <associate|sec:obs|<tuple|2|2>>
     <associate|sec:path|<tuple|5|6>>
     <associate|sec:select|<tuple|7|9>>
@@ -1208,6 +1481,8 @@
       B
 
       C
+
+      F
 
       B
 
@@ -1311,6 +1586,8 @@
 
       K
 
+      F
+
       K
 
       K
@@ -1318,6 +1595,34 @@
       F
 
       F
+
+      F
+
+      F
+
+      F
+
+      K
+
+      F
+
+      F
+
+      C
+
+      F
+
+      F
+
+      F
+
+      F
+
+      F
+
+      V
+
+      Wu
 
       B
 
@@ -1355,6 +1660,12 @@
 
       N
 
+      F
+
+      C
+
+      C
+
       B
 
       B
@@ -1372,6 +1683,8 @@
       C
 
       K
+
+      F
 
       F
 
@@ -1393,6 +1706,10 @@
 
       F
 
+      F
+
+      B
+
       W
 
       W
@@ -1402,7 +1719,7 @@
       question> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-1><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|1.1<space|2spc>Two papers and how they fit
+      <with|par-left|<quote|1tab>|1.1<space|2spc>The papers and how they fit
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2>>
 
@@ -1487,21 +1804,41 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-22>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>How
-      the proofs depend on each other> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Selection
+      by exchanging two copies> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-23><vspace|0.2fn>
 
-      <with|par-left|<quote|1tab>|8.1<space|2spc>Three ways to read the
-      papers <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|8.1<space|2spc>The balance
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-24>>
 
-      <with|par-left|<quote|1tab>|8.2<space|2spc>Open points
+      <with|par-left|<quote|1tab>|8.2<space|2spc>Why it is enough
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-25>>
 
+      <with|par-left|<quote|1tab>|8.3<space|2spc>Uniqueness for a given
+      current <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-26>>
+
+      <with|par-left|<quote|1tab>|8.4<space|2spc>Without an equation
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-27>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>How
+      the proofs depend on each other> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-28><vspace|0.2fn>
+
+      <with|par-left|<quote|1tab>|9.1<space|2spc>Three ways to read the
+      papers <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-29>>
+
+      <with|par-left|<quote|1tab>|9.2<space|2spc>Open points
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-30>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26><vspace|0.2fn>
+      <no-break><pageref|auto-31><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>

@@ -1,6 +1,6 @@
 # The KPZ fixed point from stochastic Burgers observables
 
-**Start here:** *The KPZ fixed point and its kinetic equation*, a short introduction ([PDF](kpz-introduction.pdf), [TeXmacs](kpz-introduction.tm)). It explains the main ideas of the construction [B] and of the kinetic equation [K], with pointers to statements and pages in the detailed papers. It is also generated with AI, and its short calculations are heuristic.
+**Start here:** *The KPZ fixed point and its kinetic equation*, a short introduction ([PDF](kpz-introduction.pdf), [TeXmacs](kpz-introduction.tm)). It explains the main ideas of the construction [B], of the kinetic equation [K] and of the selection of the fixed point among its solutions [F], with pointers to statements and pages in the detailed papers. It is also generated with AI, and its short calculations are heuristic.
 
 The main paper [B]:
 
@@ -57,14 +57,16 @@ Unlike the paper above, they **start from the conventional stationary KPZ fixed 
 | [A] | Reading a Brownian profile from the spatial bracket ([PDF](kpz-bracket.pdf), [TeXmacs](kpz-bracket.tm)) | The spatial intensity in [N] determines the profile up to a constant. Hence pathwise uniqueness for a prescribed martingale measure with that bracket. |
 | [W] | The origin of the white noise for the KPZ fixed point ([PDF](kpz-white.pdf), [TeXmacs](kpz-white.tm)) | After a change of coordinate the noise is white. Arbitrarily small state-dependent translations of the origin give equations with no strong solution. |
 | [S] | Nonuniqueness of Markov solutions for the inviscid KPZ current ([PDF](kpz-markov.pdf), [TeXmacs](kpz-markov.tm)) | Stationary Markov processes with the same white marginals and the same quadratic current as the fixed point, but mutually singular path laws. These examples have a fixed length scale. |
-| [F] | Scale invariant Markov solutions of the inviscid KPZ current ([PDF](kpz-feedback.pdf), [TeXmacs](kpz-feedback.tm)) | A continuum of such solutions that also have the exact scaling and symmetries of the fixed point. A classification within a comparison class, and tests that select the fixed point there. |
+| [F] | Scale invariant Markov solutions of the inviscid KPZ current ([PDF](kpz-feedback.pdf), [TeXmacs](kpz-feedback.tm)) | A continuum of such solutions that also have the exact scaling and symmetries of the fixed point, with a classification within a comparison class. A short-time balance between two independent copies that selects the fixed point without a Markov assumption. Pathwise uniqueness for a given current. For heights alone, the same balance and a growth bound determine the law up to a constant speed. An application to the scaling limit of the stationary KPZ equation. |
 
-**Reading order.** [C] is the analytic input for most of the others, followed by [K]. [L] can be read on its own. [J], [N], [A] and [W] develop the noise, in that order. [S] and [F] treat nonuniqueness; [F] relies on most of the other notes.
+**Reading order.** [C] is the analytic input for most of the others, followed by [K]. [L] can be read on its own. [J], [N], [A] and [W] develop the noise, in that order. [S] and [F] treat nonuniqueness; [F] relies on most of the other notes. The selection argument in Section 24 of [F] can be read separately, with [C] for the comparison theorem.
 
 ## Status of the companion notes
 
 - They are **new proof attempts** and have not been peer reviewed. No complete human verification is claimed.
 - An AI audit of 17 December went through the 254 numbered results of [B] and the nine notes. It asked for three estimates in [C] and [K] to be repaired and for nine clarifications of hypotheses or statements, and found no remaining obstruction to the main conclusions under the hypotheses it specified. The versions here of [C], [K], [J], [N], [S] and [F] were revised after it; [L], [A] and [W] are unchanged. The audit took the cited external theorems as given. The revisions themselves have not been audited again.
+- Sections 24 to 27 of [F] (selection by two copies, pathwise uniqueness, recovery of the equation, the scaling limit of stationary KPZ) are newer. A separate AI audit of 17 December went through their twelve numbered results and found no fatal gap. It asked for clarifications, which were then made. Some material was added after it and has not been audited.
+- The convergence of the KPZ equation stated in [F] was known from the work of Virág and Wu cited above. [F] proposes a different proof for stationary initial data.
 - They depend on one another, so an error in [C] or [L] would affect several of them.
 - They claim answers to two questions that [B] leaves open. [C], going through the directed landscape, claims convergence of the time-integrated square without conditioning. [K] claims that mass and moment bounds alone do not suffice for uniqueness in the single-probe problem, so the order condition cannot simply be dropped there. Its counterexample is not a semigroup, and the corresponding question for the semigroup uniqueness theorem of [B] stays open.
 - [S] and [F] do not contradict the uniqueness theorem of [B], which holds only within a class with an order condition on responses. They bear on why some such condition is needed.
@@ -73,3 +75,4 @@ Unlike the paper above, they **start from the conventional stationary KPZ fixed 
 
 - Whether the white noise equation with the unshifted origin has strong solutions ([N], [W]).
 - The classification of solutions outside the comparison class of [F].
+- Whether, for Markov solutions, the order conditions on the predicted height at a single point select the fixed point without a further hypothesis ([F], Section 20).

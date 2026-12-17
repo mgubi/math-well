@@ -4,40 +4,43 @@
 
 <\body>
   <doc-data|<doc-title|Scale invariant Markov solutions<next-line>of the
-  inviscid KPZ current>|<doc-subtitle|Forward and backward martingales in the
-  kinetic equation>|<doc-date|17 December 2026 \U research draft>>
+  inviscid KPZ current>|<doc-subtitle|Martingale noise and uniqueness for the
+  signed kinetic equation>|<doc-date|17 December 2026 \U research draft>>
 
   <\abstract-data>
     <\abstract>
-      Does the stationary inviscid Burgers current determine the KPZ fixed
-      point once one requires Markov evolution and the exact scaling of the
-      fixed point? We construct a continuum of solutions on the line. They
-      are stationary in space and time, mixing under spatial translations and
-      invariant under the same scaling, reflection and time reversal with
-      negation. At every positive time their transition laws are pairwise
-      singular for almost every starting state. Each solves the signed
-      kinetic equation with its own quadratic current. The first moment of
-      its kinetic measure determines the state and generates its martingale
-      noise. For the fixed point even the errors of linear forecasts made
-      from one initial time recover the state, locally in space.
+      The stationary signed kinetic equation for the KPZ fixed point admits a
+      continuum of space and time stationary Markov solutions on the line
+      with Brownian profiles, spatial mixing, exact KPZ scaling and reversal
+      with negation. Their two-time laws are pairwise singular at every
+      positive lag. Under each law the first velocity moment of the signed
+      measure determines the incoming slope and generates martingale noise.
+      If a prescribed current <math|W> has the first moment law of one of
+      these solutions, we prove pathwise existence and uniqueness among
+      solutions of the current equation with white marginals.
 
-      We classify the stochastically continuous stationary Markov laws with
-      Brownian marginals for which second moments of finite sums of
-      single-time observations are comparable with the reference moments on
-      one time interval. This comparison transfers the singular current. It
-      is equivalent to a bound on the difference of the transition operators
-      by two prediction errors. The parameters are strict contractions from
-      the forward to the backward martingale integrands at each reference
-      state. Throughout this class, vanishing mean quadratic covariation of
-      opposite predictions of single-time observations selects the reference
-      law. Under only an upper bound on the second moments, it suffices to
-      test the order of the predicted first velocity moment at one position
-      and time lag at a time.
+      We select the fixed point without assuming Markov evolution. For two
+      independent copies, maximise the sum of their heights on an interval
+      after reflecting one copy. Compare the gains from advancing either copy
+      by time <math|h>. On the event that both endpoint values are low, the
+      expected difference, weighted by any fixed pair of bounded past
+      observations, must be <math|o<around|(|h|)>>. This mean test uses a
+      local fourth moment bound. The pasts cover the whole line. We test at
+      an unbounded sequence of radii, or at one radius under exact scaling. A
+      version with joint weights on the pasts gives time continuity from
+      second moments.
 
-      Spatial locality of the contraction also selects this law, since the
-      two spatial variances live on disjoint sets. To produce other scale
-      invariant laws we find a length at the exceptional points carrying the
-      variance, using only the profile at that instant.
+      For continuous heights with stationary increments, Brownian profiles
+      and a moment bound at all time scales, the mean test alone determines
+      the law up to a constant speed, including speed zero. A Gaussian block
+      estimate identifies the quadratic current and its coefficient. We apply
+      the criterion to the large-scale limit of the stationary KPZ equation.
+
+      We also classify the Markov laws with comparable variances of sums of
+      single-time observations. They are parametrised by strict contractions
+      between two spaces of martingale integrands at each state. In this
+      class the order of the predicted first velocity moment at single points
+      already selects the reference law.
     </abstract>
   </abstract-data>
 
@@ -50,424 +53,701 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-2>>
 
-    <with|par-left|1tab|1.2<space|2spc>A classification by prediction errors
+    <with|par-left|1tab|1.2<space|2spc>Closing the kinetic equation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-3>>
 
-    <with|par-left|2tab|Strategy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <with|par-left|2tab|Uniqueness in law
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-4>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>The
-    two martingale spaces> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-5><vspace|0.2fn>
+    <with|par-left|2tab|Pathwise uniqueness for a prescribed current
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-5>>
 
-    <with|par-left|1tab|2.1<space|2spc>Inputs from the reference law
+    <with|par-left|2tab|Derivation of the equation by rescaling
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-6>>
 
+    <with|par-left|1tab|1.3<space|2spc>A classification by prediction errors
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-7>>
+
+    <with|par-left|2tab|Strategy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-8>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|2<space|2spc>The
+    two martingale spaces> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-9><vspace|0.2fn>
+
+    <with|par-left|1tab|2.1<space|2spc>Inputs from the reference law
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-10>>
+
     <with|par-left|1tab|2.2<space|2spc>Integrals with coefficients depending
     on the state <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-7>>
+    <no-break><pageref|auto-11>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|3<space|2spc>An
     equation for predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-8><vspace|0.2fn>
+    <no-break><pageref|auto-12><vspace|0.2fn>
 
     <with|par-left|2tab|Prescribing the backward integrand
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-9>>
+    <no-break><pageref|auto-13>>
 
     <with|par-left|2tab|The isometry <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-10>>
+    <no-break><pageref|auto-14>>
 
     <with|par-left|1tab|3.1<space|2spc>The sign in the change of variables
     formula <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-11>>
+    <no-break><pageref|auto-15>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|4<space|2spc>The
     Markov law and the current> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-12><vspace|0.2fn>
+    <no-break><pageref|auto-16><vspace|0.2fn>
 
     <with|par-left|1tab|4.1<space|2spc>Semigroup and adjoint
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-13>>
+    <no-break><pageref|auto-17>>
 
     <with|par-left|1tab|4.2<space|2spc>Second moments of additive
     observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-14>>
+    <no-break><pageref|auto-18>>
 
     <with|par-left|1tab|4.3<space|2spc>Transfer of the kinetic equation
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-15>>
+    <no-break><pageref|auto-19>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|5<space|2spc>Resolvents
     and dense ranges> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-16><vspace|0.2fn>
+    <no-break><pageref|auto-20><vspace|0.2fn>
 
     <with|par-left|1tab|5.1<space|2spc>Stationary equations on the reference
     path <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-17>>
+    <no-break><pageref|auto-21>>
 
     <with|par-left|2tab|Construction <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-18>>
+    <no-break><pageref|auto-22>>
 
     <with|par-left|2tab|Adjoints <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-19>>
+    <no-break><pageref|auto-23>>
 
     <with|par-left|1tab|5.2<space|2spc>Why two independent tests can be
     prescribed in the limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-20>>
+    <no-break><pageref|auto-24>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|6<space|2spc>Classification
     of the semigroups> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-21><vspace|0.2fn>
+    <no-break><pageref|auto-25><vspace|0.2fn>
 
     <with|par-left|2tab|From small times to one resolvent
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-22>>
+    <no-break><pageref|auto-26>>
 
     <with|par-left|2tab|Recovering a strict contraction
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-23>>
+    <no-break><pageref|auto-27>>
 
     <with|par-left|2tab|Positivity forces action at each state
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-24>>
+    <no-break><pageref|auto-28>>
 
     <with|par-left|2tab|The best constants
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-25>>
+    <no-break><pageref|auto-29>>
 
     <with|par-left|1tab|6.1<space|2spc>Comparison on a single observation
     window <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-26>>
+    <no-break><pageref|auto-30>>
 
     <with|par-left|2tab|Longer observation windows
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-27>>
+    <no-break><pageref|auto-31>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|7<space|2spc>Spatial
     locality and physical martingales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-28><vspace|0.2fn>
+    <no-break><pageref|auto-32><vspace|0.2fn>
 
     <with|par-left|1tab|7.1<space|2spc>Which contractions leave space
     unchanged? <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-29>>
+    <no-break><pageref|auto-33>>
 
     <with|par-left|1tab|7.2<space|2spc>The noise of each new law
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-30>>
+    <no-break><pageref|auto-34>>
 
     <with|par-left|2tab|Prediction martingales on the new process
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-31>>
+    <no-break><pageref|auto-35>>
 
     <with|par-left|2tab|Continuity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-32>>
+    <no-break><pageref|auto-36>>
 
     <with|par-left|2tab|The representing measure
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-33>>
+    <no-break><pageref|auto-37>>
 
     <with|par-left|2tab|Changing to ordinary white noise
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-34>>
+    <no-break><pageref|auto-38>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|8<space|2spc>Continuous
     profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-35><vspace|0.2fn>
+    <no-break><pageref|auto-39><vspace|0.2fn>
 
     <with|par-left|2tab|Differences of radii
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-36>>
+    <no-break><pageref|auto-40>>
 
     <with|par-left|2tab|Control at infinity
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-37>>
+    <no-break><pageref|auto-41>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|9<space|2spc>Symmetries
     and spatial mixing> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-38><vspace|0.2fn>
+    <no-break><pageref|auto-42><vspace|0.2fn>
 
     <with|par-left|1tab|9.1<space|2spc>Transport of the martingale spaces
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-39>>
+    <no-break><pageref|auto-43>>
 
     <with|par-left|1tab|9.2<space|2spc>Mixing of the entire path
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-40>>
+    <no-break><pageref|auto-44>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|10<space|2spc>Choosing
     a scale from the profile> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-41><vspace|0.2fn>
+    <no-break><pageref|auto-45><vspace|0.2fn>
 
     <with|par-left|1tab|10.1<space|2spc>Small and large scales at an
     exceptional point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-42>>
+    <no-break><pageref|auto-46>>
 
     <with|par-left|1tab|10.2<space|2spc>An equivariant contraction
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-43>>
+    <no-break><pageref|auto-47>>
 
     <with|par-left|1tab|10.3<space|2spc>The continuum of laws
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-44>>
+    <no-break><pageref|auto-48>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|11<space|2spc>Linear
     tests and signs> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-45><vspace|0.2fn>
+    <no-break><pageref|auto-49><vspace|0.2fn>
 
     <with|par-left|1tab|11.1<space|2spc>A difference visible in linear
     predictions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-46>>
+    <no-break><pageref|auto-50>>
 
     <with|par-left|1tab|11.2<space|2spc>Why the driving measure has no
     entropy sign <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-47>>
+    <no-break><pageref|auto-51>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|12<space|2spc>Recovering
     the incoming state> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-48><vspace|0.2fn>
+    <no-break><pageref|auto-52><vspace|0.2fn>
 
     <with|par-left|2tab|Time averages are spatial functions
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-49>>
+    <no-break><pageref|auto-53>>
 
     <with|par-left|2tab|Different time averages
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-50>>
+    <no-break><pageref|auto-54>>
 
     <with|par-left|2tab|A quadratic identity
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-51>>
+    <no-break><pageref|auto-55>>
 
     <with|par-left|2tab|Removing the unknown constants
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-52>>
+    <no-break><pageref|auto-56>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|13<space|2spc>An
     intrinsic test in the two time directions>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-53><vspace|0.2fn>
+    <no-break><pageref|auto-57><vspace|0.2fn>
 
     <with|par-left|1tab|13.1<space|2spc>The transfer on one time step
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-54>>
+    <no-break><pageref|auto-58>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|14<space|2spc>Selection
     by opposite predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-55><vspace|0.2fn>
+    <no-break><pageref|auto-59><vspace|0.2fn>
 
     <with|par-left|1tab|14.1<space|2spc>How a nonzero parameter is detected
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-56>>
+    <no-break><pageref|auto-60>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|15<space|2spc>Locality
     of the oriented increments> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-57><vspace|0.2fn>
+    <no-break><pageref|auto-61><vspace|0.2fn>
 
     <with|par-left|1tab|15.1<space|2spc>Changing both exteriors of the input
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-58>>
+    <no-break><pageref|auto-62>>
 
     <with|par-left|1tab|15.2<space|2spc>Fixing the sign and amplitude
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-59>>
+    <no-break><pageref|auto-63>>
 
     <with|par-left|2tab|Applying the lower bound for short forecasts
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-60>>
+    <no-break><pageref|auto-64>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|16<space|2spc>Reduction
     to a single projection estimate> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-61><vspace|0.2fn>
+    <no-break><pageref|auto-65><vspace|0.2fn>
 
     <with|par-left|1tab|16.1<space|2spc>Locality at the terminal state
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-62>>
+    <no-break><pageref|auto-66>>
 
     <with|par-left|1tab|16.2<space|2spc>The limiting quadratic form
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-63>>
+    <no-break><pageref|auto-67>>
 
     <with|par-left|2tab|Commutation with spatial restrictions
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-64>>
+    <no-break><pageref|auto-68>>
 
     <with|par-left|2tab|Only a germ is available
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-65>>
+    <no-break><pageref|auto-69>>
 
     <with|par-left|1tab|16.3<space|2spc>One observation suffices to prove
     positivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-66>>
+    <no-break><pageref|auto-70>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|17<space|2spc>Changes
     at high points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-67><vspace|0.2fn>
+    <no-break><pageref|auto-71><vspace|0.2fn>
 
     <with|par-left|1tab|17.1<space|2spc>Exposing independent choices
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-68>>
+    <no-break><pageref|auto-72>>
 
     <with|par-left|1tab|17.2<space|2spc>A pair of maxima in the same cell
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-69>>
+    <no-break><pageref|auto-73>>
 
     <with|par-left|2tab|First compare with two Brownian perturbations
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-70>>
+    <no-break><pageref|auto-74>>
 
     <with|par-left|2tab|Inserting the true slices
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-71>>
+    <no-break><pageref|auto-75>>
 
     <with|par-left|2tab|The exterior of the comparison window
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-72>>
+    <no-break><pageref|auto-76>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|18<space|2spc>The
     cost of using a high point in reverse>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-73><vspace|0.2fn>
+    <no-break><pageref|auto-77><vspace|0.2fn>
 
     <with|par-left|1tab|18.1<space|2spc>Two comparisons with a growing
     threshold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-74>>
+    <no-break><pageref|auto-78>>
 
     <with|par-left|2tab|Flat comparison on one side
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-75>>
+    <no-break><pageref|auto-79>>
 
     <with|par-left|2tab|Change of threshold
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-76>>
+    <no-break><pageref|auto-80>>
 
     <with|par-left|1tab|18.2<space|2spc>The estimate for a marked cell
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-77>>
+    <no-break><pageref|auto-81>>
 
     <with|par-left|2tab|Where a change can occur
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-78>>
+    <no-break><pageref|auto-82>>
 
     <with|par-left|2tab|The comparison for two independent slices
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-79>>
+    <no-break><pageref|auto-83>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|19<space|2spc>Determination
     by linear predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-80><vspace|0.2fn>
+    <no-break><pageref|auto-84><vspace|0.2fn>
 
     <with|par-left|1tab|19.1<space|2spc>Which predictions span the martingale
     integrands? <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-81>>
+    <no-break><pageref|auto-85>>
 
     <with|par-left|1tab|19.2<space|2spc>Replacing a stochastic integral by
     additive observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-82>>
+    <no-break><pageref|auto-86>>
 
     <with|par-left|2tab|Convergence under the reference law
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-83>>
+    <no-break><pageref|auto-87>>
 
     <with|par-left|2tab|Initial prediction under the candidate law
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-84>>
+    <no-break><pageref|auto-88>>
 
     <with|par-left|2tab|What replaces the Markov assumption
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-85>>
+    <no-break><pageref|auto-89>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|20<space|2spc>An
     order test on the first moment> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-86><vspace|0.2fn>
+    <no-break><pageref|auto-90><vspace|0.2fn>
 
     <with|par-left|1tab|20.1<space|2spc>Comparison with an unbounded initial
     test <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-87>>
+    <no-break><pageref|auto-91>>
 
     <with|par-left|1tab|20.2<space|2spc>The equation for the predicted slope
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-88>>
+    <no-break><pageref|auto-92>>
 
     <with|par-left|2tab|Response <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-89>>
+    <no-break><pageref|auto-93>>
 
     <with|par-left|2tab|Temporal estimates
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-90>>
+    <no-break><pageref|auto-94>>
 
     <with|par-left|2tab|Testing the equation in reversed time
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-91>>
+    <no-break><pageref|auto-95>>
 
     <with|par-left|1tab|20.3<space|2spc>The inequalities on stochastic
     observables <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-92>>
+    <no-break><pageref|auto-96>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|21<space|2spc>Noise
     from the predicted first moment> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-93><vspace|0.2fn>
+    <no-break><pageref|auto-97><vspace|0.2fn>
 
     <with|par-left|2tab|Restoring the mean level
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-94>>
+    <no-break><pageref|auto-98>>
 
     <with|par-left|2tab|Second moments <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-95>>
+    <no-break><pageref|auto-99>>
 
     <with|par-left|2tab|The spatial noise
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-96>>
+    <no-break><pageref|auto-100>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|22<space|2spc>Removing
     an unknown smooth part of the height>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-97><vspace|0.2fn>
+    <no-break><pageref|auto-101><vspace|0.2fn>
 
     <with|par-left|1tab|22.1<space|2spc>Local observations
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-98>>
+    <no-break><pageref|auto-102>>
 
     <with|par-left|2tab|Expanding the measured square
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-99>>
+    <no-break><pageref|auto-103>>
 
     <with|par-left|2tab|Keeping only the local slope
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-100>>
+    <no-break><pageref|auto-104>>
 
     <with|par-left|2tab|Division <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-101>>
+    <no-break><pageref|auto-105>>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|23<space|2spc>Driving
     by changes in linear predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-102><vspace|0.2fn>
+    <no-break><pageref|auto-106><vspace|0.2fn>
 
     <with|par-left|2tab|Prediction errors from a single starting time
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-103>>
+    <no-break><pageref|auto-107>>
 
     <with|par-left|2tab|Spatial regularity of the unknown term
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-104>>
+    <no-break><pageref|auto-108>>
 
     <with|par-left|2tab|Inverting the observations
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-105>>
+    <no-break><pageref|auto-109>>
 
     <with|par-left|2tab|Prescribing a law
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-106>>
+    <no-break><pageref|auto-110>>
 
-    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|24<space|2spc>Scope
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|24<space|2spc>Exchanging
+    the two profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-111><vspace|0.2fn>
+
+    <with|par-left|1tab|24.1<space|2spc>The local condition
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-112>>
+
+    <with|par-left|2tab|Equivalent errors on the kinetic functions of gains
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-113>>
+
+    <with|par-left|2tab|Testing with stochastic observations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-114>>
+
+    <with|par-left|2tab|Strategy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-115>>
+
+    <with|par-left|1tab|24.2<space|2spc>Verification on the fixed point
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-116>>
+
+    <with|par-left|1tab|24.3<space|2spc>Transferring time
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-117>>
+
+    <with|par-left|2tab|Two separate cutoffs
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-118>>
+
+    <with|par-left|2tab|Integration up to the boundary
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-119>>
+
+    <with|par-left|1tab|24.4<space|2spc>Cancelling the Brownian parts
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-120>>
+
+    <with|par-left|2tab|Estimates at infinity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-121>>
+
+    <with|par-left|2tab|Approximation of the coupling
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-122>>
+
+    <with|par-left|2tab|The endpoint identity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-123>>
+
+    <with|par-left|1tab|24.5<space|2spc>From one maximum to the trajectory
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-124>>
+
+    <with|par-left|2tab|Testing finitely many positions
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-125>>
+
+    <with|par-left|2tab|Changing the input
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-126>>
+
+    <with|par-left|2tab|Selection <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-127>>
+
+    <with|par-left|2tab|The actual kinetic limits
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-128>>
+
+    <with|par-left|1tab|24.6<space|2spc>The initial value problem for the
+    signed measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-129>>
+
+    <with|par-left|2tab|Transfer at deterministic times
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-130>>
+
+    <with|par-left|2tab|Identification <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-131>>
+
+    <with|par-left|1tab|24.7<space|2spc>A stationary problem with just one
+    unknown <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-132>>
+
+    <with|par-left|2tab|What it means to prescribe the driver
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-133>>
+
+    <with|par-left|1tab|24.8<space|2spc>The moment bound from the first
+    predictions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-134>>
+
+    <with|par-left|1tab|24.9<space|2spc>Selection before proving time
+    continuity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-135>>
+
+    <with|par-left|2tab|Finite observations of the past
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-136>>
+
+    <with|par-left|2tab|Readings at deterministic times
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-137>>
+
+    <with|par-left|2tab|Necessity and change of units
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-138>>
+
+    <with|par-left|2tab|A time step under paired pasts
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-139>>
+
+    <with|par-left|2tab|The endpoints and their tails
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-140>>
+
+    <with|par-left|2tab|Conclusion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-141>>
+
+    <with|par-left|2tab|Why the number of past times must be allowed to grow
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-142>>
+
+    <with|par-left|1tab|24.10<space|2spc>Pathwise uniqueness for a given
+    current <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-143>>
+
+    <with|par-left|2tab|One variance bound under scaling
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-144>>
+
+    <with|par-left|2tab|Why the two conditions alone do not ensure existence
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-145>>
+
+    <with|par-left|2tab|A finite interval with one unknown
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-146>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|25<space|2spc>Recovering
+    the equation from one observation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-147><vspace|0.2fn>
+
+    <with|par-left|2tab|Why the bound extends to large times
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-148>>
+
+    <with|par-left|2tab|Proof strategy <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-149>>
+
+    <with|par-left|1tab|25.1<space|2spc>Locality of the prediction
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-150>>
+
+    <with|par-left|2tab|Convexity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-151>>
+
+    <with|par-left|2tab|A distant change of height
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-152>>
+
+    <with|par-left|2tab|Removing the exterior white variables
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-153>>
+
+    <with|par-left|2tab|Tilting the slope
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-154>>
+
+    <with|par-left|1tab|25.2<space|2spc>What survives the change of scale
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-155>>
+
+    <with|par-left|2tab|Variation inside an interval
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-156>>
+
+    <with|par-left|2tab|A local remainder
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-157>>
+
+    <with|par-left|2tab|Removing the first two terms
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-158>>
+
+    <with|par-left|1tab|25.3<space|2spc>Identification of the transition and
+    height <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-159>>
+
+    <with|par-left|2tab|Only a forward prediction is needed
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-160>>
+
+    <with|par-left|2tab|A possible spatial velocity
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-161>>
+
+    <with|par-left|2tab|Excluding transport
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-162>>
+
+    <with|par-left|2tab|No extra level process
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-163>>
+
+    <with|par-left|2tab|The normalisation and converse
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-164>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|26<space|2spc>Taking
+    the limit of a short-time test> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-165><vspace|0.2fn>
+
+    <with|par-left|2tab|A test using ordinary expectations
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-166>>
+
+    <with|par-left|2tab|One microscopic time unit
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-167>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|27<space|2spc>Application
+    to stationary KPZ on the line> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-168><vspace|0.2fn>
+
+    <with|par-left|1tab|27.1<space|2spc>Finite time inputs
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-169>>
+
+    <with|par-left|1tab|27.2<space|2spc>The exchange estimate
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-170>>
+
+    <with|par-left|1tab|27.3<space|2spc>Tightness by localisation
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-171>>
+
+    <with|par-left|2tab|One displacement <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-172>>
+
+    <with|par-left|2tab|The variance to start the iteration
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-173>>
+
+    <with|par-left|2tab|From a displacement to a path
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-174>>
+
+    <with|par-left|2tab|Independence of two restricted integrals
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-175>>
+
+    <with|par-left|2tab|Doubling the tail exponent
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-176>>
+
+    <with|par-left|1tab|27.4<space|2spc>Fixing the speed before the limit
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-177>>
+
+    <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|28<space|2spc>Scope
     of the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-107><vspace|0.2fn>
+    <no-break><pageref|auto-178><vspace|0.2fn>
 
     <vspace*|0.6fn><with|font-series|bold|math-font-series|bold|color|#8c1c13|References>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-108><vspace|0.2fn>
+    <no-break><pageref|auto-179><vspace|0.2fn>
   </table-of-contents>
 
   <section|The question of selection><label|sec:intro>
@@ -515,7 +795,7 @@
 
   <\equation>
     W<around|(|w|)>=<tfrac|1|4>lim<rsub|r*\<downarrow\>*0>
-    <big|int>w<around|(|t,x|)>*<around|(|V<rsub|r>*<around|(|t,x|)><rsup|2>-\<lambda\><rsub|r><rsup|2>|)>\<mathd\>x\<mathd\>t,<label|eq:square>
+    <big|int>w*<around|(|t,x|)>*<around|(|V<rsub|r>*<around|(|t,x|)><rsup|2>-\<lambda\><rsub|r><rsup|2>|)>\<mathd\>x\<mathd\>t,<label|eq:square>
   </equation>
 
   <\equation>
@@ -590,12 +870,97 @@
     </theorem>
   </key-result>
 
-  The negative answer leaves room for precise uniqueness criteria.
-  In<nbsp><cite|C>,<nbsp><cite|K> one can impose order on the response to
-  changing the present height. In particular the single inequality
-  of<nbsp><cite|K>, Theorem<nbsp>12.7, selects the usual law. We give a
-  different criterion involving the spatial locations at which predictions
-  change.
+  Theorem<nbsp><reference|thm:main> rules out uniqueness from the signed
+  equation and these symmetries alone. Earlier criteria
+  in<nbsp><cite|C>,<nbsp><cite|K> use the response of predictions to a change
+  of the present height. We will deduce the required order of that response
+  from a short-time condition on the evolution.
+
+  <subsection|Closing the kinetic equation>
+
+  <paragraph|Uniqueness in law>The shortest route to uniqueness in law is
+  Section<nbsp><reference|sec:exchange>. Read the height increment at a point
+  from <math|W> by spatial averaging. For two independent stationary copies
+  write <math|H<rsub|t>,H<rprime|'><rsub|t>> for the resulting heights, each
+  normalised to zero at the space-time origin. On <math|<around|[|-R,R|]>>
+  put
+
+  <\equation*>
+    M<rsub|R>*<around|(|f,g|)>=max<rsub|<around|\||x|\|>\<leqslant\>R><around|{|f<around|(|x|)>+g*<around|(|-x|)>|}>.
+  </equation*>
+
+  Compare <math|M<rsub|R>*<around|(|H<rsub|h>,H<rprime|'><rsub|0>|)>> and
+  <math|M<rsub|R>*<around|(|H<rsub|0>,H<rprime|'><rsub|h>|)>> on the event
+  that both ends of the initial sum are low. Multiply their difference by the
+  indicator of this event and by a product of two bounded observations, one
+  of each past. With a local fourth moment bound we require the expectation
+  to be <math|o<around|(|h|)>> for each fixed pair of observations. Without
+  that bound one can use bounded exponentials of the two maxima.
+  Theorem<nbsp><reference|thm:exchange> gives the precise necessary and
+  sufficient condition for stationary solutions with continuous heights and
+  spatial translation invariance.
+
+  The maximum uses a bounded interval. A past observation may use the whole
+  spatial profile at every earlier time. The test is imposed at each radius
+  in an unbounded sequence. For a scale invariant solution a single radius
+  suffices. For a Markov solution the two present profiles suffice. In
+  general no fixed bound on the number of observed past times works, as we
+  show in Section<nbsp><reference|sec:pairweight>.
+
+  Why use two copies? Integrating in two time variables lets us transfer a
+  whole time interval from one copy to the other. We can then pair two
+  Brownian profiles so that their sum after reflection is a prescribed
+  function. Letting it peak at several competing positions gives the Markov
+  property and the order required for the inviscid comparison
+  in<nbsp><cite|C>. Neither a transition kernel nor a comparison of variances
+  is an input to this test.
+
+  Corollary<nbsp><reference|cor:finiteN> gives the initial value problem on a
+  finite interval, with the initial slope and signed kinetic measure as
+  unknowns. It needs no assumption of stationarity in time. On the full time
+  line, Corollary<nbsp><reference|cor:onlynoise> specifies the stationary law
+  using only the signed measure as unknown.
+  Theorem<nbsp><reference|thm:subweight> gives another mean test, allowing
+  joint weights on the two pasts. With only second moments one can then prove
+  continuity in time as part of the result. Under exact scaling the error
+  need only be small relative to the height scale <math|h<rsup|1/3>>.
+
+  <paragraph|Pathwise uniqueness for a prescribed
+  current>Theorem<nbsp><reference|thm:energyinverse> distinguishes two
+  questions. Under two conditions on a given <math|W>, there is at most one
+  solution of the slope and current equations with white marginals on the
+  given probability space. No balance is needed to compare two such
+  solutions. Under spatial stationarity and exact scaling of the second
+  moments of slope increments, one variance bound suffices for pathwise
+  uniqueness given just the increments. Existence holds if <math|W> has the
+  selected law, and also for each law of <math|W> in
+  Theorem<nbsp><reference|thm:main>. The reconstruction subtracts a temporal
+  variance from an observed square to recover the incoming slope on
+  arbitrarily short initial intervals. Thus <math|W> contains both the
+  incoming state and fresh randomness. It cannot be prescribed independently
+  of that state. Corollary<nbsp><reference|cor:finitealone> formulates the
+  finite interval problem with just the signed measure as unknown.
+
+  <paragraph|Derivation of the equation by rescaling>One can also start
+  without an equation. For continuous heights with Brownian profiles,
+  stationary increments and <math|<around|\<\|\|\>|H<rsub|t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C*t<rsup|1/3>>
+  for some <math|p\<gtr\>6> and every <math|t\<gtr\>0>, the mean test
+  determines the law up to its speed, including the possibility of a frozen
+  profile. Theorem<nbsp><reference|thm:rigidity> obtains the equation by
+  rescaling short-time predictions. Their response to a remote change
+  controls the error of restricting the white slope to a block. Successive
+  Gaussian averages leave only a possible translation and a quadratic current
+  in the slope equation. The large-time bound excludes translation and an
+  extra martingale in the height level. A slope tilt at one time lag
+  determines the coefficient of the current.
+
+  Theorem<nbsp><reference|thm:rgselection> shows how to verify the test
+  before taking a scaling limit, using one time step for each approximating
+  law. In Section<nbsp><reference|sec:temperature> we apply this argument to
+  the stationary KPZ equation. A logarithmic average replaces the maximum
+  before passage to the limit. The heat kernel symmetry verifies the balance,
+  and a slope tilt gives speed one. We prove convergence of the heights and
+  tested slopes and identify the signed measure on the limiting trajectory.
 
   <subsection|A classification by prediction errors>
 
@@ -3127,7 +3492,7 @@
   For a fixed <math|k\<in\>\<cal-M\><rsup|+>> put
 
   <\equation*>
-    Z<rsub|h><around|(|k|)>=h<rsup|-1/2>*I<rsup|+><rsub|0,h><around|(|k|)>,<space|2em>q<rsub|d><around|(|F,x|)>=<around*|(|<frac|\<mathd\>A<rsup|d>*<around|(|F,\<cdot\>|)>|\<mathd\>A*<around|(|F,\<cdot\>|)>><around|(|x|)>|)><rsup|1/2>.
+    Z<rsub|h><around|(|k|)>=h<rsup|-1/2>*I<rsup|+><rsub|0,h><around|(|k|)>,<space|2em>q<rsub|d>*<around|(|F,x|)>=<around*|(|<frac|\<mathd\>A<rsup|d>*<around|(|F,\<cdot\>|)>|\<mathd\>A*<around|(|F,\<cdot\>|)>><around|(|x|)>|)><rsup|1/2>.
   </equation*>
 
   Write <math|F=X<rsub|0>>, <math|\<cal-L\><rsub|J,h>> for the forward
@@ -3206,7 +3571,7 @@
     bounded Borel <math|B> of the two states,
 
     <\equation>
-      lim<rsub|h*\<downarrow\>*0> \<bbb-E\>*<around|[|B*<around|(|F,F<rprime|'>|)>*Z<rsub|h><rsup|1><around|(|k|)>*Z<rsub|h><rsup|2><around|(|l|)>|]>=<big|int>B*<around|(|F,F<rprime|'>|)>*\<rho\>*<around|(|F,F<rprime|'>,x|)><frac|k<around|(|F,x|)>|q<rsub|d><around|(|F,x|)>>*<frac|l*<around|(|F<rprime|'>,x|)>|q<rsub|d><around|(|F<rprime|'>,x|)>>\<mathd\>\<omega\><rsub|I>.<label|eq:signcouple>
+      lim<rsub|h*\<downarrow\>*0> \<bbb-E\>*<around|[|B*<around|(|F,F<rprime|'>|)>*Z<rsub|h><rsup|1><around|(|k|)>*Z<rsub|h><rsup|2><around|(|l|)>|]>=<big|int>B*<around|(|F,F<rprime|'>|)>*\<rho\>*<around|(|F,F<rprime|'>,x|)><frac|k<around|(|F,x|)>|q<rsub|d>*<around|(|F,x|)>>*<frac|l*<around|(|F<rprime|'>,x|)>|q<rsub|d>*<around|(|F<rprime|'>,x|)>>\<mathd\>\<omega\><rsub|I>.<label|eq:signcouple>
     </equation>
 
     Expectations here include the common strip.
@@ -3315,7 +3680,7 @@
   <math|\<tau\>> by domination by the integrated row norm. With
 
   <\equation*>
-    b<rsub|1>=<frac|\<beta\><rsub|r,y><around|(|F,x|)>|q<rsub|d><around|(|F,x|)>>,<space|2em>b<rsub|2>=<frac|\<beta\><rsub|r,y><around|(|F<rprime|'>,x|)>|q<rsub|d><around|(|F<rprime|'>,x|)>>
+    b<rsub|1>=<frac|\<beta\><rsub|r,y><around|(|F,x|)>|q<rsub|d>*<around|(|F,x|)>>,<space|2em>b<rsub|2>=<frac|\<beta\><rsub|r,y><around|(|F<rprime|'>,x|)>|q<rsub|d>*<around|(|F<rprime|'>,x|)>>
   </equation*>
 
   take the subsequence of Lemma<nbsp><reference|lem:signcouple>. The result
@@ -4940,7 +5305,7 @@
     </equation*>
 
     <\equation*>
-      Z<rsub|l><around|(|t,x|)>=<frac|2*<sqrt|l>|h>*<around*|(|R<rsub|t+h><around|(|\<varphi\>|)>-R<rsub|t><around|(|\<varphi\>|)>-C<rsub|l>*<around|(|t,x|)>|)>,
+      Z<rsub|l>*<around|(|t,x|)>=<frac|2*<sqrt|l>|h>*<around*|(|R<rsub|t+h><around|(|\<varphi\>|)>-R<rsub|t><around|(|\<varphi\>|)>-C<rsub|l>*<around|(|t,x|)>|)>,
     </equation*>
 
     <\equation>
@@ -4955,7 +5320,7 @@
 
     <\equation>
       d<rsub|t><around|(|x|)>=lim<rsub|l*\<downarrow\>*0>
-      Z<rsub|l><around|(|t,x|)>/B<rsub|l>*<around|(|t,x|)><label|eq:recoverlocal>
+      Z<rsub|l>*<around|(|t,x|)>/B<rsub|l>*<around|(|t,x|)><label|eq:recoverlocal>
     </equation>
 
     with the quotient set to zero for zero denominator.
@@ -5095,11 +5460,11 @@
   For <math|r\<in\><around|[|0,T<rsub|0>|)>> let
 
   <\equation*>
-    Y<rsub|t><around|(|r,l|)>=<around|(|P<rsub|r>*l|)><around|(|X<rsub|t>|)>,<space|2em>l<around|(|F|)>=F<around|(|y|)>-F<around|(|z|)>.
+    Y<rsub|t>*<around|(|r,l|)>=<around|(|P<rsub|r>*l|)><around|(|X<rsub|t>|)>,<space|2em>l<around|(|F|)>=F<around|(|y|)>-F<around|(|z|)>.
   </equation*>
 
-  Then <math|Y<rsub|t><around|(|0,l|)>=l<around|(|X<rsub|t>|)>>. With
-  <math|<around|\<langle\>|Y<rsub|t>,a|\<rangle\>><rsub|l>=<big|int><rsub|0><rsup|T<rsub|0>>a<around|(|r|)>*Y<rsub|t><around|(|r,l|)>\<mathd\>r>,
+  Then <math|Y<rsub|t>*<around|(|0,l|)>=l<around|(|X<rsub|t>|)>>. With
+  <math|<around|\<langle\>|Y<rsub|t>,a|\<rangle\>><rsub|l>=<big|int><rsub|0><rsup|T<rsub|0>>a<around|(|r|)>*Y<rsub|t>*<around|(|r,l|)>\<mathd\>r>,
   the equation driven by <math|M<rsup|a,l>> of<nbsp><eqref|eq:testnoise> is
 
   <\equation>
@@ -5250,6 +5615,3163 @@
   Section<nbsp><reference|sec:order> and<nbsp><cite|K>, Theorem<nbsp>12.7,
   address that issue through the law of the solution.
 
+  <section|Exchanging the two profiles><label|sec:exchange>
+
+  The signed equation allows different laws even in the class of
+  Theorem<nbsp><reference|thm:main>. The following condition selects a law
+  using two independent copies of the <em|candidate>. Reflect the second
+  height in space and maximise the sum on a bounded interval. On pairs with
+  low endpoint values, compare the effect of advancing just the first copy
+  with that of advancing just the second.
+
+  We test the difference in expectation against a product of two bounded
+  observations of the pasts. Without these weights symmetry under exchange
+  would make the test automatic. We use either characteristic functions of
+  the maximum or its mean under a local fourth moment bound. Both versions
+  use the first velocity moment through a nonlinear observation. They require
+  neither a comparison with <math|P> nor an order assumption under changes of
+  input.
+
+  <subsection|The local condition>
+
+  Use a time stationary solution on the whole time line with one-time law
+  <math|\<gamma\>> satisfying<nbsp><eqref|eq:square>
+  and<nbsp><eqref|eq:burg>. Take the point readings
+  <math|J<rsub|s,t><around|(|x|)>> of Section<nbsp><reference|sec:order>.
+  Assume the heights are jointly continuous in space and time and the law is
+  invariant under space translations with repinning. We explain below which
+  bounds can replace spatial invariance. Write
+
+  <\equation*>
+    F=X<rsub|0>,<space|2em>J<rsub|t><around|(|x|)>=J<rsub|0,t><around|(|x|)>,<space|2em>H<rsub|t><around|(|x|)>=F<around|(|x|)>+J<rsub|t><around|(|x|)>.
+  </equation*>
+
+  In particular <math|X<rsub|t>=H<rsub|t>-H<rsub|t><around|(|0|)>> and the
+  increments of <math|H> are the point readings. These identities use
+  only<nbsp><eqref|eq:singleheight> and additivity. The past at time zero is
+  the whole history of the pinned states through zero. The current on any
+  past interval is measurable there by<nbsp><eqref|eq:square>. We take a
+  second independent history with the same law, writing
+  <math|G,J<rprime|'>,H<rprime|'>> in place of <math|F,J,H>. Use
+  <math|\<cal-H\>> for the pair of pasts. For <math|R\<gtr\>0> put
+
+  <\equation*>
+    M<rsub|R>*<around|(|f,g|)>=max<rsub|<around|\||x|\|>\<leqslant\>R><around|{|f<around|(|x|)>+g*<around|(|-x|)>|}>,<space|2em>S<rsub|R>*<around|(|f,g|)>=max<rsub|<around|\||x|\|>\<leqslant\>R><around|\||f<around|(|x|)>+g*<around|(|-x|)>|\|>.
+  </equation*>
+
+  Let <math|m<rsub|R>*<around|(|f,g|)>> be the lower median of
+  <math|<around|\||f<around|(|x|)>+g*<around|(|-x|)>|\|>> under uniform
+  sampling on <math|<around|[|-R,R|]>>. We only test pairs on
+
+  <\equation*>
+    B<rsub|R>=<around*|{|max<rsub|x=\<pm\>R><around|{|F<around|(|x|)>+G*<around|(|-x|)>|}>\<less\>-<tfrac|1|2>m<rsub|R>*<around|(|F,G|)>|}>.
+  </equation*>
+
+  The sum has value zero at zero. Thus both endpoints lie below a competing
+  value by more than half the median. This choice is invariant under a change
+  of scale. It allows a few large excursions away from the endpoints.
+
+  Let <math|A> and <math|B> be arbitrary bounded Borel observations of the
+  first and second past respectively. For a test <math|\<varphi\>> of a real
+  variable the balance is
+
+  <\equation>
+    lim<rsub|h*\<downarrow\>*0> <frac|1|h>*\<bbb-E\>*<around*|[|A*B*<space|0.17em>\<b-1\><rsub|B<rsub|R>>*<around*|{|\<varphi\>*<around|(|M<rsub|R>*<around|(|H<rsub|h>,G|)>|)>-\<varphi\>*<around|(|M<rsub|R>*<around|(|F,H<rprime|'><rsub|h>|)>|)>|}>|]>=0.<label|eq:balance>
+  </equation>
+
+  Use an unbounded sequence of radii <math|R>, taking the limit at each fixed
+  radius. Use one of the following choices throughout.
+
+  <\itemize>
+    <item>In the distribution test take <math|\<varphi\><around|(|z|)>=exp
+    <around|(|\<mathi\>\<lambda\>*z|)>> for every real <math|\<lambda\>>.
+
+    <item>In the mean test take just <math|\<varphi\><around|(|z|)>=z> and
+    require
+
+    <\equation>
+      sup<rsub|a\<in\>\<bbb-R\>> \<bbb-E\>*sup<rsub|0\<leqslant\>t\<leqslant\>T>
+      sup<rsub|a\<leqslant\>x\<leqslant\>a+1><around|\||J<rsub|t><around|(|x|)>|\|><rsup|4>\<less\>\<infty\>*<space|2em><around|(|T\<less\>\<infty\>|)>.<label|eq:exchangebox>
+    </equation>
+  </itemize>
+
+  There is no uniformity requirement over <math|A,B> or over frequencies. The
+  limit in<nbsp><eqref|eq:balance> concerns each fixed weighted expectation.
+  We do not assume a derivative of a conditional prediction at a given past.
+  One may take real and imaginary parts separately. In the mean version a
+  one-sided test suffices. Require the lower limit to be nonnegative for
+  nonnegative <math|A,B>. Exchanging the two independent histories preserves
+  <math|B<rsub|R>> and reverses the sign, since reflection of the interval
+  gives <math|M<rsub|R>*<around|(|f,g|)>=M<rsub|R>*<around|(|g,f|)>>. This
+  gives equality and then the full test by linearity.
+
+  <\theorem>
+    <dueto|Exchange at a maximum><label|thm:exchange> In either
+    version,<nbsp><eqref|eq:balance> is necessary and sufficient for the law
+    of the stationary KPZ fixed point. The conclusion includes the joint law
+    of the trajectory, the current and the signed kinetic measure
+    in<nbsp><eqref|eq:second>\U<eqref|eq:kin>, with the finiteness specified
+    in Corollary<nbsp><reference|cor:finiteN> below. No Markov property is
+    required. For a Markov candidate it suffices to take <math|A,B> functions
+    of the two present states. For a law with the scaling in
+    Theorem<nbsp><reference|thm:main> it suffices to use <math|R=1>.
+  </theorem>
+
+  For the distribution test the only uses of spatial invariance are
+
+  <\equation>
+    sup<rsub|x> \<bbb-E\><around|\||J<rsub|T><around|(|x|)>|\|><rsup|2>\<less\>\<infty\>,<space|2em>lim<rsub|L\<to\>\<infty\>>
+    sup<rsub|x> \<bbb-P\>*<around*|(|sup<rsub|0\<leqslant\>t\<leqslant\>T><around|\||J<rsub|t><around|(|x|)>|\|>\<gtr\>L|)>=0*<space|2em><around|(|T\<less\>\<infty\>|)>.<label|eq:exchangeweak>
+  </equation>
+
+  For the mean test<nbsp><eqref|eq:exchangebox> itself suffices in place of
+  spatial invariance. The Markov assertion follows by conditioning each past
+  multiplier on the present state, since the increments are measurable on
+  their own strips by<nbsp><eqref|eq:square>. The scaling assertion follows
+  by rescaling the cutoff in that equation and then taking the limit. The
+  pasts are carried into one another by the invertible change of scale. The
+  height factor just changes the frequency or multiplies the mean.
+
+  <paragraph|Equivalent errors on the kinetic functions of gains>It is
+  sometimes simpler to verify a single norm estimate. Measure the two gains
+
+  <\equation*>
+    Y<rsub|h>=M<rsub|R>*<around|(|H<rsub|h>,G|)>-M<rsub|R>*<around|(|F,G|)>,<space|2em>Y<rprime|'><rsub|h>=M<rsub|R>*<around|(|F,H<rprime|'><rsub|h>|)>-M<rsub|R>*<around|(|F,G|)>.
+  </equation*>
+
+  Their kinetic functions, with <math|\<chi\>> as in
+  Section<nbsp><reference|sec:intro>, give one conditional difference
+
+  <\equation*>
+    D<rsub|R,h><around|(|z|)>=\<bbb-E\>*<around|[|\<chi\><around|(|Y<rsub|h>,z|)>-\<chi\><around|(|Y<rprime|'><rsub|h>,z|)>\<mid\>\<cal-H\>|]>.
+  </equation*>
+
+  Here <math|z> is a threshold for a height gain. There is no velocity
+  rescaling of the original slope in this test. For the distribution and mean
+  tests respectively use
+
+  <\equation>
+    e<rsub|R><around|(|h|)>=\<bbb-E\>*<around*|[|\<b-1\><rsub|B<rsub|R>>*<big|int><rsub|\<bbb-R\>><around|\||D<rsub|R,h><around|(|z|)>|\|>\<mathd\>z|]>,<label|eq:exchangetail>
+  </equation>
+
+  <\equation>
+    e<rsub|R><around|(|h|)>=\<bbb-E\><around*|[|\<b-1\><rsub|B<rsub|R>><around*|\||<big|int><rsub|\<bbb-R\>>D<rsub|R,h><around|(|z|)>\<mathd\>z|\|>|]>=\<bbb-E\><around*|[|\<b-1\><rsub|B<rsub|R>><around|\||\<bbb-E\>*<around|[|Y<rsub|h>-Y<rprime|'><rsub|h>\<mid\>\<cal-H\>|]>|\|>|]>.<label|eq:exchangemean>
+  </equation>
+
+  Both are finite since <math|<big|int><around|\||\<chi\><around|(|y,z|)>|\|>\<mathd\>z=<around|\||y|\|>>
+  and the maxima at a fixed time are integrable by the Brownian marginal and
+  the second moment of <math|J<rsub|h><around|(|0|)>>. Use conditional
+  kernels to choose jointly measurable versions. One can
+  replace<nbsp><eqref|eq:balance> in the theorem by
+
+  <\equation>
+    liminf<rsub|h*\<downarrow\>*0> <frac|e<rsub|R><around|(|h|)>|h>=0*<space|1em><text|for
+    an unbounded sequence of radii >R.<label|eq:exchange>
+  </equation>
+
+  Indeed, writing <math|c=M<rsub|R>*<around|(|F,G|)>>, we have
+  <math|\<varphi\>*<around|(|c+y|)>-\<varphi\><around|(|c|)>=<big|int>\<varphi\><rprime|'>*<around|(|c+z|)>*\<chi\><around|(|y,z|)>\<mathd\>z>.
+  Thus the numerator in<nbsp><eqref|eq:balance> is bounded in absolute value
+  by <math|<around|\<\|\|\>|A|\<\|\|\>><rsub|\<infty\>><around|\<\|\|\>|B|\<\|\|\>><rsub|\<infty\>><around|\<\|\|\>|\<varphi\><rprime|'>|\<\|\|\>><rsub|\<infty\>>e<rsub|R><around|(|h|)>>.
+  The proof of sufficiency uses only convergence to zero along a sequence.
+  Conversely we verify both norm estimates directly for the selected law.
+
+  For scale invariant solutions the change of threshold gives
+
+  <\equation>
+    e<rsub|R><around|(|h|)>=<sqrt|R>*<space|0.17em>e<rsub|1>*<around|(|h/R<rsup|3/2>|)>.<label|eq:exchangescale>
+  </equation>
+
+  Equivalently one can work at unit time and ask that
+  <math|liminf<rsub|L\<to\>\<infty\>> L*e<rsub|L><around|(|1|)>=0>, by
+  setting <math|h=L<rsup|-3/2>>. This tests an error at large spatial scales
+  without taking a time derivative.
+
+  <paragraph|Testing with stochastic observations>The errors can be written
+  without conditional kernels. For<nbsp><eqref|eq:exchangetail> take the
+  supremum of
+
+  <\equation*>
+    \<bbb-E\>*<big|int>A<around|(|z|)>*<around|(|\<chi\><around|(|Y<rsub|h>,z|)>-\<chi\><around|(|Y<rprime|'><rsub|h>,z|)>|)>\<mathd\>z
+  </equation*>
+
+  over measurable functions of the two pasts and <math|z> with
+  <math|<around|\||A<around|(|z|)>|\|>\<leqslant\>\<b-1\><rsub|B<rsub|R>>>.
+  Take the sign of the conditional difference on <math|B<rsub|R>> to obtain
+  equality. Use the same supremum with <math|A> independent of <math|z> for
+  the mean test. After factoring out <math|\<b-1\><rsub|B<rsub|R>>> one may
+  use bounded continuous cylinders in a countable generating list of past
+  coordinates and the threshold. Approximate the bounded sign by such
+  functions bounded by one in the finite measure weighted by the absolute
+  difference of the two kinetic functions, using conditional expectation on
+  finite lists and continuous approximation there.
+
+  <paragraph|Strategy>We first transfer a whole time interval from one
+  profile to the other. The key to using separate past observations is to
+  integrate along both time variables before taking the derivative. A cutoff
+  in each past stops the argument at the spatial boundary. We then choose the
+  second initial profile to cancel the first except for a deterministic
+  function. This is a singular coupling of the two states. We can use it
+  because the time transfer is proved first under independent sampling and
+  the resulting endpoint observations are continuous in the profile that has
+  stayed still. By shaping the deterministic function we can test competing
+  positions at will. The result gives both the Markov property and the signs
+  on predictions used for comparison in Section<nbsp><reference|sec:order>.
+
+  <subsection|Verification on the fixed point>
+
+  Under <math|P> condition on the two pasts. We can couple the <em|two
+  readings> using one independent landscape. By the flip symmetry and the
+  parabolic estimate of Dauvergne, Ortmann and Virág<nbsp><cite|DOV>,
+  Lemma<nbsp>10.2 and Corollary<nbsp>10.7, the two readings are the suprema
+  of the same function
+
+  <\equation*>
+    F<around|(|x|)>+\<cal-L\><around|(|x,0;y,h|)>+G*<around|(|-y|)>
+  </equation*>
+
+  with <math|<around|\||y|\|>\<leqslant\>R> in the first experiment and
+  <math|<around|\||x|\|>\<leqslant\>R> in the second. The other variable is
+  unrestricted. In the second experiment the kernel used for the evolution of
+  <math|G> is the one from <math|-y> to <math|-x>. In law the flipped kernel
+  agrees with the original one. Independence of the two actual futures is not
+  needed to compare their conditional laws.
+
+  Here are details of the boundary estimate. At fixed <math|R>, except on a
+  set of probability <math|O<rsub|R,m><around|(|h<rsup|m>|)>> for every
+  <math|m>, the two Brownian paths have absolute value bounded by
+  <math|h<rsup|-1/16>*<around|(|1+<around|\||x|\|>|)>> everywhere and
+  oscillation at distances at most <math|h<rsup|1/4>> on
+  <math|<around|[|-R-1,R+1|]>> at most <math|h<rsup|1/16>/8>. Use Brownian
+  maximal bounds on unit intervals for the first assertion and on overlapping
+  intervals of length <math|2*h<rsup|1/4>> for the second. We may also
+  suppose <math|m<rsub|R>*<around|(|F,G|)>\<geqslant\>h<rsup|1/16>>. Indeed
+  the sum is Brownian of variance parameter four. On <math|<around|[|0,R|]>>
+  the <math|k>th moment of the time this Brownian path spends in
+  <math|<around|[|-a,a|]>> is bounded by
+
+  <\equation*>
+    k!<around|(|C*a|)><rsup|k>*<big|int><rsub|0\<less\>x<rsub|1>\<less\>\<cdots\>\<less\>x<rsub|k>\<less\>R><big|prod><rsub|i=1><rsup|k><around|(|x<rsub|i>-x<rsub|i-1>|)><rsup|-1/2>\<mathd\>x<rsub|1>*\<cdots\>\<mathd\>x<rsub|k>\<leqslant\>C<rsub|k,R>*a<rsup|k>,<space|2em>x<rsub|0>=0,
+  </equation*>
+
+  by successive Gaussian density bounds. Use the same estimate on
+  <math|<around|[|-R,0|]>>. A median below <math|a> requires occupation of
+  length at least <math|R/2> on one side. Take <math|k> arbitrarily large.
+  Off a further set of probability <math|O<rsub|R,m><around|(|h<rsup|m>|)>>
+  for each <math|m>, the landscape bound gives
+
+  <\equation*>
+    <around*|\||\<cal-L\><around|(|x,0;y,h|)>+<around|(|x-y|)><rsup|2>/h|\|>\<leqslant\>C*h<rsup|1/3-1/16>*log<rsup|2><around|(|2+<around|\||x|\|>+<around|\||y|\|>+1/h|)>
+  </equation*>
+
+  simultaneously. If at least one coordinate lies in
+  <math|<around|[|-R,R|]>>, the cost for <math|<around|\||x-y|\|>\<gtr\>h<rsup|1/4>>
+  then puts the value below <math|-1> for small <math|h>. Indeed with
+  <math|d=<around|\||x-y|\|>>, <math|d<rsup|2>/h> dominates both
+  <math|C<rsub|R>*h<rsup|-1/16>*<around|(|1+d|)>> and the logarithmic term
+  uniformly on that range. For shorter distances, a pair crossing an endpoint
+  has value at most <math|-h<rsup|1/16>/4+o<around|(|h<rsup|1/16>|)>> on
+  <math|B<rsub|R>>, while <math|<around|(|0,0|)>> gives at least
+  <math|-o<around|(|h<rsup|1/16>|)>>. Both suprema therefore agree with the
+  one restricted in both coordinates. The integral of the absolute difference
+  of the two kinetic functions is the absolute difference of the gains.
+  Consequently the tail error, and hence the mean error, is
+  <math|O<rsub|R,m><around|(|h<rsup|m>|)>> for every <math|m>, by conditional
+  contraction and Cauchy\USchwarz. Both readings have bounded second moments
+  at fixed <math|R>. In fact<nbsp><eqref|eq:exchangebox> holds by Brownian
+  growth and the same parabolic estimate on <math|0\<less\>t\<leqslant\>T>,
+  as in<nbsp><cite|C>, Section<nbsp>2.1. On a bounded target set the supremum
+  is bounded above by maximising the linear growth and logarithmic error
+  against a negative quadratic, and below by taking the starting point equal
+  to the target. These bounds have all finite moments.
+
+  <subsection|Transferring time>
+
+  Assume<nbsp><eqref|eq:balance> in one of the versions. Write <math|\<pi\>>
+  for the law of a single past, denoted by <math|\<omega\>>. Use regular
+  conditional probabilities on the continuous path spaces. For each joint law
+  <math|\<nu\>> of two pasts used below we continue the two paths
+  independently given the pasts, with their original conditional kernels.
+  Both marginals of <math|\<nu\>> will be absolutely continuous with respect
+  to <math|\<pi\>>. Denote expectation for this experiment by
+  <math|\<bbb-E\><rsub|\<nu\>>>.
+
+  Fix <math|T\<gtr\>0> and let <math|b<rsub|R>=R<rsup|1/4>>. For the moment
+  suppose <math|\<nu\>\<ll\>\<pi\>\<otimes\>\<pi\>> and is carried by the
+  open region
+
+  <\equation>
+    F<around|(|x|)>+G*<around|(|-x|)>\<less\>-<tfrac|1|2>S<rsub|R>*<around|(|F,G|)>-4*b<rsub|R>*<space|2em><around|(|x=\<pm\>R|)>.<label|eq:room>
+  </equation>
+
+  Define
+
+  <\equation*>
+    a<rsub|t><around|(|x|)>=sup<rsub|0\<leqslant\>s\<leqslant\>t><around|\||X<rsub|s><around|(|x|)>-F<around|(|x|)>|\|>,<space|2em>k<rsub|t>=max
+    <around|{|a<rsub|t>*<around|(|-R|)>,a<rsub|t><around|(|R|)>,q<rsub|3/4><around|(|a<rsub|t>|)>|}>,
+  </equation*>
+
+  where <math|q<rsub|3/4>> is the lower three-quarter quantile for uniform
+  position on <math|<around|[|-R,R|]>>. This quantile changes by at most the
+  uniform distance between functions. Consequently <math|k<rsub|t>> is
+  continuous and nondecreasing. Put
+
+  <\equation*>
+    D<rsub|R>=<around|{|k<rsub|T>\<geqslant\>b<rsub|R>/2*<text|or>k<rprime|'><rsub|T>\<geqslant\>b<rsub|R>/2|}>.
+  </equation*>
+
+  In the distribution test put <math|U<rsub|R>=1>. In the mean test put
+  <math|U<rsub|R>=sup<rsub|0\<leqslant\>s,v\<leqslant\>T><around|\||M<rsub|R>*<around|(|H<rsub|s>,H<rprime|'><rsub|v>|)>|\|>>.
+  We claim that whenever <math|\<bbb-E\><rsub|\<nu\>>*U<rsub|R>\<less\>\<infty\>>,
+
+  <\equation>
+    <around*|\||\<bbb-E\><rsub|\<nu\>>*<around|[|\<varphi\>*<around|(|M<rsub|R>*<around|(|H<rsub|T>,G|)>|)>-\<varphi\>*<around|(|M<rsub|R>*<around|(|F,H<rprime|'><rsub|T>|)>|)>|]>|\|>\<leqslant\>4*\<bbb-E\><rsub|\<nu\>>*<around|[|U<rsub|R>*\<b-1\><rsub|D<rsub|R>>|]>.<label|eq:transfermax>
+  </equation>
+
+  <paragraph|Two separate cutoffs>Start with the unnormalised product weight
+  <math|A*B> where <math|A,B> are bounded nonnegative observations of the
+  initial pasts, supported on a product set in<nbsp><eqref|eq:room>. Let
+  <math|w<rsub|s>> be a continuous nonincreasing function of <math|k<rsub|s>>
+  between zero and one, equal to one up to <math|b<rsub|R>/2> and zero from
+  <math|b<rsub|R>> on. Use <math|w<rprime|'><rsub|v>> for the second
+  trajectory. Write
+
+  <\equation*>
+    Z*<around|(|s,v|)>=\<varphi\>*<around|(|M<rsub|R>*<around|(|H<rsub|s>,H<rprime|'><rsub|v>|)>|)>.
+  </equation*>
+
+  Whenever <math|A*B*w<rsub|s>*w<rprime|'><rsub|v>\<gtr\>0> the two repinned
+  states at <math|s,v> satisfy <math|B<rsub|R>>. Their endpoint sums increase
+  by at most <math|2*b<rsub|R>>, and the two sets of good positions after
+  reflection overlap on length at least <math|R>. Hence the new median is at
+  most <math|S<rsub|R>*<around|(|F,G|)>+2*b<rsub|R>>.
+  Use<nbsp><eqref|eq:room>.
+
+  Take <math|S\<gtr\>T> and bounded continuous functions <math|f,g> on
+  <math|<around|[|0,S|]>>. Put
+
+  <\equation*>
+    D<rsub|h>*Z*<around|(|s,v|)>=<frac|Z*<around|(|s+h,v|)>-Z*<around|(|s,v+h|)>|h>.
+  </equation*>
+
+  Then
+
+  <\equation>
+    lim<rsub|h*\<downarrow\>*0> \<bbb-E\>*<around*|[|A*B*<big|int><rsub|0><rsup|S><big|int><rsub|0><rsup|S>f<around|(|s|)>*g<around|(|v|)>*w<rsub|s>*w<rprime|'><rsub|v>*<space|0.17em>D<rsub|h>*Z*<around|(|s,v|)>\<mathd\>s\<mathd\>v|]>=0.<label|eq:doubletime>
+  </equation>
+
+  Indeed, on repinning at <math|s,v>, for the identity the two added levels
+  cancel. For the exponential their contribution is the product <math|exp
+  <around|(|\<mathi\>\<lambda\>*J<rsub|s><around|(|0|)>|)>*exp
+  <around|(|\<mathi\>\<lambda\>*J<rprime|'><rsub|v><around|(|0|)>|)>>. Absorb
+  each factor into its own past observation. To be explicit, stationarity
+  writes the first past multiplier in<nbsp><eqref|eq:balance> as
+
+  <\equation*>
+    <big|int><rsub|0><rsup|S>f<around|(|s|)>*A<around|(|\<omega\><rsub|-s>|)>*w<rsub|-s,0>*exp
+    <around|(|\<mathi\>\<lambda\>*J<rsub|-s,0><around|(|0|)>|)>\<mathd\>s,
+  </equation*>
+
+  where <math|\<omega\><rsub|-s>> is the past up to <math|-s> shifted to the
+  origin and <math|w<rsub|-s,0>> is the same cutoff computed from <math|-s>
+  to zero. Omit the exponential in the mean case. This is one fixed bounded
+  observation of the past. The second is formed independently in the same
+  way. Fubini and stationarity now give<nbsp><eqref|eq:doubletime> with
+  precisely these two tests. One may use the continuous height history with
+  its present level removed, since the elapsed height increments are known in
+  the past. The extra indicator <math|B<rsub|R>> is one on the support by the
+  preceding observation.
+
+  <paragraph|Integration up to the boundary>By linearity we may use
+  <math|\<eta\>*<around|(|s+v|)>> in place of
+  <math|f<around|(|s|)>*g<around|(|v|)>> for any polynomial <math|\<eta\>>.
+  We describe the limit on individual paths. In the first forward difference
+  change <math|s+h> to <math|s>. The two boundary terms are the integrals in
+  <math|v> at <math|s=S> and <math|s=0>, with opposite signs. The interior
+  terms are minus the integrals of <math|Z> against
+
+  <\equation*>
+    \<eta\><rprime|'>*<around|(|s+v|)>*w<rsub|s>*w<rprime|'><rsub|v>\<mathd\>s\<mathd\>v+\<eta\>*<around|(|s+v|)>*w<rprime|'><rsub|v>\<mathd\>w<rsub|s>\<mathd\>v.
+  </equation*>
+
+  This follows from ordinary integration by parts for continuous functions of
+  bounded variation used as weights. In detail the difference quotient of the
+  weight integrated against <math|Z> averages <math|Z> over intervals of
+  length <math|h> against the derivative measure. Uniform continuity gives
+  the limit, with the boundary averages converging to the boundary values.
+  The absolute bound is a constant depending on <math|S,\<eta\>> times the
+  supremum of <math|<around|\||Z|\|>> on a fixed slightly larger square,
+  integrable by<nbsp><eqref|eq:exchangebox> and the Brownian input in the
+  mean case. Subtract the calculation in <math|v>. The terms with
+  <math|\<eta\><rprime|'>> cancel. Thus the limiting identity extends to
+  every continuous <math|\<eta\>> on <math|<around|[|0,2*S|]>> by uniform
+  polynomial approximation. In particular convergence
+  in<nbsp><eqref|eq:balance> along a common subsequence suffices.
+
+  Take <math|\<eta\>> a nonnegative continuous density supported in
+  <math|<around|(|0,T|)>>. The upper boundary terms vanish. With
+  <math|w<rsub|0>=w<rprime|'><rsub|0>=1>, the remaining boundary terms give
+
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|>|<cell|\<bbb-E\>*<around*|[|A*B*<big|int><rsub|0><rsup|T>\<eta\><around|(|t|)>*<around|(|w<rsub|t>*Z*<around|(|t,0|)>-w<rprime|'><rsub|t>*Z*<around|(|0,t|)>|)>\<mathd\>t|]>>>|<row|<cell|>|<cell|<space|1em>=\<bbb-E\>*<around*|[|A*B<big|iint><rsub|<around|[|0,S|]><rsup|2>>\<eta\>*<around|(|s+v|)>*Z*<around|(|s,v|)>*<around|(|w<rprime|'><rsub|v>\<mathd\>w<rsub|s>\<mathd\>v-w<rsub|s>\<mathd\>s\<mathd\>w<rprime|'><rsub|v>|)>|]>.>>>>>
+  </equation*>
+
+  Each integral on the right has cost at most
+  <math|\<bbb-E\>*<around|[|A*B*U<rsub|R>*\<b-1\><rsub|D<rsub|R>>|]>>. Indeed
+  the cutoff variations are at most one, they vanish off <math|D<rsub|R>> up
+  to <math|T>, and integrating <math|\<eta\>*<around|(|s+v|)>> in the other
+  variable costs at most one. Removing the two remaining cutoffs on the left
+  costs at most twice the same amount. Concentrate the density at <math|T>
+  from the left and use continuity. This proves<nbsp><eqref|eq:transfermax>
+  with the product weight.
+
+  Finally the open region<nbsp><eqref|eq:room> is a countable union of
+  rectangles in the two pasts. Disjointise by successively subtracting finite
+  unions of rectangles. On each piece nonnegative sums of product weights
+  approximate any nonnegative density in <math|L<rsup|1>> for the product law
+  weighted by <math|1+\<bbb-E\><around|[|U<rsub|R>\<mid\>\<cal-H\>|]>>, by
+  simple function approximation on the rectangle algebra. Use integrability
+  under <math|\<nu\>> for truncation and summation. This proves the claim.
+
+  For a stationary history one can even take just bounded continuous
+  <math|A,B> in<nbsp><eqref|eq:balance> using the topology of local uniform
+  convergence of the past heights, with the present level removed. Indeed the
+  integrated past multipliers in the proof of<nbsp><eqref|eq:doubletime> are
+  then continuous by dominated convergence. In the last rectangle argument
+  first approximate bounded weights on each open rectangle by continuous ones
+  vanishing outside it. For indicator products it suffices to do so on each
+  history in the corresponding marginal of the finite weighted law, using
+  continuous cutoffs of the open sets. Bounded approximation in these two
+  marginals gives the stated approximation of the product. One can use the
+  original countable open cover even after disjointising, by working inside
+  the covering rectangle for each piece.
+
+  <subsection|Cancelling the Brownian parts>
+
+  Put <math|\<psi\><around|(|x|)>=<around|(|1+<around|\||x|\|>|)><rsup|2/5>>.
+  Consider deterministic locally absolutely continuous <math|d> with
+  <math|d<rprime|'>\<in\>L<rsup|2><around|(|\<bbb-R\>|)>> and
+  <math|d=-c*\<psi\>+O<around|(|1|)>> at infinity for some <math|c\<gtr\>0>.
+  There is no restriction on <math|d<around|(|0|)>>. For a pinned profile
+  <math|F> define
+
+  <\equation>
+    G*<around|(|-x|)>=d<around|(|x|)>-d<around|(|0|)>-F<around|(|x|)>.<label|eq:companion>
+  </equation>
+
+  The law of <math|G> for <math|F\<sim\>\<gamma\>> is equivalent to
+  <math|\<gamma\>>, with density in every finite <math|L<rsup|p>> by Gaussian
+  translation. Draw <math|F> with law <math|\<gamma\>> and, conditionally on
+  it, draw the two pasts independently from the disintegrations at <math|F>
+  and <math|G> respectively. Write <math|\<lambda\><rsub|d>> for this
+  coupling. The first marginal is <math|\<pi\>> and the second is a tilt of
+  <math|\<pi\>> by that same density evaluated at the present state.
+
+  <\lemma>
+    <dueto|Duality for the current><label|lem:currentdual> Let <math|J> have
+    the conditional law of the future increments given the first past, and
+    <math|J<rprime|'>> the corresponding law given the second. For
+    <math|\<lambda\><rsub|d>>-almost every pair of pasts the two variables
+
+    <\equation>
+      sup<rsub|x><around|{|d<around|(|x|)>+J<rsub|T><around|(|x|)>|}>,<space|2em>sup<rsub|x><around|{|d<around|(|x|)>+J<rprime|'><rsub|T>*<around|(|-x|)>|}><label|eq:currentdual>
+    </equation>
+
+    have the same conditional distribution in the distribution test and the
+    same conditional mean in the mean test. In particular the conditional
+    quantity on each side depends only on the present state of that side.
+  </lemma>
+
+  <\proof>
+    <paragraph|Estimates at infinity>At any fixed <math|T>, almost surely
+    <math|J<rsub|T><around|(|x|)>=o<around|(|\<psi\><around|(|x|)>|)>> at
+    infinity under<nbsp><eqref|eq:exchangeweak>. On
+    <math|L\<leqslant\><around|\||x|\|>\<leqslant\>2*L> use a grid of spacing
+    at most <math|L<rsup|2/3>> with <math|O<around|(|L<rsup|1/3>|)>> points.
+    The probability of exceeding <math|\<epsilon\>*L<rsup|2/5>> in absolute
+    value at a grid point somewhere is at most
+    <math|C<rsub|T>*\<epsilon\><rsup|-2>*L<rsup|1/3-4/5>>. The oscillations
+    between grid points are bounded by those of two Brownian profiles, since
+    <math|J<rsub|T><around|(|x|)>-J<rsub|T><around|(|0|)>=X<rsub|T><around|(|x|)>-F<around|(|x|)>>.
+    The error probabilities for the same threshold are summable over dyadic
+    <math|L> by the Brownian maximal bound. This proves the claim and
+    finiteness in<nbsp><eqref|eq:currentdual>.
+
+    For the mean version we have in addition
+
+    <\equation>
+      V=sup<rsub|0\<leqslant\>s\<leqslant\>T>
+      sup<rsub|x\<in\>\<bbb-R\>><around|(|<around|\||J<rsub|s><around|(|x|)>|\|>-\<delta\>*\<psi\><around|(|x|)>|)><rsub|+>\<in\>L<rsup|5/4>.<label|eq:dualmajorant>
+    </equation>
+
+    Here take any <math|0\<less\>\<delta\>\<less\>min <around|(|1,c/2|)>>. On
+    the cell <math|<around|[|j,j+1|]>> use
+    <math|<around|(|a-b|)><rsub|+><rsup|5/4>\<leqslant\>a<rsup|4>*b<rsup|-11/4>>
+    for <math|a\<geqslant\>0,b\<gtr\>0> with <math|b> the minimum of
+    <math|\<delta\>*\<psi\>> on the cell. The sum of the bounds is finite
+    by<nbsp><eqref|eq:exchangebox>, since
+    <math|<around|(|2/5|)>*<around|(|11/4|)>\<gtr\>1>. In particular the
+    majorant is integrable also under the second marginal, by Hölder. These
+    arguments apply after any bounded weighting of <math|\<lambda\><rsub|d>>.
+
+    <paragraph|Approximation of the coupling>Weight <math|\<lambda\><rsub|d>>
+    by an arbitrary bounded nonnegative function of both pasts and normalise
+    to get <math|\<nu\>>. It is essential to allow this weight, since we want
+    a conditional identity. The law <math|\<nu\>> is in general singular on
+    the pair. For fixed <math|R> in the test sequence, partition the
+    restrictions of pinned profiles to <math|<around|[|-R,R|]>> into
+    countably many Borel sets of supremum diameter at most
+    <math|\<epsilon\>\<leqslant\>1>. Draw the pair of cell indices under
+    <math|\<nu\>>, then draw the pasts independently given these indices,
+    each from its own marginal under <math|\<nu\>> conditioned on its own
+    cell. The resulting <math|\<nu\><rsub|\<epsilon\>>> has the same two
+    marginals as <math|\<nu\>> and is absolutely continuous relative to
+    <math|\<pi\>\<otimes\>\<pi\>>, by the countable mixture formula. Since
+    each used pair of cells contains a pair
+    satisfying<nbsp><eqref|eq:companion>, we have
+
+    <\equation*>
+      sup<rsub|<around|\||x|\|>\<leqslant\>R><around|\||F<around|(|x|)>+G*<around|(|-x|)>-d<around|(|x|)>+d<around|(|0|)>|\|>\<leqslant\>2*\<epsilon\>*<space|1em>\<nu\><rsub|\<epsilon\>><text|-almost
+      surely>.
+    </equation*>
+
+    Both endpoint sums are <math|-c*\<psi\><around|(|R|)>+O<rsub|d><around|(|1|)>>
+    and <math|S<rsub|R>*<around|(|F,G|)>\<leqslant\>c*\<psi\><around|(|R|)>+O<rsub|d><around|(|1|)>>.
+    Thus<nbsp><eqref|eq:room> holds for all large <math|R>, uniformly in
+    <math|\<epsilon\>>.
+
+    In the mean version, for these laws
+
+    <\equation*>
+      U<rsub|R>\<leqslant\>C<rsub|d>+V+V<rprime|'>.
+    </equation*>
+
+    For the upper bound use <math|d<around|(|x|)>+2*\<delta\>*\<psi\><around|(|x|)>>
+    bounded above. For the lower bound evaluate the maximum at zero. This
+    also gives uniform integrability as <math|R> and <math|\<epsilon\>> vary,
+    since the two marginals are fixed. In both versions the probability of
+    <math|D<rsub|R>> tends uniformly to zero under the fixed marginals.
+    Indeed under <math|\<pi\>> this follows at the endpoints
+    from<nbsp><eqref|eq:exchangeweak>. In the interior a quantile of at least
+    <math|b<rsub|R>/2> requires <math|a<rsub|T><around|(|x|)>\<gtr\>b<rsub|R>/4>
+    on at least a quarter of the interval. Integrate this last probability in
+    <math|x> and apply Markov's inequality to the fraction of bad positions.
+    Use absolute continuity for the two fixed marginals. Thus the right side
+    of<nbsp><eqref|eq:transfermax> tends to zero uniformly in
+    <math|\<epsilon\>>.
+
+    <paragraph|The endpoint identity>Translate both arguments by
+    <math|d<around|(|0|)>> in<nbsp><eqref|eq:transfermax>. For the mean test
+    this just adds a cancelling constant. For exponentials it multiplies the
+    difference by a phase. The two translated maxima differ by at most
+    <math|2*\<epsilon\>> each from the corresponding quantities
+    in<nbsp><eqref|eq:currentdual> restricted to <math|<around|[|-R,R|]>>.
+    Each replacement now involves only <em|one> path. Hence its expectation
+    under <math|\<nu\><rsub|\<epsilon\>>> equals its expectation under
+    <math|\<nu\>>. Send <math|\<epsilon\>> to zero and then <math|R> to
+    infinity, using the preceding bounds. This gives equality of expectations
+    under every such <math|\<nu\>>. The bounded weight was arbitrary, so we
+    have the conditional identity, using rational frequencies and uniqueness
+    of characteristic functions in the distribution version. Given <math|F>,
+    the two pasts under <math|\<lambda\><rsub|d>> are independent. Equal
+    functions of them must be constant conditionally on <math|F>, as seen by
+    testing their level sets. Since <math|F> and <math|G> determine each
+    other, this proves the last assertion.
+  </proof>
+
+  <subsection|From one maximum to the trajectory>
+
+  <\render-proof|Proof of sufficiency in Theorem<nbsp><reference|thm:exchange>>
+    We first remove the past from the transition and then obtain the two
+    order inequalities for predictions. No regularity of a transition as a
+    function of its starting profile is used.
+
+    <paragraph|Testing finitely many positions>For distinct positions
+    <math|y<rsub|i>> and real numbers <math|a<rsub|i>>, choose
+    <math|d<rsub|n>> as follows. Start from
+
+    <\equation*>
+      -4*\<psi\><around|(|x|)>-n*\<chi\><rsub|n><around|(|x|)>
+    </equation*>
+
+    where <math|0\<leqslant\>\<chi\><rsub|n>\<leqslant\>1> is smooth and
+    compactly supported, equal to one on <math|<around|[|-n,n|]>>. Take the
+    maximum with each of the functions <math|a<rsub|i>-n<around|\||x-y<rsub|i>|\|>>.
+    This <math|d<rsub|n>> is locally absolutely continuous, has square
+    integrable derivative and agrees with <math|-4*\<psi\>> near infinity. If
+    <math|v> is continuous with <math|v=o<around|(|\<psi\>|)>> at infinity
+    then
+
+    <\equation>
+      sup<rsub|x><around|(|d<rsub|n><around|(|x|)>+v<around|(|x|)>|)>\<longrightarrow\>max<rsub|i><around|{|a<rsub|i>+v<around|(|y<rsub|i>|)>|}>.<label|eq:dualpeaks>
+    </equation>
+
+    The starting function gives a supremum tending to minus infinity, by
+    first excluding the tails and then the compact part. For each of the
+    other terms only points approaching <math|y<rsub|i>> can compete. For
+    <math|v=J<rsub|T>> convergence also holds in <math|L<rsup|1>> in the mean
+    version. Indeed the maxima are bounded above by <math|C+V> by the linear
+    cost in the peaks. The value at <math|y<rsub|1>> bounds them below.
+
+    In the distribution version Lemma<nbsp><reference|lem:currentdual>
+    and<nbsp><eqref|eq:dualpeaks> show that the conditional law of
+    <math|max<rsub|i><around|(|a<rsub|i>+J<rsub|T><around|(|y<rsub|i>|)>|)>>
+    given the whole past depends only on <math|F>. Varying the offsets gives
+    all lower orthants of the list of increments. In the mean version the
+    corresponding conditional <em|mean> depends only on <math|F>, by
+    <math|L<rsup|1>> contraction. Taking its right derivative in
+    <math|a<rsub|1>> gives the conditional probability of
+
+    <\equation*>
+      J<rsub|T><around|(|y<rsub|i>|)>-J<rsub|T><around|(|y<rsub|1>|)>\<leqslant\>a<rsub|1>-a<rsub|i>*<space|1em><text|for
+      all >i.
+    </equation*>
+
+    Indeed the difference quotients are bounded by one and the right
+    derivative includes ties. Rational offsets suffice by continuity and
+    approximation of the closed orthants from above. These differences
+    together with <math|F> give all differences of <math|X<rsub|T>>. Thus in
+    either case the prediction of the full pinned state depends only on
+    <math|F>, using a countable dense set of positions. By time stationarity
+    and arbitrary <math|T\<gtr\>0> this proves the Markov property.
+
+    <paragraph|Changing the input>Let <math|w> be a smooth compact height
+    shift. We will apply the same argument to each of <math|w=0,g,k,g+k>,
+    where <math|g,k> are smooth nonnegative compact functions with disjoint
+    supports. Put <math|F<rsup|w>=F+w-w<around|(|0|)>>. For a fixed <math|d>
+    the profile paired with <math|F<rsup|w>> for the function <math|d+w>
+    in<nbsp><eqref|eq:companion> is the <em|same> <math|G> for all four
+    choices. Denote by <math|\<bbb-E\><rsub|f>> the future expectation
+    conditioned on the present state <math|f>. The conclusion of
+    Lemma<nbsp><reference|lem:currentdual> gives
+
+    <\equation*>
+      \<bbb-E\><rsub|F<rsup|w>>*\<varphi\><around*|(|sup<rsub|x><around|{|d<around|(|x|)>+w<around|(|x|)>+J<rsub|T><around|(|x|)>|}>|)>
+    </equation*>
+
+    <\equation>
+      <space|15mm>=\<bbb-E\><rsub|G>*\<varphi\><around*|(|sup<rsub|x><around|{|d<around|(|x|)>+w<around|(|x|)>+J<rsub|T>*<around|(|-x|)>|}>|)>.<label|eq:dualshift>
+    </equation>
+
+    Here use any bounded increasing Lipschitz <math|\<varphi\>> in the
+    distribution version and the identity in the mean version. All four
+    identities hold for almost every <math|F>, by Gaussian translation. On
+    the right one may use a single future with starting state <math|G>. Its
+    value for <math|g+k> is the larger of its values for <math|g> and
+    <math|k>, and the smaller is at least the value for zero. This uses
+    <math|g+k=max <around|(|g,k|)>> pointwise. Consequently the expectations
+    on the left are increasing from zero to <math|g> and have nonpositive
+    mixed difference in <math|g,k>.
+
+    Take <math|d=d<rsub|n>> and apply<nbsp><eqref|eq:dualpeaks> on the left.
+    In the mean version use convergence of the conditional expectations in
+    probability, also after a fixed translation by absolute continuity. In
+    the distribution version first use <math|\<varphi\><around|(|z|)>=max
+    <around|(|-L,min <around|(|z,L|)>|)>>, then send <math|L> to infinity
+    after passing to the finite maximum. Conditional integrability now
+    follows from the one-point second moments. Thus the two inequalities hold
+    for
+
+    <\equation*>
+      \<bbb-E\><rsub|F<rsup|w>>*max<rsub|i><around|{|a<rsub|i>+w<around|(|y<rsub|i>|)>+J<rsub|T><around|(|y<rsub|i>|)>|}>.
+    </equation*>
+
+    They hold simultaneously for all offsets by starting with rational ones
+    and using the Lipschitz bound in the maximum norm. We may therefore take
+    <math|a<rsub|i>=F<around|(|y<rsub|i>|)>+\<alpha\><rsub|i>>. If
+    <math|P<rsub|\<alpha\>><around|(|F|)>> denotes the conditional mean of
+    <math|max<rsub|i><around|(|H<rsub|T><around|(|y<rsub|i>|)>+\<alpha\><rsub|i>|)>>,
+    we have proved
+
+    <\equation>
+      0\<leqslant\>g<around|(|0|)>+\<Delta\><rsub|g>*P<rsub|\<alpha\>><around|(|F|)>,<space|2em>\<Delta\><rsub|g>*\<Delta\><rsub|k>*P<rsub|\<alpha\>><around|(|F|)>\<leqslant\>0.<label|eq:dualsigns>
+    </equation>
+
+    Repeated positions may simply be combined. Applying the first inequality
+    at <math|F<rsup|g>> to a compact taper of
+    <math|<around|\<\|\|\>|g|\<\|\|\>><rsub|\<infty\>>-g> gives the upper
+    bound <math|<around|\<\|\|\>|g|\<\|\|\>><rsub|\<infty\>>> as in
+    Section<nbsp><reference|sec:order>. Only a finite list at a single time
+    is needed here.
+
+    <paragraph|Selection>We give the last comparison explicitly in terms of
+    Section<nbsp><reference|sec:order>. Singletons
+    in<nbsp><eqref|eq:dualsigns> give<nbsp><eqref|eq:orderm> and
+    hence<nbsp><eqref|eq:linearMod> on every bounded time window. For a
+    finite list at one future time, the bounds on <math|P<rsub|\<alpha\>>>
+    give a positive response of mass at most one with decreasing exterior
+    order, after adding the point mass at zero to the response. Indeed take
+    weak difference quotients in<nbsp><eqref|eq:dualsigns> as in the response
+    step of Theorem<nbsp><reference|thm:orderm>. The mixed sign says
+    precisely that the mass tested in an interval cannot increase when the
+    input is raised outside. The bounds are uniform over all lags. At zero
+    lag they follow directly by taking the maximum.
+
+    Fix two offset vectors for the same list and put
+
+    <\equation*>
+      B<rsub|\<ast\>>=max<rsub|i><around|{|H<rsub|T><around|(|y<rsub|i>|)>+\<alpha\><rsub|i>|}>-max<rsub|i><around|{|H<rsub|T><around|(|y<rsub|i>|)>+\<beta\><rsub|i>|}>.
+    </equation*>
+
+    It is bounded by <math|max<rsub|i><around|\||\<alpha\><rsub|i>-\<beta\><rsub|i>|\|>>
+    in absolute value. The common height level cancels. Its prediction from
+    <math|X<rsub|s>> for <math|0\<leqslant\>s\<leqslant\>T> is therefore the
+    difference of the corresponding predictions at lag <math|T-s>. The two
+    point masses at zero cancel and the response is dominated by the sum of
+    the two positive measures. For <math|v<rsub|r>=-u<rsub|T-r>>,
+    <math|Y<rsub|r><around|(|v|)>=\<bbb-E\>*<around|[|B<rsub|\<ast\>>\<mid\>v<rsub|r>=v|]>>
+    thus has an increasing exterior bound of mass at most two and is weakly
+    continuous by testing on continuous bounded cylinders. The reversed-time
+    calculation after<nbsp><eqref|eq:linearMod> applies with
+    <math|B<rsub|\<ast\>>> in place of <math|U<rsub|t>>. Indeed the estimates
+    there for the Taylor remainder and for the successive bisections use only
+    the increment bound<nbsp><eqref|eq:linearMod> and finite moments of the
+    multiplier. Passage to the current form uses the response bound on
+    <math|Y<rsub|r>> just proved. It follows from<nbsp><cite|C>,
+    Theorem<nbsp>9.1, that <math|Y<rsub|r>=P<rsub|r><rsup|\<ast\>>*Y<rsub|0>>.
+
+    Undoing the reversal identifies the conditional mean of
+    <math|B<rsub|\<ast\>>> with the reference one. Vary
+    <math|\<alpha\><rsub|1>> with <math|\<beta\>> fixed and take the same
+    right derivative as above. This identifies all conditional distributions
+    of height differences with the reference ones. We have the reference
+    transition at every <math|T>, and composition now gives the trajectory
+    law.
+
+    <paragraph|The actual kinetic limits>At every fixed radius the two
+    integrals defining the approximants in<nbsp><eqref|eq:square>
+    and<nbsp><eqref|eq:second> are measurable functions of the pinned
+    trajectory. For the second one use
+
+    <\equation*>
+      <big|int><rsub|\<bbb-R\>><around|(|1+<around|\||z|\|>|)><around|\||\<chi\><around|(|y,z|)>|\|>\<mathd\>z=<around|\||y|\|>+y<rsup|2>/2.
+    </equation*>
+
+    Thus for each deterministic test the <math|L<rsup|2>> distance between
+    any two radii is the same as on the reference law. Taking the supremum
+    over tests gives the same Cauchy bounds in semivariation, including the
+    velocity weight. Theorem<nbsp>1.1 of<nbsp><cite|C> for the current and
+    Lemma<nbsp>10.2 of<nbsp><cite|K> for the velocity limit now give the
+    joint law of the trajectory and both limits. In particular, in our units
+    the centred square has limit <math|4*W>. The limit
+    in<nbsp><eqref|eq:second> and the finite signed measure
+    solving<nbsp><eqref|eq:kin> are respectively
+
+    <\equation*>
+      \<cal-G\>=2*z*p<around|(|z|)>\<mathd\>z*<space|0.17em>W,<space|2em>\<cal-N\><rsub|\<ast\>>=z*p<around|(|z|)>\<mathd\>z*<space|0.17em>W.
+    </equation*>
+
+    Indeed these solve<nbsp><eqref|eq:kin>, since
+    <math|<around|(|z*p<around|(|z|)>|)><rprime|'>=<around|(|1-z<rsup|2>|)>*p<around|(|z|)>>
+    and <math|<big|int>z<rsup|2>*p<around|(|z|)>\<mathd\>z=1>.
+
+    To check uniqueness of the primitive, test
+    <math|\<cal-N\>-\<cal-N\><rsub|\<ast\>>> in space and time and apply a
+    continuous linear functional on <math|L<rsup|2>>. The resulting finite
+    signed measure on the velocity line annihilates the derivatives of smooth
+    compact tests. Every smooth compact test of integral zero is such a
+    derivative, so the measure must be a constant multiple of Lebesgue
+    measure. Finiteness on the entire velocity line forces the constant to be
+    zero. This identifies the signed measure on all rectangles and hence on
+    all the prescribed tests.
+  </render-proof>
+
+  <subsection|The initial value problem for the signed measure>
+
+  The test also closes a formulation with unknowns just
+  <math|u<rsub|0>,\<cal-N\>> on a finite interval. In particular we need not
+  prescribe any stationary extension of a candidate. We give details since
+  conditioning at the left endpoint alone could miss dependence on the past.
+
+  Fix <math|T<rsub|0>\<gtr\>0>. On <math|<around|(|0,T<rsub|0>|]>> take a
+  countably additive <math|L<rsup|2>>-valued measure <math|\<cal-N\>>, also
+  after weighting by <math|1+<around|\||z|\|>>, on each bounded spatial
+  window times the whole velocity line. Use its first moment and the initial
+  white slope to define
+
+  <\equation>
+    W<around|(|f|)>=\<cal-N\>*<around|(|z*f|)>,<space|2em>u<rsub|t><around|(|\<phi\>|)>=u<rsub|0><around|(|\<phi\>|)>-W<rsub|0,t><around|(|\<phi\><rprime|'>|)>.<label|eq:finiteN>
+  </equation>
+
+  Require white marginals of variance two, the limit<nbsp><eqref|eq:second>
+  in the indicated weighted norm and the velocity equation
+  in<nbsp><eqref|eq:kin>. Use the continuous height version of the problem.
+  More precisely, require joint continuity of the height formed by the
+  initial Brownian profile and the point readings of <math|W>. Their
+  existence in mean square follows as for<nbsp><eqref|eq:singleheight>. For
+  the distribution test require<nbsp><eqref|eq:exchangeweak> with
+  <math|J<rsub|t>=J<rsub|0,t>> on this window, including <math|T=T<rsub|0>>.
+  Spatial translation invariance with repinning suffices. For the mean test
+  use<nbsp><eqref|eq:exchangebox> at <math|T<rsub|0>>.
+
+  For a short step <math|h> draw the two starting times independently and
+  uniformly on <math|<around|[|0,T<rsub|0>-h|]>>, independently of the two
+  copies. Use<nbsp><eqref|eq:balance> on this experiment. At each starting
+  time use the profile pinned there, adding its increment over the step for
+  the advanced reading. Each past observation is an arbitrary fixed bounded
+  Borel function of its own starting time and the history from zero to that
+  time. It need not depend continuously on the starting time. The expectation
+  includes the two time draws. One may also use<nbsp><eqref|eq:exchange> with
+  the times included in the conditioning.
+
+  <\corollary>
+    <dueto|Kinetic initial value problem><label|cor:finiteN> There is exactly
+    one joint law of <math|<around|(|u<rsub|0>,\<cal-N\>|)>> satisfying these
+    conditions. It is the restriction of the stationary KPZ fixed point law
+    with <math|\<cal-N\>=z*p<around|(|z|)>\<mathd\>z*<space|0.17em>W>. In
+    particular time stationarity of the slope and the Markov property follow.
+  </corollary>
+
+  <\proof>
+    The verification for the reference law is uniform in both starting times
+    by the Markov property. Conversely we first obtain<nbsp><eqref|eq:square>
+    from the velocity equation. After any bounded space-time test use smooth
+    velocity cutoffs tending boundedly to one with derivatives tending
+    uniformly to zero. Scalarise by any continuous linear functional on
+    <math|L<rsup|2>>. The finite measures give
+    <math|W=<tfrac|1|2><big|int>z*<space|0.17em>\<cal-G\>>. The first moment
+    in <math|z> of the approximant in<nbsp><eqref|eq:second> is
+    <math|<tfrac|1|2><around|(|V<rsub|r><rsup|2>-\<lambda\><rsub|r><rsup|2>|)>>,
+    since <math|<big|int>z*\<chi\><around|(|y,z|)>\<mathd\>z=y<rsup|2>/2>.
+    This proves the actual square in semivariation. The histories can now be
+    read either from the pinned states or from the initial slope and the
+    first moment on the elapsed interval.
+
+    <paragraph|Transfer at deterministic times>Fix two deterministic starting
+    times <math|s<rsub|0>,v<rsub|0>> with
+    <math|0\<leqslant\>s<rsub|0>,v<rsub|0>\<less\>T<rsub|0>> and choose
+    <math|0\<less\>T\<less\>S\<less\>T<rsub|0>-max
+    <around|(|s<rsub|0>,v<rsub|0>|)>>. In the proof
+    of<nbsp><eqref|eq:doubletime> start the two paths at
+    <math|s<rsub|0>,v<rsub|0>>. Anchor each height at its own starting point
+    in time and at spatial position zero. The initial weights can use the
+    entire respective histories through these times. We can again use fixed
+    observations in<nbsp><eqref|eq:balance>. At a sampled first starting time
+    <math|a> take zero unless <math|s<rsub|0>\<leqslant\>a\<leqslant\>s<rsub|0>+S>.
+    On this interval take the multiplier
+
+    <\equation*>
+      f*<around|(|a-s<rsub|0>|)>*A<around|(|\<omega\><rsub|s<rsub|0>>|)>*w<rsub|s<rsub|0>,a>*exp
+      <around|(|\<mathi\>\<lambda\>*J<rsub|s<rsub|0>,a><around|(|0|)>|)>,
+    </equation*>
+
+    using the cutoff from <math|s<rsub|0>> to <math|a> and omitting the phase
+    for the mean identity. Do the same at the second time. Multiplication by
+    <math|<around|(|T<rsub|0>-h|)><rsup|2>> converts the two uniform averages
+    to the integrals in<nbsp><eqref|eq:doubletime>. There is no use of
+    stationarity in this calculation. Thus<nbsp><eqref|eq:transfermax> holds
+    for these starting times with their own past laws. By continuity approach
+    the maximal possible duration from below, bounding the failure event and
+    majorant throughout by those for that duration.
+
+    <paragraph|Identification>For every such <math|s,v,T> we may therefore
+    repeat the coupling argument of that lemma. The two past laws can be
+    different. Only the common present marginal <math|\<gamma\>> enters the
+    cancellation and the Gaussian translations. The required increment bounds
+    measured from a given start follow by subtraction
+    in<nbsp><eqref|eq:exchangeweak> or<nbsp><eqref|eq:exchangebox>. The
+    strict margin holds for all large <math|R> in the cell construction. Thus
+    the predictions from the actual past at each <math|s> depend only on
+    <math|X<rsub|s>>, and<nbsp><eqref|eq:dualsigns> holds for that
+    transition. The selection step in Section<nbsp><reference|sec:exchange>
+    works on every such subinterval. Indeed the
+    estimate<nbsp><eqref|eq:linearMod> uses a supremum over steps and just
+    the common marginal and uniform response bounds. The reversed-time
+    calculation tests one fixed terminal observation, with no need for time
+    homogeneity. It gives the reference transition and hence all joint laws
+    of the pinned states at times of total span less than <math|T<rsub|0>>.
+    Use continuity for the endpoints.
+
+    Apply the argument at the end of the proof of
+    Theorem<nbsp><reference|thm:exchange> on this window. Equality of the
+    pinned path laws transfers the actual limits jointly, and finiteness on
+    the velocity line fixes the primitive. This determines
+    <math|<around|(|u<rsub|0>,\<cal-N\>|)>> without any response hypothesis
+    on the candidate.
+  </proof>
+
+  <subsection|A stationary problem with just one unknown>
+
+  On the full time line one can even dispense with the initial state in the
+  specification of the law. This version looks into the whole past and uses
+  only the first velocity moment to reconstruct the slopes. For
+  <math|s\<in\>\<bbb-R\>> and <math|\<phi\>> smooth compact, form
+
+  <\equation>
+    u<rsub|s><around|(|\<phi\>|)>=-lim<rsub|T\<to\>\<infty\>>
+    <frac|1|T>*<big|int><rsub|0><rsup|T>W<rsub|s-r,s><around|(|\<phi\><rprime|'>|)>\<mathd\>r.<label|eq:onlynoise>
+  </equation>
+
+  The averages are readings against bounded deterministic tests. The weight
+  in time, before the minus sign, is <math|<around|(|1-<around|(|s-v|)>/T|)>*\<b-1\><rsub|<around|{|s-T\<less\>v\<leqslant\>s|}>>>
+  at time <math|v>.
+
+  <\corollary>
+    <dueto|Law of the driving measure><label|cor:onlynoise> Take a space and
+    time stationary signed stochastic measure <math|\<cal-N\>> with the
+    finiteness of the preceding subsection on bounded space-time windows. Put
+    <math|W=<big|int>z*<space|0.17em>\<cal-N\>>. Require the mean square
+    limits<nbsp><eqref|eq:onlynoise>, white slope marginals of variance
+    two,<nbsp><eqref|eq:second> and the velocity equation
+    in<nbsp><eqref|eq:kin>. Require continuous heights as in the preceding
+    problem, and<nbsp><eqref|eq:balance> in the distribution version or in
+    the mean version with<nbsp><eqref|eq:exchangebox>. In this test use just
+    the pasts of the first moments, including their observations on the whole
+    past half-line. There is exactly one such law of <math|\<cal-N\>>. It
+    gives the stationary fixed point.
+  </corollary>
+
+  <\proof>
+    For the fixed point the right side before taking the limit is
+    <math|u<rsub|s><around|(|\<phi\>|)>> less the average of
+    <math|u<rsub|v><around|(|\<phi\>|)>> over <math|<around|[|s-T,s|]>>. The
+    average tends to zero in mean square by<nbsp><eqref|eq:spectrum> for the
+    reference covariance. Indeed its spectral bound there follows for every
+    <math|T> on the reference path by integrating the bounded integrable
+    function of <math|<around|\||\<xi\>|\|><rsup|3/2><around|(|t-s|)>>. Apply
+    dominated convergence in <math|\<xi\>>.
+
+    Conversely<nbsp><eqref|eq:onlynoise> implies the slope equation. For
+    <math|t=s+a> with <math|a\<gtr\>0> the difference of the two finite
+    averages with their minus signs equals
+
+    <\equation*>
+      -W<rsub|s,t><around|(|\<phi\><rprime|'>|)>+<frac|1|T>*<big|int><rsub|0><rsup|T>W<rsub|s-r,t-r><around|(|\<phi\><rprime|'>|)>\<mathd\>r.
+    </equation*>
+
+    Set <math|I<around|(|r|)>=W<rsub|s-r,s><around|(|\<phi\><rprime|'>|)>>,
+    using oriented intervals also for <math|r\<less\>0>. The last integrand
+    is <math|I<around|(|r|)>-I*<around|(|r-a|)>>. Its average tends to zero
+    by convergence of the averages of <math|I> at <math|T> and <math|T-a>,
+    since the integral on <math|<around|[|-a,0|]>> is fixed. All these
+    integral identities also follow by testing the countably additive measure
+    against the corresponding time weights.
+
+    The velocity cutoffs in the preceding proof give<nbsp><eqref|eq:square>.
+    Thus the pasts of <math|W> and of the pinned states determine one another
+    by<nbsp><eqref|eq:onlynoise> and<nbsp><eqref|eq:square>.
+    Theorem<nbsp><reference|thm:exchange> and uniqueness of the finite
+    velocity primitive give the assertion. The initial-value problem does not
+    require observations before its starting time.
+  </proof>
+
+  <paragraph|What it means to prescribe the driver>The two corollaries select
+  a <em|law>. There is also a reconstruction on any probability space
+  carrying <math|\<cal-N\>> with this law. In fact on any deterministic strip
+  of positive length its first moment already gives the pinned state
+  trajectory there, including its initial state. Apply
+  Theorem<nbsp><reference|thm:recover> under the identified law. In the
+  reverse direction the trajectory gives the measure there by the actual
+  limits. To transfer the construction one may recover the slope observations
+  at a countable dense list of space-time tests by measurable functions of
+  countably many first moment readings. Indeed every real variable measurable
+  in the completed field of the readings has such a version, by approximation
+  by simple functions in their generating algebra. Use continuity to recover
+  the pinned path. The resulting joint law is the identified one since the
+  prescribed readings have their required law. The construction agrees on
+  overlapping strips by the same joint identities.
+
+  In particular on a finite interval the driving measure in this formulation
+  cannot be given independently of the initial slope. The fresh randomness on
+  a strip is obtained <em|from> its readings, for instance by the landscape
+  recovery of<nbsp><cite|K>, Theorem<nbsp>12.2. These conclusions do not
+  assert pathwise uniqueness for a prescribed white noise in a spatial
+  coordinate chosen using the unknown state.
+
+  <subsection|The moment bound from the first predictions>
+
+  The local test is also available for the laws of
+  Section<nbsp><reference|sec:order> without any extra moment assumption,
+  spatial invariance or comparison on sums. We record the regularity argument
+  separately.
+
+  <\proposition>
+    <label|prop:sewmom>Under the hypotheses of
+    Theorem<nbsp><reference|thm:orderm> including<nbsp><eqref|eq:orderm>, the
+    heights have a continuous version satisfying<nbsp><eqref|eq:exchangebox>.
+    For every finite <math|p\<geqslant\>2>, uniformly in <math|x> and
+    <math|0\<less\>h\<leqslant\>min <around|(|T<rsub|0>,1|)>>,
+
+    <\equation>
+      <around|\<\|\|\>|J<rsub|0,h><around|(|x|)>|\<\|\|\>><rsub|L<rsup|p><around|(|Q|)>>\<leqslant\>C<rsub|p>*h<rsup|1/3>.<label|eq:exchangeholder>
+    </equation>
+
+    In particular the mean test in<nbsp><eqref|eq:balance> is necessary and
+    sufficient in this class.
+  </proposition>
+
+  <\proof>
+    By Sections<nbsp><reference|sec:order>
+    and<nbsp><reference|sec:singleNoise> the predictions of the point
+    readings equal the reference predictions. For a fixed smooth compact
+    probability density <math|\<rho\>> and <math|0\<less\>l\<leqslant\>1> let
+    <math|f=\<rho\><rsub|l>*<around|(|x-\<cdot\>|)>> and
+    <math|A<rsub|s,t>=W<rsub|s,t><around|(|f|)>>. For
+    <math|r=t-s\<leqslant\>min <around|(|l<rsup|3/2>,T<rsub|0>|)>>, the
+    prediction <math|a<rsub|s,t>=\<bbb-E\><rsub|Q><around|[|A<rsub|s,t>\<mid\>\<cal-F\><rsub|s>|]>>
+    from the whole past satisfies
+
+    <\equation*>
+      <around|\<\|\|\>|a<rsub|s,t>|\<\|\|\>><rsub|L<rsup|p><around|(|Q|)>>\<leqslant\><around|\<\|\|\>|A<rsub|s,t>|\<\|\|\>><rsub|L<rsup|p><around|(|P|)>>\<leqslant\>C<rsub|p>*l<rsup|-1/2>*r<rsup|2/3>.
+    </equation*>
+
+    Indeed integrate the common predictions, then rescale the reference
+    increment to spatial radius one. The height factor is <math|l<rsup|1/2>>
+    and the new time is <math|r/l<rsup|3/2>>. Apply<nbsp><cite|C>,
+    Proposition<nbsp>6.2.
+
+    On a dyadic partition of <math|<around|[|s,t|]>> at level <math|n> sum
+    <math|a<rsub|v,w>> over its intervals. Refining once adds a sum of
+    martingale differences with respect to the old grid. On each interval the
+    difference is <math|a<rsub|v,m>+a<rsub|m,w>-a<rsub|v,w>>, where <math|m>
+    is its midpoint. It is centred given <math|\<cal-F\><rsub|v>> by
+    additivity and has <math|L<rsup|p>> norm at most
+    <math|C<rsub|p>*l<rsup|-1/2>*<around|(|2<rsup|-n>*r|)><rsup|2/3>>. For
+    even <math|p> use the elementary martingale difference bound
+    in<nbsp><cite|C>, Section<nbsp>6, to bound the sum by
+    <math|C<rsub|p>*l<rsup|-1/2>*r<rsup|2/3>*2<rsup|-n/6>> in
+    <math|L<rsup|p>>. Thus the sums converge with the same bound as the
+    initial term up to a constant.
+
+    The limit is <math|A<rsub|s,t>>. Indeed the differences
+    <math|A<rsub|v,w>-a<rsub|v,w>> on one grid are orthogonal. Their squared
+    norms sum to at most <math|<big|sum><rsub|<around|[|v,w|]>>\<bbb-E\><rsub|Q>*A<rsub|v,w><rsup|2>>,
+    which vanishes with the mesh. To check this, at a fixed cutoff use
+    Cauchy\USchwarz in time, then bound the sum of squared cutoff errors
+    uniformly by averaging the squared signed sum over independent fair signs
+    and using<nbsp><eqref|eq:square>. This identifies the <math|L<rsup|p>>
+    limit and allows any finite <math|p> by increasing it.
+
+    Choose <math|l=h<rsup|2/3>>. Passing from the spatial average to the
+    point costs at most <math|C<rsub|p>*<sqrt|l>> in <math|L<rsup|p>>
+    by<nbsp><eqref|eq:singleheight> and the two Brownian marginals. This
+    gives<nbsp><eqref|eq:exchangeholder>. Spatial increments at a fixed time
+    have the Brownian bound <math|C<rsub|p><around|\||x-y|\|><rsup|1/2>> for
+    the same reason. On a unit space-time square the largest neighbouring
+    increment of a dyadic grid at level <math|n> thus costs at most
+    <math|C<rsub|p>*2<rsup|2*n/p>*2<rsup|-n/3>> in <math|L<rsup|p>> for all
+    large <math|n>. Take even <math|p\<gtr\>6>, sum over the refinements and
+    use stationarity for successive time intervals. This gives continuous
+    versions with the required uniform fourth moments.
+    Theorem<nbsp><reference|thm:exchange> applies. If the stationary law is
+    originally given only on the positive half-line, use its stationary
+    extension to the whole time line. The Markov test uses the same present
+    states in that extension.
+  </proof>
+
+  The order test on a single mean in<nbsp><eqref|eq:orderm> and exchange of a
+  maximum in<nbsp><eqref|eq:balance> are different conditions. The
+  proposition supplies the regularity to use the latter. It does not derive
+  the exchange identity from the former.
+
+  <subsection|Selection before proving time continuity><label|sec:pairweight>
+
+  There is a second way to use the mean of the same observation. It needs
+  only second moments and no continuity assumption in time. The difference is
+  in the weights allowed on the two pasts. They may now concentrate near a
+  prescribed pairing of the profiles. All expectations are still taken on two
+  independent copies.
+
+  Use the finite interval problem of Corollary<nbsp><reference|cor:finiteN>,
+  retaining the assumptions on <math|u<rsub|0>,\<cal-N\>>, the white
+  marginals, the actual second coefficient and the kinetic and slope
+  equations. In place of the continuity, increment and exchange assumptions
+  there require
+
+  <\equation>
+    sup<rsub|x\<in\>\<bbb-R\>,0\<leqslant\>s\<leqslant\>t\<leqslant\>T<rsub|0>>
+    \<bbb-E\><around|\||J<rsub|s,t><around|(|x|)>|\|><rsup|2>\<less\>\<infty\><label|eq:fixedmoment>
+  </equation>
+
+  and the following test. Spatial translation invariance suffices
+  for<nbsp><eqref|eq:fixedmoment>, as seen below.
+
+  At deterministic times <math|s,v> with <math|s+h,v+h\<leqslant\>T<rsub|0>>
+  put <math|F=X<rsub|s>>, <math|G=X<rprime|'><rsub|v>>. Denote the two past
+  fields by <math|\<cal-F\><rsub|s>,\<cal-F\><rprime|'><rsub|v>>. Take any
+  nonnegative bounded function <math|L> of the pair of pasts such that
+
+  <\equation>
+    \<bbb-E\><around|[|L\<mid\>\<cal-F\><rsub|s>|]>\<leqslant\>1,<space|2em>\<bbb-E\><around|[|L\<mid\>\<cal-F\><rprime|'><rsub|v>|]>\<leqslant\>1.<label|eq:subweight>
+  </equation>
+
+  There is no common upper bound on <math|L>. Thus the weighted joint measure
+  is allowed to concentrate, while each marginal stays dominated by its
+  original law. Put
+
+  <\equation*>
+    C<rsub|R,h>=<around*|{|max<rsub|x=\<pm\>R><around|(|F<around|(|x|)>+G*<around|(|-x|)>|)>\<less\>-h<rsup|1/6>*R<rsup|1/4>|}>
+  </equation*>
+
+  and form the single number
+
+  <\equation>
+    d<rsub|R><around|(|h|)>=sup<rsub|s,v,L>
+    \<bbb-E\>*<around*|[|L*<space|0.17em>\<b-1\><rsub|C<rsub|R,h>>*<around*|{|M<rsub|R>*<around|(|F+J<rsub|s,s+h>,G|)>-M<rsub|R>*<around|(|F,G+J<rprime|'><rsub|v,v+h>|)>|}>|]>.<label|eq:subcost>
+  </equation>
+
+  The supremum also bounds the absolute expectation by interchange of the
+  copies. All quantities inside the braces are integrable under these weights
+  at fixed <math|R> by<nbsp><eqref|eq:fixedmoment> and the Brownian
+  marginals. The same supremum is obtained for general nonnegative <math|L>
+  by taking the limit from <math|min <around|(|L,n|)>>. In particular this is
+  a test on ordinary readings, with no choice of values of conditional
+  predictions at exceptional profiles.
+
+  <\theorem>
+    <dueto|Exchange on expanding intervals><label|thm:subweight> There is a
+    unique joint law in the above problem with
+
+    <\equation>
+      liminf<rsub|h*\<downarrow\>*0> <frac|1|h>*liminf<rsub|R\<to\>\<infty\>>
+      d<rsub|R><around|(|h|)>=0.<label|eq:sublimit>
+    </equation>
+
+    One can instead require <math|liminf<rsub|h*\<downarrow\>*0>
+    d<rsub|h<rsup|-8>><around|(|h|)>/h=0>. The law is that of
+    Corollary<nbsp><reference|cor:finiteN>. In particular the continuous
+    version of the height follows.
+
+    The same assertions hold for the stationary measure problem of
+    Corollary<nbsp><reference|cor:onlynoise>, dropping time continuity and
+    using this test on the two whole pasts at time zero in place of its
+    balance and moment conditions. For this problem, with exact KPZ scaling,
+    the test reduces to
+
+    <\equation>
+      liminf<rsub|h*\<downarrow\>*0> h<rsup|-1/3>*d<rsub|1><around|(|h|)>=0.<label|eq:naturalscale>
+    </equation>
+  </theorem>
+
+  In<nbsp><eqref|eq:naturalscale> the mean difference need only be small
+  compared with the height scale. This reduction uses the freedom to change
+  the weight with the step. In<nbsp><eqref|eq:balance> the two past
+  observations are separate and fixed before taking the limit.
+
+  <paragraph|Finite observations of the past>At fixed <math|s,v> let <math|U>
+  denote the indicator times the difference in<nbsp><eqref|eq:subcost>. For
+  its supremum over <math|L> it suffices to take expressions
+
+  <\equation>
+    n*<big|sum><rsub|j=1><rsup|k>\<bbb-E\>*<around|[|\<b-1\><rsub|A<rsub|j>>*\<b-1\><rsub|B<rsub|j>>*U|]>,<space|2em>0\<leqslant\>k\<leqslant\>n,<label|eq:matched>
+  </equation>
+
+  where the <math|A<rsub|j>> are disjoint events in the first past, the
+  <math|B<rsub|j>> disjoint events in the second, and each event has
+  probability <math|1/n>. We take the supremum over <math|n> and over the
+  events. Each choice can use a finite list of past readings, with no bound
+  on its length across choices. Include the incoming state in the finite
+  interval problem. In the stationary measure problem the coordinates can
+  include the slope readings reconstructed by<nbsp><eqref|eq:onlynoise>. For
+  a Markov solution it suffices to form the events in the present states.
+  Indeed conditioning <math|L> on the two states
+  preserves<nbsp><eqref|eq:subweight> and its pairing with <math|U> by the
+  Markov property and the actual current.
+
+  To prove the assertion, first average any bounded admissible <math|L> on a
+  product of two finite partitions. This preserves both bounds and can
+  approximate the pairing arbitrarily well. Indeed use generating lists of
+  readings in each past, convergence of conditional expectations and
+  truncation of the integrable <math|U>. The two partitions can be taken to
+  have cells of the same probability <math|1/n>. To see this, split the
+  original cells into pieces of that size, pooling and repartitioning the
+  remainders. This is possible using a single additional Gaussian slope
+  reading of positive variance in each past, for instance at the present
+  time. Its law restricted to any cell is still nonatomic, so thresholds of
+  this reading split the cell in arbitrary proportions. This uses no
+  assumption on atoms of a single raw reading of <math|W>. The remainders
+  have vanishing total probability as <math|n> grows with the original
+  partitions fixed. Thus any bounded step approximation on the original
+  rectangles is approximated in <math|L<rsup|1>> on the new ones. Averaging
+  <math|L> there costs at most twice this approximation error in
+  <math|L<rsup|1>>, and the uniform bound permits pairing with <math|U>.
+
+  On the equal partitions divide the cell values of the averaged <math|L> by
+  <math|n>. The resulting nonnegative matrix has row and column sums at most
+  one. A linear functional on this compact polytope attains its maximum at a
+  matrix of zeros and ones. Indeed, regard entries strictly between zero and
+  one as edges between rows and columns. On a cycle one can add and subtract
+  a small amount alternately around the cycle, in either direction. A tree
+  with an edge permits the same perturbation along a path between leaves,
+  since both ends have slack. Thus no extreme point has such entries. This
+  proves<nbsp><eqref|eq:matched>, the reverse inclusion being immediate from
+  independence. The maxima themselves and the boundary test can be read on
+  increasingly fine spatial grids by continuity at the finitely many times,
+  always including the endpoints.
+
+  <\proof>
+    <paragraph|Readings at deterministic times>The velocity argument in
+    Corollary<nbsp><reference|cor:finiteN> gives<nbsp><eqref|eq:square>. The
+    integrals <math|W<rsub|s,t><around|(|f|)>> for fixed smooth compact
+    <math|f> are continuous in <math|s,t> in mean square. Indeed at a fixed
+    cutoff this follows by integration in time, and the error tends to zero
+    uniformly. The same holds for point readings. In fact their approximation
+    by an average of radius <math|\<varepsilon\>> costs at most
+    <math|C*<sqrt|\<varepsilon\>>> in mean square norm
+    by<nbsp><eqref|eq:singleheight> and the Brownian marginals. This
+    proves<nbsp><eqref|eq:fixedmoment> under spatial invariance.
+
+    At any deterministic times take the continuous spatial versions
+    in<nbsp><eqref|eq:singleheight>. The increments are continuous in their
+    times as random functions in mean square of the uniform norm on each
+    compact spatial interval. Use a finite grid and then the Brownian modulus
+    of continuity at the two times to remove it. The same is true of the
+    pinned profiles. Hence each past field of the profiles is generated up to
+    completion by its readings on a countable dense list through its
+    endpoint. We may disintegrate on these countable lists. The initial state
+    and the elapsed first moments generate the same past by the slope
+    equation and<nbsp><eqref|eq:square>. In the stationary measure problem
+    use<nbsp><eqref|eq:onlynoise> as in Corollary<nbsp><reference|cor:onlynoise>.
+    Its proof of the slope equation required no time continuity.
+
+    <paragraph|Necessity and change of units>Under the reference law the flip
+    coupling in Section<nbsp><reference|sec:exchange> gives
+    <math|d<rsub|1><around|(|h|)>=O<rsub|m><around|(|h<rsup|m>|)>> for every
+    <math|m>. Indeed it works given both pasts. The bounds on the two
+    individual Brownian profiles are still available after weighting
+    by<nbsp><eqref|eq:subweight>. Use distances <math|h<rsup|2/5>> in place
+    of <math|h<rsup|1/4>>, and oscillations at most <math|h<rsup|1/6>/8> on
+    the bounded interval. Their exceptional probabilities are smaller than
+    every power by the Brownian bound. For larger distances the parabolic
+    cost starts at <math|h<rsup|-1/5>>, still dominating the previous growth
+    bounds. For shorter distances a crossing loses the endpoint margin
+    <math|h<rsup|1/6>> up to the two oscillations and the smaller landscape
+    error. No estimate of a median is needed. The second moments of the
+    readings remain uniformly bounded by domination of the marginals, so
+    Cauchy\USchwarz finishes the estimate.
+
+    In the stationary scale invariant problem the changes of space, time and
+    height in<nbsp><eqref|eq:subcost> give
+
+    <\equation>
+      d<rsub|R><around|(|h|)>=<sqrt|R>*<space|0.17em>d<rsub|1>*<around|(|h/R<rsup|3/2>|)>.<label|eq:subrescale>
+    </equation>
+
+    Indeed the weights are carried into one another
+    with<nbsp><eqref|eq:subweight> preserved. The endpoint threshold was
+    chosen to transform in the same way as the height. For the reference law
+    on a finite window the same upper bound holds with the right side
+    computed on the stationary extension. This proves necessity in both
+    tests. For fixed <math|h> the inner lower limit
+    in<nbsp><eqref|eq:sublimit> in the scale invariant setting is precisely
+    <math|h<rsup|1/3>> times the lower limit in<nbsp><eqref|eq:naturalscale>.
+    Equivalently one can take a single time unit and ask for
+    <math|liminf<rsub|R\<to\>\<infty\>> d<rsub|R><around|(|1|)>=0>. This
+    proves the claimed reduction. In particular every other law under the
+    scale invariant hypotheses has <math|d<rsub|1><around|(|h|)>\<geqslant\>c*h<rsup|1/3>>
+    for all sufficiently small <math|h>, with <math|c\<gtr\>0> depending on
+    the law.
+
+    <paragraph|A time step under paired pasts>Fix two starting times
+    <math|s,v> and any duration <math|T\<gtr\>0> available from both. Choose
+    <math|d> as in Lemma<nbsp><reference|lem:currentdual> and couple the
+    pasts by<nbsp><eqref|eq:companion>, independently given their present
+    profiles. Use the respective past laws at <math|s,v>. Weight this
+    coupling by an arbitrary bounded nonnegative density, first restricted to
+    where the Gaussian translation density of the second marginal is bounded
+    by a fixed constant. Normalise whenever the mass is positive. Call the
+    resulting law <math|\<nu\>>. Both marginal densities are bounded by some
+    <math|K\<less\>\<infty\>>.
+
+    For each <math|R> use the same cell approximation as in
+    Lemma<nbsp><reference|lem:currentdual> at accuracy
+    <math|0\<less\>\<varepsilon\>\<leqslant\>1>. Write
+    <math|\<nu\><rsub|\<varepsilon\>>> for this approximation, with <math|R>
+    understood. It has joint density <math|L<rsub|0>> with respect to the
+    independent past laws, and the same marginal bounds. Continue each path
+    with its own conditional law. This is simply weighting the independent
+    full paths by <math|L<rsub|0>>. At every later pair of times the same
+    <math|L<rsub|0>/K> is allowed in<nbsp><eqref|eq:subweight> by
+    independence of the two full paths. In fact integration over the other
+    path gives the old marginal density divided by <math|K>, since
+    <math|L<rsub|0>> only used the original pasts.
+
+    Take <math|m=<around|\<lfloor\>|T/h|\<rfloor\>>> and telescope
+
+    <\equation*>
+      Z<rsub|i>=M<rsub|R>*<around|(|F+J<rsub|s,s+i*h>,G+J<rprime|'><rsub|v,v+<around|(|m-i|)>*h>|)>,<space|2em>0\<leqslant\>i\<leqslant\>m.
+    </equation*>
+
+    In <math|Z<rsub|i+1>-Z<rsub|i>> the two steps start at <math|s+i*h> and
+    <math|v+<around|(|m-i-1|)>*h>. Repinning at these times subtracts a
+    common level from both maxima. On <math|C<rsub|R,h>> computed at the two
+    step starts the absolute value of the weighted expectation of the
+    difference, including this indicator, is bounded by
+    <math|K*d<rsub|R><around|(|h|)>>.
+
+    To remove the indicator note that the original endpoint sums are
+    <math|-c*\<psi\><around|(|R|)>+O<rsub|d><around|(|1|)>>, uniformly in
+    <math|\<varepsilon\>>. Their changes up to the two step starts are sums
+    and differences of four point readings, including those at zero for
+    repinning. By<nbsp><eqref|eq:fixedmoment> and marginal domination, the
+    failure probability is at most <math|C*R<rsup|-4/5>> under
+    <math|\<nu\><rsub|\<varepsilon\>>> for large <math|R>, uniformly in
+    <math|0\<less\>h\<leqslant\>1>. Also
+
+    <\equation*>
+      <around|\<\|\|\>|Z<rsub|i>|\<\|\|\>><rsub|L<rsup|2><around|(|\<nu\><rsub|\<varepsilon\>>|)>>\<leqslant\>C*R<rsup|1/4>*<sqrt|log
+      <around|(|2*R|)>>*<space|2em><around|(|R\<geqslant\>2|)>.
+    </equation*>
+
+    Indeed the initial sum is bounded above by a constant depending on
+    <math|d> and is zero at zero. For the supremum of each absolute increment
+    use <math|O<around|(|<sqrt|R>|)>> grid points of spacing at most
+    <math|<sqrt|R>>. Sum the second moments on the grid and use the Brownian
+    maximal bound with a union bound between points. Consequently
+
+    <\equation>
+      <around|\||\<bbb-E\><rsub|\<nu\><rsub|\<varepsilon\>>>*<around|(|Z<rsub|m>-Z<rsub|0>|)>|\|>\<leqslant\>m*<around*|(|K*d<rsub|R><around|(|h|)>+C*R<rsup|-3/20>*<sqrt|log
+      <around|(|2*R|)>>|)>.<label|eq:subtel>
+    </equation>
+
+    The constants may depend on <math|K,d> and the time window.
+
+    <paragraph|The endpoints and their tails>As in
+    Lemma<nbsp><reference|lem:currentdual>, after adding
+    <math|d<around|(|0|)>>, each endpoint can be replaced at cost at most
+    <math|2*\<varepsilon\>> by the corresponding maximum of <math|d> plus one
+    increment on <math|<around|[|-R,R|]>>. Each replacement has the same
+    expectation under <math|\<nu\><rsub|\<varepsilon\>>> and <math|\<nu\>>.
+    The maxima extend to the line in <math|L<rsup|1>>, uniformly in
+    deterministic durations in the window. Here are the details under
+    just<nbsp><eqref|eq:fixedmoment>.
+
+    For <math|\<delta\>\<gtr\>0> let <math|E<rsub|D>> be the supremum of
+    <math|<around|(|<around|\||J<rsub|s,t><around|(|x|)>|\|>-\<delta\>*\<psi\><around|(|x|)>|)><rsub|+>>
+    over <math|D\<leqslant\><around|\||x|\|>\<leqslant\>2*D>,
+    <math|D\<geqslant\>1>. For <math|1\<leqslant\>q\<leqslant\>13/12>,
+
+    <\equation*>
+      \<bbb-E\>*E<rsub|D><rsup|q>\<leqslant\>C<rsub|\<delta\>,q>*D<rsup|1/3+<around|(|2/5|)>*<around|(|q-2|)>>.
+    </equation*>
+
+    Indeed use the grid of spacing at most <math|D<rsup|2/3>> in
+    Lemma<nbsp><reference|lem:currentdual>. At its
+    <math|O<around|(|D<rsup|1/3>|)>> points, apply
+    <math|<around|(|a-b|)><rsub|+><rsup|q>\<leqslant\>a<rsup|2>*b<rsup|q-2>>
+    for <math|a\<geqslant\>0> and <math|b=\<delta\>*D<rsup|2/5>/2>, then
+    use<nbsp><eqref|eq:fixedmoment>. Between points, the two Brownian
+    oscillations in<nbsp><eqref|eq:singleheight> have scale
+    <math|D<rsup|1/3>>. The <math|q>th moment of their excess over the
+    remaining allowance decays faster than any inverse power, even after
+    summing over the grid.
+
+    At <math|q=1> the power is <math|-1/15>, and at <math|q=13/12> it is
+    <math|-1/30>. Thus the first moment bound is summable on dyadic shells
+    under either bounded marginal density. It remains summable under the full
+    second marginal of the paired law by Hölder with its density in
+    <math|L<rsup|13>>. Take <math|\<delta\>\<less\>c/2>. For the error of
+    restricting the maximum to <math|<around|[|-R,R|]>>, also use the lower
+    bound <math|d<around|(|0|)>+J<rsub|s,t><around|(|0|)>> there. Its
+    expected shortfall below <math|-c*\<psi\><around|(|R|)>/4> tends
+    uniformly to zero by the second moment bound. Under the change of density
+    use the same excess inequality at <math|q=13/12> and Hölder. This proves
+    the assertion and, by compact spatial approximation, continuity in
+    duration of these maxima in <math|L<rsup|1>>.
+
+    Now send <math|\<varepsilon\>> to zero in<nbsp><eqref|eq:subtel> after
+    the replacements. At each fixed <math|h> take <math|R\<to\>\<infty\>>
+    along the inner lower limit. Then take <math|h*\<downarrow\>*0> along the
+    outer lower limit of<nbsp><eqref|eq:sublimit>. For the alternative test
+    take <math|R=h<rsup|-8>> directly, since the second term in parentheses
+    in<nbsp><eqref|eq:subtel> is then <math|o<around|(|h|)>>. In both cases
+    <math|m*h\<to\>T>. Denote the Gaussian density used in the truncation by
+    <math|\<Lambda\>>. For every integer <math|N\<geqslant\>1>, the two means
+    in<nbsp><eqref|eq:currentdual> agree after multiplication by any bounded
+    nonnegative function of the paired pasts supported on
+    <math|<around|{|\<Lambda\>\<leqslant\>N|}>>. Hence the conditional means
+    agree almost surely on that set. Taking the countable union over <math|N>
+    proves the conditional identity on the full paired law. The endpoint
+    bounds above give integrability there as well. No estimate uniform in the
+    truncation of the intermediate weights is needed.
+
+    <paragraph|Conclusion>The peak argument now works in the mean version.
+    Indeed the same tail estimate gives an integrable majorant
+    for<nbsp><eqref|eq:dualpeaks> at a fixed duration, and the change of
+    input uses convergence in probability after Gaussian translation. We
+    obtain the Markov property at deterministic times
+    and<nbsp><eqref|eq:dualsigns>. In the selection step weak continuity only
+    uses mean square continuity of the linear observations, already proved
+    above. The temporal estimate<nbsp><eqref|eq:linearMod> and the bisection
+    argument use the actual square and the response estimates, with no sample
+    continuity in time. Thus the transition and all finite-dimensional laws
+    are the reference ones. The current is a mean square limit of readings
+    from these laws, using time sums at each fixed radius for continuous
+    tests and then bounded approximation for Borel tests. At a fixed radius
+    the integrands are continuous in mean square by the one-time Gaussian
+    moments and mean square continuity of the slope readings. The velocity
+    primitive is unique as before. Taking a countable dense set of times and
+    positions and then the reference continuous extension gives a
+    modification, by continuity in probability at the deterministic readings.
+    This finishes both versions of the problem.
+  </proof>
+
+  <paragraph|Why the number of past times must be allowed to grow>Fix an
+  integer <math|r\<geqslant\>1>. Restrict each history observation
+  in<nbsp><eqref|eq:balance> to the present and at most <math|r>
+  deterministic past times. Allow the whole spatial profile at each of those
+  times. Take the stationary law of<nbsp><cite|K>, Theorem<nbsp>13.1, with
+  <math|k\<geqslant\>r+2> in the present units. It satisfies the kinetic
+  equations and has the reference joint laws at any <math|k> deterministic
+  times, but its pinned trajectory law differs from <math|P> on every time
+  window of positive length. Equality on one window would give equality on
+  all bounded windows by stationarity and exact scaling.
+
+  We must account for the height levels in the gains. For a smooth compact
+  probability density <math|\<zeta\>> set
+  <math|\<zeta\><rsub|L><around|(|x|)>=L<rsup|-1>*\<zeta\>*<around|(|x/L|)>>.
+  At fixed <math|s,t>,
+
+  <\equation*>
+    J<rsub|s,t><around|(|y|)>=X<rsub|t><around|(|y|)>-X<rsub|s><around|(|y|)>+lim<rsub|L\<to\>\<infty\>>
+    <big|int>\<zeta\><rsub|L><around|(|x|)>*<around|(|X<rsub|s><around|(|x|)>-X<rsub|t><around|(|x|)>|)>\<mathd\>x*<space|1em><text|in
+    >L<rsup|2>.
+  </equation*>
+
+  Indeed by<nbsp><eqref|eq:singleheight> the error before the limit is
+  <math|W<rsub|s,t><around|(|\<zeta\><rsub|L>|)>>. Its squared norm is the
+  reference one, by equality of two-time laws at any fixed cutoff
+  in<nbsp><eqref|eq:square> and then convergence. The norm is
+  <math|O<rsub|s,t><around|(|L<rsup|-1/2>|)>> by<nbsp><cite|C>,
+  Proposition<nbsp>6.2. Thus the relative heights at the chosen times
+  transfer jointly. In particular all moments of point increments transfer,
+  so the grid argument in Proposition<nbsp><reference|prop:sewmom> gives
+  continuity and<nbsp><eqref|eq:exchangebox>. The backward average
+  in<nbsp><eqref|eq:onlynoise> also recovers the slope since the second
+  moment of the averaged slope uses only two-time laws.
+
+  At each step both weighted readings therefore have their reference
+  expectations. Each copy uses at most <math|r+2> times, even if the chosen
+  deterministic times vary with the step. The same obstruction applies
+  to<nbsp><eqref|eq:subcost> if the entire joint weight uses at most <math|r>
+  past profiles and the present on each side. The two bounds
+  in<nbsp><eqref|eq:subweight> are then computed by integrating over the
+  finite profile list of the other copy, so both admissibility and the
+  pairing transfer. The supremum in<nbsp><eqref|eq:matched> allows
+  arbitrarily long lists. The law in this example is non-Markov. For Markov
+  candidates it suffices to condition on the present by
+  Theorem<nbsp><reference|thm:exchange>.
+
+  <subsection|Pathwise uniqueness for a given current><label|sec:timezero>
+
+  We strengthen the reconstruction after Corollary<nbsp><reference|cor:onlynoise>.
+  Let <math|W> be a countably additive <math|L<rsup|2>>-valued measure on
+  each bounded spatial window times <math|<around|(|0,T<rsub|0>|]>>, with
+  finite semivariation there. Can two solutions coupled to this same <math|W>
+  have different incoming states? We give two conditions on <math|W> under
+  which the answer is no, even if neither solution satisfies a prediction
+  test. We then verify the conditions for the laws constructed in this paper.
+
+  For an interval <math|I<rsub|j>=<around|(|0,d<rsub|j>|]>> with
+  <math|d<rsub|j>=2<rsup|-j>*T<rsub|0>>, <math|j\<geqslant\>0>, use an
+  overline with subscript <math|j> for the normalised time integral on
+  <math|I<rsub|j>>. From <math|W> form
+
+  <\equation*>
+    v<rsub|q><around|(|\<phi\>|)>=-W<rsub|0,q><around|(|\<phi\><rprime|'>|)>,<space|2em><wide|v|\<bar\>><rsub|j><around|(|\<phi\>|)>=<frac|1|d<rsub|j>>*<big|int><rsub|I<rsub|j>>v<rsub|q><around|(|\<phi\>|)>\<mathd\>q.
+  </equation*>
+
+  Fix a smooth even probability profile <math|\<rho\>> of compact support and
+  write <math|\<rho\><rsub|r,x>=\<rho\><rsub|r>*<around|(|x-\<cdot\>|)>>. On
+  a smooth compact spatial test <math|f>, measure
+
+  <\equation*>
+    B<rsub|j,r><around|(|f|)>=<frac|4|d<rsub|j>>*W<rsub|I<rsub|j>><around|(|f|)>+\<lambda\><rsub|r><rsup|2>*<big|int>f<around|(|x|)>\<mathd\>x
+  </equation*>
+
+  <\equation>
+    <space|1em>-<frac|1|d<rsub|j>>*<big|int><rsub|I<rsub|j>><space|-0.17em><big|int>f<around|(|x|)><around|(|<around|(|v<rsub|q>-<wide|v|\<bar\>><rsub|j>|)><around|(|\<rho\><rsub|r,x>|)>|)><rsup|2>\<mathd\>x\<mathd\>q.<label|eq:timeenergy>
+  </equation>
+
+  Thus we subtract a temporal variance from the integrated square per unit
+  time, restoring the centring constant. At a fixed radius the quantities
+  here use only ordinary integration. Indeed <math|v<rsub|q>> on each test is
+  right continuous in mean square with left limits by countable additivity,
+  and its spatial smoothings are continuous in position there, by the finite
+  semivariation on compact windows.
+
+  Use the following two conditions on <math|W>.
+
+  <\enumerate>
+    <item>For every <math|j> the readings<nbsp><eqref|eq:timeenergy> converge
+    in <math|L<rsup|1>> to the readings <math|<big|int>f*b<rsub|j>> of a
+    nonnegative function <math|b<rsub|j>> in
+    <math|L<rsup|1>*<around|(|\<bbb-P\>\<times\>\<mathd\>x|)>> on each
+    compact spatial interval.
+
+    <item>For every <math|n\<gtr\>j> the readings
+    <math|<wide|v|\<bar\>><rsub|n>-<wide|v|\<bar\>><rsub|j>> are those of a
+    function <math|D<rsub|n,j>> in <math|L<rsup|2>*<around|(|\<bbb-P\>\<times\>\<mathd\>x|)>>
+    on each compact spatial interval. For each <math|j> the common zero set
+    of these functions over <math|n\<gtr\>j> has Lebesgue measure zero almost
+    surely.
+  </enumerate>
+
+  The functions are themselves observations of <math|W>. For example smooth
+  their readings with an approximate identity on each compact interval and
+  pass to the limit in the indicated product space. These operations only
+  need a countable dense list of tests.
+
+  At almost every position use the first <math|n\<gtr\>j> with
+  <math|D<rsub|n,j><around|(|x|)>\<ne\>0> and put
+
+  <\equation>
+    U<rsub|j><rsup|\<circ\>><around|(|x|)>=<frac|b<rsub|n><around|(|x|)>-b<rsub|j><around|(|x|)>-D<rsub|n,j><around|(|x|)><rsup|2>|2*D<rsub|n,j><around|(|x|)>>,<space|2em>u<rsub|0><around|(|\<phi\>|)>=<big|int>U<rsub|j><rsup|\<circ\>><around|(|x|)>*\<phi\><around|(|x|)>\<mathd\>x-<wide|v|\<bar\>><rsub|j><around|(|\<phi\>|)>.<label|eq:readinitial>
+  </equation>
+
+  Set the quotient to zero on the exceptional set. For an arbitrary <math|W>
+  regard the second formula as a candidate reading whenever the integral
+  exists. Compatibility with a solution will imply the required local
+  integrability and independence of <math|j>.
+
+  <\theorem>
+    <dueto|Pathwise determination by the first
+    moment><label|thm:energyinverse> Suppose <math|W> satisfies the two
+    conditions above. There is at most one solution
+    of<nbsp><eqref|eq:square>\U<eqref|eq:burg> with white marginals and this
+    same <math|W>, in the following sense. Every such solution
+    satisfies<nbsp><eqref|eq:readinitial> for every <math|j>. Two solutions
+    agree on all deterministic readings and their continuous versions, when
+    available, are indistinguishable. They need no Markov, comparison or
+    exchange assumption. If the kinetic limits and equation are required, the
+    finite signed measure is unique as well.
+
+    Under each law in Theorem<nbsp><reference|thm:main> the first moment
+    satisfies the two conditions. On any probability space carrying <math|W>
+    with one of these first moment laws there exists a solution. In
+    particular pathwise existence and uniqueness hold for <math|W> with the
+    law selected by exchange.
+  </theorem>
+
+  <\proof>
+    For any proposed solution put <math|U<rsub|j,r><around|(|x|)>=<wide|V<rsub|r>|\<bar\>><rsub|j><around|(|x|)>>.
+    The slope equation gives
+
+    <\equation*>
+      <around|(|v<rsub|q>-<wide|v|\<bar\>><rsub|j>|)><around|(|\<rho\><rsub|r,x>|)>=V<rsub|r>*<around|(|q,x|)>-U<rsub|j,r><around|(|x|)>.
+    </equation*>
+
+    The elementary formula for a variance and the actual square therefore
+    give
+
+    <\equation>
+      B<rsub|j,r><around|(|f|)>-<big|int>f<around|(|x|)>*U<rsub|j,r><around|(|x|)><rsup|2>\<mathd\>x\<longrightarrow\>0*<space|1em><text|in
+      >L<rsup|2>.<label|eq:timeenergyid>
+    </equation>
+
+    This step uses the full <math|W>, including tests of nonzero integral.
+
+    Take a nonnegative <math|f> equal to one on a given compact interval. The
+    first condition now bounds <math|U<rsub|j,r>> in local <math|L<rsup|2>>
+    of probability and position as <math|r*\<downarrow\>*0>. Every weak limit
+    on an exhaustion represents the time average of the slope. Indeed testing
+    with any smooth compact <math|\<phi\>> gives convergence in mean square
+    to <math|<wide|u|\<bar\>><rsub|j><around|(|\<phi\>|)>> by the one-time
+    white isometry and spatial approximation. One can pair also with any
+    square integrable random variable. Thus this time average has a locally
+    square integrable density <math|U<rsub|j>>. Its spatial smoothing is
+    precisely <math|U<rsub|j,r>>, so the convergence is strong locally in the
+    same space.
+
+    It follows from<nbsp><eqref|eq:timeenergyid> that
+    <math|b<rsub|j>=U<rsub|j><rsup|2>>, and from the slope equation that
+    <math|D<rsub|n,j>=U<rsub|n>-U<rsub|j>>. These identities hold
+    simultaneously off one product null set, since there are countably many
+    pairs. On the set where <math|n> is the first index with
+    <math|D<rsub|n,j>\<ne\>0>, subtracting the two squares gives
+    <math|U<rsub|j><rsup|\<circ\>>=U<rsub|j>>. The common zero set is null.
+    Thus the quotient is locally square integrable without any bound on
+    <math|1/D<rsub|n,j>>, and<nbsp><eqref|eq:readinitial> gives the same
+    <math|u<rsub|0>> for every <math|j>. The slope equation now fixes all
+    later readings. The actual second limit and uniqueness of the finite
+    velocity primitive give the assertion on the signed measure.
+
+    For the laws of Theorem<nbsp><reference|thm:main> the time averages
+    already converge strongly by<nbsp><eqref|eq:spectrum>
+    and<nbsp><eqref|eq:U>, using comparison on the chosen finite window. The
+    argument on different time averages in
+    Section<nbsp><reference|sec:inverse> gives the second condition for every
+    <math|j>. Indeed one can start the dyadic sequence there at each
+    <math|d<rsub|j>>, using all sufficiently short subintervals in the
+    estimates as <math|n\<to\>\<infty\>>.
+    Equation<nbsp><eqref|eq:timeenergyid> gives the first condition. Finally
+    all operations in the recovery use only <math|W> and limits of its
+    readings. Carry them out on any space with the same law, using countable
+    versions as after Corollary<nbsp><reference|cor:onlynoise>. This gives
+    the required joint law and the continuous version.
+  </proof>
+
+  <paragraph|One variance bound under scaling>Here is a sufficient test for
+  pathwise uniqueness using only second moments of the increments <math|v>.
+  We retain the white marginals and both<nbsp><eqref|eq:square>
+  and<nbsp><eqref|eq:burg> for solutions. For <math|r\<gtr\>0> put
+
+  <\equation*>
+    A<rsub|j><around|(|r|)>=\<lambda\><rsub|r><rsup|2>-<frac|1|2*d<rsub|j><rsup|2>>*<big|int><rsub|I<rsub|j><rsup|2>><around|\<\|\|\>|<around|(|v<rsub|t>-v<rsub|s>|)><around|(|\<rho\><rsub|r,0>|)>|\<\|\|\>><rsub|2><rsup|2>\<mathd\>s\<mathd\>t.
+  </equation*>
+
+  Assume that for <math|0\<less\>l\<leqslant\>1>,
+  <math|0\<leqslant\>s,t\<leqslant\>T<rsub|0>>, every <math|x> and
+  <math|r\<gtr\>0>,
+
+  <\equation*>
+    <sqrt|l><space|0.17em><around|\<\|\|\>|<around|(|v<rsub|l<rsup|3/2>*t>-v<rsub|l<rsup|3/2>*s>|)><around|(|\<rho\><rsub|l*r,x>|)>|\<\|\|\>><rsub|2>=<around|\<\|\|\>|<around|(|v<rsub|t>-v<rsub|s>|)><around|(|\<rho\><rsub|r,0>|)>|\<\|\|\>><rsub|2>.
+  </equation*>
+
+  This holds under spatial stationarity and the scaling of
+  Theorem<nbsp><reference|thm:main>. If <math|A<rsub|0><around|(|r|)>> is
+  bounded above along some sequence <math|r*\<downarrow\>*0>, there is at
+  most one solution for the given <math|W>. In fact any two solutions with
+  the same <math|v> agree, even if equality of their currents is not assumed.
+
+  To see this, suppose a solution exists. The variance identity in time and
+  the white isometry give <math|\<bbb-E\>*U<rsub|j,r><around|(|x|)><rsup|2>=A<rsub|j><around|(|r|)>>,
+  using <math|l=1> for translation invariance. For
+  <math|a<rsub|j>=<around|(|d<rsub|j>/T<rsub|0>|)><rsup|2/3>>, changing both
+  time variables gives
+
+  <\equation*>
+    A<rsub|j>*<around|(|a<rsub|j>*r|)>=a<rsub|j><rsup|-1>*A<rsub|0><around|(|r|)>.
+  </equation*>
+
+  Thus <math|A<rsub|0>> is nonnegative. Choose
+  <math|r<rsub|m>*\<downarrow\>*0> with <math|A<rsub|0><around|(|r<rsub|m>|)>\<leqslant\>C>.
+  Weak compactness along <math|a<rsub|j>*r<rsub|m>> as in the proof above
+  gives the time average <math|U<rsub|j>> and, on each bounded interval
+  <math|J>,
+
+  <\equation*>
+    \<bbb-E\>*<big|int><rsub|J>U<rsub|j><rsup|2>\<mathd\>x\<leqslant\>C<around|\||J|\|>/a<rsub|j>.
+  </equation*>
+
+  Smoothing <math|U<rsub|j>> now gives strong local convergence along all
+  radii. By<nbsp><eqref|eq:timeenergyid> this proves the first condition.
+
+  For the second, fix <math|j> and let <math|B> be the set where
+  <math|U<rsub|n>=U<rsub|j>> for all <math|n\<gtr\>j>. For fixed
+  <math|R\<geqslant\>1> put <math|l=R*a<rsub|n>> and take <math|n> large
+  enough that <math|l\<leqslant\>1>. On <math|B> the variables
+  <math|<sqrt|l>*<space|0.17em><around|(|\<rho\><rsub|l>\<ast\>U<rsub|n>|)>>
+  tend to zero locally in product measure. Indeed the part from <math|B> uses
+  just <math|U<rsub|j>>. For the complement the bound is
+
+  <\equation*>
+    <around|(|\<rho\><rsub|l>\<ast\>\<b-1\><rsub|B<rsup|c>>|)><rsup|1/2>*<around|(|l*<space|0.17em>\<rho\><rsub|l>\<ast\>U<rsub|n><rsup|2>|)><rsup|1/2>.
+  </equation*>
+
+  The first factor tends to zero almost everywhere on <math|B> by Lebesgue
+  differentiation. The second is bounded in local mean square for fixed
+  <math|R> by the preceding estimate. On the other hand, by scaling and
+  <math|v<rsub|0>=0>,
+
+  <\equation*>
+    <around|\<\|\|\>|<sqrt|l>*<space|0.17em><around|(|\<rho\><rsub|l>\<ast\>U<rsub|n>|)><around|(|x|)>-<sqrt|l>*<space|0.17em>u<rsub|0><around|(|\<rho\><rsub|l,x>|)>|\<\|\|\>><rsub|2>\<leqslant\>sup<rsub|0\<leqslant\>t\<leqslant\>T<rsub|0>*R<rsup|-3/2>><around|\<\|\|\>|v<rsub|t><around|(|\<rho\><rsub|1,0>|)>|\<\|\|\>><rsub|2>=\<eta\><rsub|R>.
+  </equation*>
+
+  Right continuity gives <math|\<eta\><rsub|R>\<to\>0>. The white term has a
+  fixed nondegenerate Gaussian law. For every <math|\<varepsilon\>\<gtr\>0>,
+  letting <math|n\<to\>\<infty\>> bounds the expected fraction of <math|J> in
+  <math|B> by <math|C*\<varepsilon\>+\<eta\><rsub|R><rsup|2>/\<varepsilon\><rsup|2>>,
+  by separating Gaussian values within <math|2*\<varepsilon\>> of zero. Send
+  <math|R> to infinity and then <math|\<varepsilon\>> to zero. This proves
+  the second condition since <math|D<rsub|n,j>=U<rsub|n>-U<rsub|j>>.
+  Theorem<nbsp><reference|thm:energyinverse> now applies for the prescribed
+  current.
+
+  Finally let two solutions have the same <math|v>. For every smooth compact
+  <math|f> of integral zero the readings of the two currents on
+  <math|I<rsub|j>> against <math|f> agree by<nbsp><eqref|eq:burg>.
+  Thus<nbsp><eqref|eq:timeenergy> gives the same
+  <math|B<rsub|j,r><around|(|f|)>>. Passing to the limit and subtracting the
+  identities for <math|j=n> and <math|j=0> shows that
+  <math|<around|(|U<rsub|0>-<wide|U|~><rsub|0>|)>*D<rsub|n,0>> is spatially
+  constant for every <math|n\<gtr\>0>, almost surely. Here the tilde denotes
+  the second solution. Use a countable dense family of tests of integral zero
+  to take a single exceptional set. A nonzero constant would make all the
+  <math|D<rsub|n,0>> proportional. As in Section<nbsp><reference|sec:inverse>,
+  this would put the incoming white slope in the span of two locally square
+  integrable functions. Indeed the readings of <math|U<rsub|n>> converge in
+  mean square to those of <math|u<rsub|0>> by right continuity. Take almost
+  sure convergence along a common subsequence on a countable determining
+  family including a smooth orthonormal sequence in a bounded interval. The
+  finite dimensional span is closed on these readings, whereas the squared
+  white readings on the sequence have divergent sum almost surely. All the
+  constants must therefore vanish. The common zero set is null, so
+  <math|U<rsub|0>=<wide|U|~><rsub|0>>. Subtract
+  <math|<wide|v|\<bar\>><rsub|0>> to recover the same initial state. Then
+  <math|v> fixes the slope history and<nbsp><eqref|eq:square> fixes the full
+  current.
+
+  <paragraph|Why the two conditions alone do not ensure existence>Take the
+  selected current <math|W> and a constant <math|a\<gtr\>0>. Put
+
+  <\equation*>
+    W<rsup|a><around|(|w|)>=W<around|(|w|)>+a*<big|int>w*<around|(|t,x|)>\<mathd\>x\<mathd\>t.
+  </equation*>
+
+  Since <math|<big|int>\<phi\><rprime|'>=0>, this leaves <math|v<rsub|q>>,
+  <math|<wide|v|\<bar\>><rsub|j>> and <math|D<rsub|n,j>> unchanged.
+  By<nbsp><eqref|eq:timeenergy> the reading <math|B<rsub|j,r><around|(|f|)>>
+  increases by <math|4*a*<big|int>f<around|(|x|)>\<mathd\>x>, so
+  <math|b<rsub|j>> becomes <math|b<rsub|j>+4*a>. Both conditions still hold.
+  The shift cancels in <math|b<rsub|n>-b<rsub|j>>,
+  so<nbsp><eqref|eq:readinitial> recovers the very same incoming slope. This
+  slope evolving by<nbsp><eqref|eq:burg> still has white marginals.
+
+  Yet <math|W<rsup|a>> cannot be the current of any such solution. Indeed
+  <math|\<bbb-E\>*V<rsub|r>*<around|(|t,x|)><rsup|2>=\<lambda\><rsub|r><rsup|2>>
+  for every <math|r> under the white marginal. Passing to the
+  <math|L<rsup|2>> limit in<nbsp><eqref|eq:square> forces every current
+  reading to have mean zero, whereas <math|\<bbb-E\>*W<rsup|a><around|(|w|)>=a*<big|int>w>.
+
+  Even centring every reading does not suffice. Take an independent symmetric
+  random sign <math|Z> and put
+
+  <\equation*>
+    g=\<b-1\><rsub|<around|(|T<rsub|0>/2,3*T<rsub|0>/4|]>>-\<b-1\><rsub|<around|(|3*T<rsub|0>/4,T<rsub|0>|]>>,<space|2em>W<rprime|'><around|(|w|)>=W<around|(|w|)>+Z*<big|int>g<around|(|t|)>*w*<around|(|t,x|)>\<mathd\>x\<mathd\>t.
+  </equation*>
+
+  Again <math|v> is unchanged. Now <math|<big|int><rsub|I<rsub|j>>g=0> for
+  every <math|j>, so all readings<nbsp><eqref|eq:timeenergy> agree as well.
+  Any solution for <math|W<rprime|'>> would have the original slope
+  by<nbsp><eqref|eq:readinitial> and<nbsp><eqref|eq:burg>. Its actual square
+  would give <math|W>, contradicting the change on
+  <math|<around|(|T<rsub|0>/2,3*T<rsub|0>/4|]>\<times\><around|[|0,1|]>>.
+
+  <paragraph|A finite interval with one unknown>Write
+  <math|\<cal-K\><rsub|s,t>> for the completed field of the first moment on
+  <math|<around|(|s,t|]>>, and put <math|\<cal-K\><rsub|s,s+>=<big|cap><rsub|t\<gtr\>s>\<cal-K\><rsub|s,t>>.
+  For the problem with unknown <math|\<cal-N\>> alone, compute
+  <math|W=<big|int>z*<space|0.17em>\<cal-N\>>, impose the two conditions
+  above and use<nbsp><eqref|eq:readinitial>. Require
+  <math|U<rsub|j><rsup|\<circ\>>> to be locally square integrable in
+  probability and position and the incoming readings there to agree for all
+  <math|j>. They are then measurable in <math|\<cal-K\><rsub|0,0+>>, since
+  the formula for <math|j> uses only <math|<around|(|0,d<rsub|j>|]>>. With
+  this <math|u<rsub|0>> impose the requirements of
+  Corollary<nbsp><reference|cor:finiteN> or of
+  Theorem<nbsp><reference|thm:subweight>. At a positive starting time
+  <math|s> use the past <math|\<cal-K\><rsub|0,s>> and at zero use
+  <math|\<cal-K\><rsub|0,0+>>.
+
+  <\corollary>
+    <dueto|The measure on a finite strip><label|cor:finitealone> For either
+    test there is exactly one law of <math|\<cal-N\>> in this problem. For
+    that law and deterministic <math|r\<less\>s\<less\>t> in the window,
+
+    <\equation>
+      \<cal-K\><rsub|r,s>\<cap\>\<cal-K\><rsub|s,t>=\<cal-K\><rsub|s,s+>=\<sigma\><around|(|u<rsub|s>|)><label|eq:sharedstate>
+    </equation>
+
+    up to completion, and the second equality holds also at <math|s=0>. On
+    <math|<around|(|s,t|]>> the incoming state and the independent landscape
+    there together generate <math|\<cal-K\><rsub|s,t>>.
+  </corollary>
+
+  <\proof>
+    Any solution gives a solution of the corresponding joint problem. Indeed
+    the reconstructed initial state is available in every indicated past and
+    the remaining slope readings there follow by addition. This proves
+    uniqueness.
+
+    On the reference law the reconstruction holds by
+    Theorem<nbsp><reference|thm:energyinverse>. By that theorem on translated
+    intervals and<nbsp><eqref|eq:square>, <math|\<cal-K\><rsub|s,t>> is
+    exactly the state history on <math|<around|[|s,t|]>>. Adjacent histories
+    are conditionally independent given the common state by the Markov
+    property. An event in both histories is thus conditionally independent of
+    itself and belongs to the field of that state.
+
+    For the intersection over shrinking windows to the right of <math|s> use
+    the germ argument of<nbsp><cite|K>, Section<nbsp>7. For clarity, the
+    prediction of a bounded cylinder with first time <math|a\<gtr\>s> from
+    <math|<around|[|s,s+\<eta\>|]>>, for <math|\<eta\>\<less\>a-s>, has the
+    form <math|P<rsub|a-s-\<eta\>>*G<around|(|X<rsub|s+\<eta\>>|)>>. It tends
+    in mean square to <math|P<rsub|a-s>*G<around|(|X<rsub|s>|)>> by strong
+    continuity and stationarity. Allow a bounded factor at <math|s> and use
+    density and convergence of conditional expectations on decreasing fields.
+    This proves <math|\<cal-K\><rsub|s,s+>=\<sigma\><around|(|u<rsub|s>|)>>,
+    including at the initial time. The pasts in the tests therefore give the
+    reference predictions, proving existence. Finally the landscape assertion
+    is<nbsp><cite|K>, Theorem<nbsp>12.2, applied to this identified state
+    law.
+  </proof>
+
+  <section|Recovering the equation from one
+  observation><label|sec:oneduration>
+
+  There is a converse use of the exchange test. Suppose we know the spatial
+  equilibrium law and a bound on the size of a height increment. We will
+  recover the equation itself, including the coefficient of the square up to
+  the choice of a time unit. We will not assume scale invariance.
+
+  Let <math|H> now denote a continuous random height on the plane anchored by
+  <math|H<rsub|0><around|(|0|)>=0>. Require invariance in law under
+  translations in space and time followed by subtraction of the new height at
+  the origin. Put
+
+  <\equation*>
+    X<rsub|t><around|(|x|)>=H<rsub|t><around|(|x|)>-H<rsub|t><around|(|0|)>,<space|2em>J<rsub|s,t><around|(|x|)>=H<rsub|t><around|(|x|)>-H<rsub|s><around|(|x|)>.
+  </equation*>
+
+  Assume the pinned marginal is <math|\<gamma\>> and, for some
+  <math|p\<gtr\>6>,
+
+  <\equation>
+    <around|\<\|\|\>|J<rsub|0,t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C*t<rsup|1/3>*<space|2em><around|(|0\<less\>t\<less\>\<infty\>|)>.<label|eq:globalbound>
+  </equation>
+
+  Use the <em|mean> test of Section<nbsp><reference|sec:exchange> with these
+  increments, taking as past the whole height history through the current
+  time, with its level at the current origin subtracted throughout. The test
+  only uses two copies of the given process.
+
+  <\theorem>
+    <dueto|Selection of the fixed point><label|thm:rigidity> Under these
+    assumptions, the mean balance<nbsp><eqref|eq:balance> holds if and only
+    if <math|H> has the stationary KPZ fixed point law run at a constant
+    speed <math|\<kappa\>\<geqslant\>0>. Speed zero denotes a frozen Brownian
+    height. In particular the process is invariant under rescaling,
+
+    <\equation>
+      H<rsup|<around|(|l|)>><rsub|t><around|(|x|)>=l<rsup|-1/2>*H<rsub|l<rsup|3/2>*t>*<around|(|l*x|)>,<space|2em><math-up|Law><around|(|H<rsup|<around|(|l|)>>|)>=<math-up|Law><around|(|H|)>*<space|2em><around|(|l\<gtr\>0|)>.<label|eq:heightrg>
+    </equation>
+
+    The speed is given by an observation at a single time lag,
+
+    <\equation>
+      \<kappa\>=<tfrac|1|2>lim<rsub|L\<to\>\<infty\>>
+      \<bbb-E\>*<around*|[|J<rsub|0,1><around|(|0|)>*<around|(|Z<rsub|L><rsup|2>-4*L|)>|]>,<space|2em>Z<rsub|L>=X<rsub|0><around|(|L|)>-X<rsub|0>*<around|(|-L|)>.<label|eq:fixspeed>
+    </equation>
+
+    For <math|\<kappa\>=1> all the kinetic
+    limits<nbsp><eqref|eq:square>\U<eqref|eq:kin> follow.
+  </theorem>
+
+  If scale invariance is given, one need only assume
+  <math|\<bbb-E\><around|\||J<rsub|0,1><around|(|0|)>|\|><rsup|p>\<less\>\<infty\>>
+  and test at <math|R=1>. Indeed one may rescale the heights and both history
+  observations in<nbsp><eqref|eq:balance>. In place of this balance one may
+  also use<nbsp><eqref|eq:exchangemean> and<nbsp><eqref|eq:exchange>, hence
+  just one time lag with varying spatial radius
+  by<nbsp><eqref|eq:exchangescale>. Thus the fixed point and its clock can be
+  specified by predictions and correlations at unit duration. In the kinetic
+  problem with exchange the coefficient in<nbsp><eqref|eq:square>\U<eqref|eq:burg>
+  fixes the speed at one by Theorem<nbsp><reference|thm:exchange>.
+
+  <paragraph|Why the bound extends to large times>Let <math|F> have law
+  <math|\<gamma\>> and let <math|B> be an independent two-sided standard
+  Brownian motion in time. The height <math|H<rsub|t><around|(|x|)>=F<around|(|x|)>+B<rsub|t>>
+  has stationary increments under the prescribed translations and the correct
+  pinned marginal. Given both full pasts, the two gains are just the two
+  fresh Brownian increments. Their conditional laws agree exactly for every
+  <math|R,h>. Also
+
+  <\equation*>
+    <around|\<\|\|\>|J<rsub|0,t><around|(|0|)>|\<\|\|\>><rsub|p>=<around|\<\|\|\>|B<rsub|1>|\<\|\|\>><rsub|p>t<rsup|1/2>\<leqslant\><around|\<\|\|\>|B<rsub|1>|\<\|\|\>><rsub|p>t<rsup|1/3>*<space|2em><around|(|0\<less\>t\<leqslant\>1|)>.
+  </equation*>
+
+  Independence gives zero in<nbsp><eqref|eq:fixspeed>, yet the height level
+  moves. This example violates the large-time part
+  of<nbsp><eqref|eq:globalbound>. It concerns selection from heights alone.
+  Its frozen slope cannot satisfy the actual current equation, as checked at
+  the end of the proof.
+
+  <paragraph|Proof strategy>The test first gives a Markov transition and the
+  order of its predictions. We show that this order makes each rescaled
+  short-time prediction insensitive to remote parts of the input. We then
+  average over blocks of white slope. Only two numbers from a prediction on
+  the block survive in the weak equation. The linear coefficient would give a
+  spatial velocity, and the quadratic one gives the speed of the fixed point.
+  A bound for short times makes the estimates uniform. The same bound at long
+  times excludes a nonzero spatial velocity and any extra martingale in the
+  height level.
+
+  <subsection|Locality of the prediction>
+
+  We start from the hypotheses on <math|H> including exchange. For the given
+  real <math|p\<gtr\>6>, the grid argument in
+  Proposition<nbsp><reference|prop:sewmom> only needs
+  <math|<around|\<\|\|\>|max<rsub|i><around|\||Z<rsub|i>|\|>|\<\|\|\>><rsub|p><rsup|p>\<leqslant\><big|sum><rsub|i><around|\<\|\|\>|Z<rsub|i>|\<\|\|\>><rsub|p><rsup|p>>
+  at the last step. On a unit square the <math|O<around|(|2<rsup|2*n>|)>>
+  neighbouring increments at level <math|n> each cost at most
+  <math|C*2<rsup|-n/3>> in <math|L<rsup|p>> by<nbsp><eqref|eq:globalbound>
+  and the Brownian spatial bound. The series with terms
+  <math|2<rsup|n*<around|(|2/p-1/3|)>>> converges. Covering a finite time
+  interval by unit intervals gives<nbsp><eqref|eq:exchangebox> without
+  increasing <math|p>. The proof in Section<nbsp><reference|sec:exchange>
+  through<nbsp><eqref|eq:dualsigns> therefore applies. Indeed those steps
+  used only stationarity of the pasts, the profile law, the point bounds and
+  the identity <math|H<rsub|t>=X<rsub|0>+J<rsub|0,t>>. In particular <math|X>
+  is Markov relative to the full height history, and the conditional mean of
+  <math|J<rsub|s,t><around|(|y|)>> from this history is a function of
+  <math|X<rsub|s>>, by using one peak.
+
+  Consider any <math|H<rsup|<around|(|l|)>>>. Its mean difference
+  in<nbsp><eqref|eq:balance> at radius <math|R> and duration <math|h> is
+  <math|l<rsup|-1/2>> times the original one at <math|l*R,l<rsup|3/2>*h> with
+  the rescaled observations. It also satisfies<nbsp><eqref|eq:globalbound>
+  with the same constant. Thus the preceding conclusions apply, including the
+  mixed sign on every list. In this subsection we work on one such process
+  and omit the scale index. Use <math|F=X<rsub|0>> and write
+
+  <\equation*>
+    m<rsub|y><around|(|f|)>=\<bbb-E\>*<around|[|J<rsub|0,1><around|(|y|)>\<mid\>F=f|]>,<space|2em>m=m<rsub|0>.
+  </equation*>
+
+  These functions have uniformly bounded <math|L<rsup|p>> norms. They are
+  centred since the mean increment is additive and
+  satisfies<nbsp><eqref|eq:globalbound> at all times.
+
+  Let <math|\<Pi\><rsub|L>> denote conditioning in <math|\<gamma\>> on the
+  white slopes on <math|<around|[|-L,L|]>>, equivalently on the Brownian
+  profile restricted to this interval. We will show that
+
+  <\equation>
+    <big|sum><rsub|j\<geqslant\>0>2<rsup|j><around|\<\|\|\>|m-\<Pi\><rsub|2<rsup|j>>*m|\<\|\|\>><rsub|L<rsup|2><around|(|\<gamma\>|)>>\<less\>\<infty\><label|eq:localunit>
+  </equation>
+
+  with uniformly vanishing tails over all <math|l\<gtr\>0>.
+
+  <paragraph|Convexity>For each smooth compact shift <math|w> with
+  <math|w<around|(|0|)>=0>,
+
+  <\equation>
+    m*<around|(|F+w|)>+m*<around|(|F-w|)>\<geqslant\>2*m<around|(|F|)>*<space|2em>\<gamma\><text|-almost
+    surely>.<label|eq:clockconvex>
+  </equation>
+
+  Use<nbsp><eqref|eq:dualshift> for the three shifts <math|0,w,-w> with a
+  single peak of height zero at zero. For each <math|d<rsub|n>>
+  from<nbsp><eqref|eq:dualpeaks> the three right sides use the same input
+  <math|G>, since changing <math|F> and <math|d<rsub|n>> by the same shift
+  leaves<nbsp><eqref|eq:companion> unchanged. For one common continuation the
+  maximum is convex in the coefficient of <math|w>, being a supremum of
+  affine functions. Take expectation over that continuation conditional on
+  <math|G>. The three identities therefore give a nonnegative second
+  difference on the left for almost every <math|F>. We may intersect the full
+  measure sets for the countably many <math|n>. The left sides converge in
+  probability by<nbsp><eqref|eq:dualpeaks> and Gaussian translation. Since
+  <math|w<around|(|0|)>=0>, their limits give<nbsp><eqref|eq:clockconvex>.
+
+  <paragraph|A distant change of height>The adjusted response
+  <math|K=R<rsub|m>+\<delta\><rsub|0>> is positive with mass at most one by
+  the singleton case of<nbsp><eqref|eq:dualsigns> and the weak derivative
+  argument in Section<nbsp><reference|sec:order>. We claim for
+  <math|6\<less\>q\<less\>p> that
+
+  <\equation>
+    \<bbb-E\><rsub|\<gamma\>>*K<around|(|<around|{|x:<around|\||x|\|>\<geqslant\>L|}>|)>\<leqslant\>C<rsub|q>*L<rsup|-q/2>*<space|2em><around|(|L\<geqslant\>1|)>.<label|eq:farresponse>
+  </equation>
+
+  Here is where a competition between just two positions is useful. We bound
+  the response at zero to a distant rise by giving a still more distant point
+  an advantage over zero. If the rise had an effect, lowering the input near
+  zero can only increase its effect on the maximum. The new winner, however,
+  has vanishing response to a change in a fixed region as it goes to
+  infinity.
+
+  Choose smooth functions <math|g,k> between zero and one with <math|g=1> on
+  <math|L\<leqslant\><around|\||x|\|>\<leqslant\>2*L>, supported on
+  <math|L/2\<leqslant\><around|\||x|\|>\<leqslant\>3*L>, and
+  <math|k<around|(|0|)>=1> with <math|k> supported on
+  <math|<around|\||x|\|>\<leqslant\>L/4>. Use rescalings from <math|L=1>, so
+  <math|<around|\<\|\|\>|g<rprime|'>|\<\|\|\>><rsub|2>+<around|\<\|\|\>|k<rprime|'>|\<\|\|\>><rsub|2>\<leqslant\>C*L<rsup|-1/2>>.
+  Put <math|A=<sqrt|L>>. For <math|z\<gtr\>4*L> choose the two positions
+  <math|0,z> with offsets <math|0,-F<around|(|z|)>-A>. For
+  <math|w=0,A*g,-2*A*k,A*g-2*A*k> write
+
+  <\equation*>
+    D<around|(|w|)>=\<bbb-E\><rsub|F<rsup|w>>*max
+    <around|{|w<around|(|0|)>+J<rsub|0,1><around|(|0|)>,-A+J<rsub|0,1><around|(|z|)>|}>.
+  </equation*>
+
+  Adding <math|w<around|(|0|)>> to the predicted pinned-input maximum gives
+  exactly this expression, since <math|w<around|(|z|)>=0>. With the same
+  offsets throughout, the mixed sign at <math|F<rsup|-2*A*k>> gives
+
+  <\equation*>
+    D*<around|(|A*g|)>-D<around|(|0|)>\<leqslant\>D*<around|(|A*g-2*A*k|)>-D*<around|(|-2*A*k|)>.
+  </equation*>
+
+  We may use random offsets since the sign holds simultaneously for all
+  offsets. In the first difference the maximum can be replaced by its term at
+  zero and in the second by its term at <math|z>, with total error in
+  expectation at most <math|C<rsub|q>*A<rsup|1-q>>. Indeed each error is at
+  most the conditional mean of
+
+  <\equation*>
+    <around|(|<around|\||J<rsub|0,1><around|(|z|)>-J<rsub|0,1><around|(|0|)>|\|>-A|)><rsub|+>.
+  </equation*>
+
+  Its <math|q>th moment before subtraction of <math|A> is uniformly bounded
+  under the translated input, by Hölder and<nbsp><eqref|eq:globalbound>. The
+  four Gaussian likelihoods have every fixed finite moment bounded uniformly
+  since <math|<around|\<\|\|\>|w<rprime|'>|\<\|\|\>><rsub|2>\<leqslant\>C>.
+
+  Consequently
+
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|\<bbb-E\><rsub|\<gamma\>>*<around|[|m*<around|(|F+A*g|)>-m<around|(|F|)>|]>>|<cell|\<leqslant\>\<bbb-E\><rsub|\<gamma\>>*<around|[|m<rsub|z><around|(|F<rsup|A*g-2*A*k>|)>-m<rsub|z><around|(|F<rsup|-2*A*k>|)>|]>+C<rsub|q>*A<rsup|1-q>.>>>>>
+  </equation*>
+
+  At fixed <math|L> the difference on the right tends to zero in expectation
+  as <math|z\<to\>\<infty\>>. Indeed by spatial stationarity
+  <math|m<rsub|z><around|(|F|)>=m<around|(|F<around|(|z+\<cdot\>|)>-F<around|(|z|)>|)>>.
+  Approximate <math|m> in <math|L<rsup|2><around|(|\<gamma\>|)>> by a
+  function of slopes on a bounded interval. Its translate to <math|z> is
+  unaffected by these shifts for all large <math|z>, and the errors are
+  controlled by the second moments of the likelihoods.
+
+  Finally<nbsp><eqref|eq:clockconvex> at intermediate shifts shows that the
+  expected difference on the left divided by <math|A> dominates the analogous
+  quotient with <math|A> replaced by <math|2<rsup|-j>*A>, for every <math|j>.
+  The latter tends to <math|\<bbb-E\><rsub|\<gamma\>>*K<around|(|g|)>> by
+  Gaussian differentiation, since <math|g<around|(|0|)>=0>. Thus
+  <math|\<bbb-E\><rsub|\<gamma\>>*K<around|(|g|)>\<leqslant\>C<rsub|q>*A<rsup|-q>>.
+  Sum over doubled shells to get<nbsp><eqref|eq:farresponse>.
+
+  <paragraph|Removing the exterior white variables>For smooth compact slope
+  directions <math|h> supported outside <math|<around|[|-L,L|]>>, their
+  primitives <math|g<around|(|x|)>=<big|int><rsub|0><rsup|x>h<around|(|z|)>\<mathd\>z>
+  vanish on <math|<around|[|-L,L|]>>. One may use them in the weak derivative
+  identity by tapering their constant ends to zero. The derivatives of the
+  tapers converge to <math|h> in <math|L<rsup|2>>, and the integrals against
+  the response converge by bounded convergence. The derivative of <math|m> in
+  this direction is <math|<big|int>h<around|(|z|)>*D<around|(|z|)>\<mathd\>z>
+  with
+
+  <\equation*>
+    D<around|(|z|)>=K<around|(|<around|[|z,\<infty\>|)>|)>*<space|1em><around|(|z\<gtr\>L|)>,<space|2em>D<around|(|z|)>=-K<around|(|<around|(|-\<infty\>,z|]>|)>*<space|1em><around|(|z\<less\>-L|)>.
+  </equation*>
+
+  Since the mass is at most one,<nbsp><eqref|eq:farresponse> gives
+
+  <\equation*>
+    \<bbb-E\><rsub|\<gamma\>>*<big|int><rsub|<around|\||z|\|>\<gtr\>L><around|\||D<around|(|z|)>|\|><rsup|2>\<mathd\>z\<leqslant\>C<rsub|q>*L<rsup|1-q/2>.
+  </equation*>
+
+  Apply the Gaussian rotation estimate used for<nbsp><eqref|eq:bridgechange>,
+  now on an increasing list exhausting the exterior directions. It gives
+  <math|<around|\<\|\|\>|m-\<Pi\><rsub|L>*m|\<\|\|\>><rsub|2>\<leqslant\>C<rsub|q>*L<rsup|1/2-q/4>>,
+  which proves<nbsp><eqref|eq:localunit> since <math|q\<gtr\>6>. The
+  constants are uniform over all the rescalings. The rotation estimate is
+  proved below in the argument for<nbsp><eqref|eq:bridgechange>.
+
+  <paragraph|Tilting the slope>For <math|Z<rsub|L>=u<around|(|\<b-1\><rsub|<around|[|-L,L|]>>|)>>
+  put
+
+  <\equation>
+    a=<tfrac|1|2>lim<rsub|L\<to\>\<infty\>>
+    \<bbb-E\><rsub|\<gamma\>>*<around|[|m*Z<rsub|L>|]>,<space|2em>b=<tfrac|1|8>lim<rsub|L\<to\>\<infty\>>
+    \<bbb-E\><rsub|\<gamma\>>*<around|[|m*<around|(|Z<rsub|L><rsup|2>-4*L|)>|]>.<label|eq:clockcoef>
+  </equation>
+
+  The limits exist under<nbsp><eqref|eq:localunit>, as proved below. The
+  factors correspond to white variance two. These are the first two Taylor
+  coefficients of the average prediction under a constant slope change on
+  <math|<around|[|-L,L|]>>, taken before sending <math|L> to infinity. Indeed
+  the density for a change by <math|q> is <math|exp
+  <around|(|q*Z<rsub|L>/2-q<rsup|2>*L/2|)>>.
+
+  Apply<nbsp><eqref|eq:clockconvex> to <math|q*w>, integrate, divide by
+  <math|q<rsup|2>> and let <math|q\<to\>0>. Differentiation of the Gaussian
+  likelihood in <math|L<rsup|2>> gives
+
+  <\equation*>
+    \<bbb-E\><rsub|\<gamma\>>*<around|[|m*<around|{|u<around|(|w<rprime|'>|)><rsup|2>-2<around|\<\|\|\>|w<rprime|'>|\<\|\|\>><rsub|2><rsup|2>|}>|]>\<geqslant\>0.
+  </equation*>
+
+  Approximate <math|\<b-1\><rsub|<around|[|-L,L|]>>> in <math|L<rsup|2>> by
+  such derivatives. Smooth the indicator and taper the two constant ends of
+  its primitive pinned at zero over increasingly long intervals. Thus
+  <math|b\<geqslant\>0>.
+
+  <subsection|What survives the change of scale>
+
+  We give the Gaussian estimate behind the theorem. For
+  <math|x\<in\>\<bbb-R\>> and <math|l\<gtr\>0> put
+
+  <\equation*>
+    F<rsub|x,l><around|(|z|)>=l<rsup|-1/2>*<around|(|F*<around|(|x+l*z|)>-F<around|(|x|)>|)>.
+  </equation*>
+
+  For a smooth compact test <math|f> and <math|Y\<in\>L<rsup|2><around|(|\<gamma\>|)>>
+  with height response <math|R<rsub|Y>> let
+
+  <\equation*>
+    \<Omega\><rsub|f><around|(|Y|)>=lim<rsub|\<varepsilon\>*\<downarrow\>*0>
+    <big|int>f<around|(|x|)>*\<bbb-E\><rsub|\<gamma\>><around|[|Y<around|{|u*<around|(|\<rho\><rsub|\<varepsilon\>>*<around|(|x-\<cdot\>|)>|)><rsup|2>-2<around|\<\|\|\>|\<rho\><rsub|\<varepsilon\>>|\<\|\|\>><rsub|2><rsup|2>|}>|]>\<mathd\>x,
+  </equation*>
+
+  using an even smooth compact probability density supported on
+  <math|<around|[|-1,1|]>>. As in Section<nbsp><reference|sec:order>, a
+  height response gives the weak derivative in direction <math|g<rprime|'>>
+  of the slope by integration of <math|g> against <math|R<rsub|Y>>. We use
+
+  <\equation>
+    <around|\<\|\|\>|Y|\<\|\|\>><rsub|2>\<leqslant\>C,<space|2em><around|\||R<rsub|Y>|\|><around|(|\<bbb-R\>|)>\<leqslant\>C*<space|1em>\<gamma\><text|-almost
+    surely>.<label|eq:responseuniform>
+  </equation>
+
+  Existence and uniform convergence for these responses follow
+  from<nbsp><cite|C>, Lemma<nbsp>5.3, by changing one factor at a time. The
+  bound at unit radius follows by Cauchy\USchwarz.
+
+  <\lemma>
+    <dueto|Reduction to two coefficients><label|lem:twocoef> Let <math|m> be
+    centred, square integrable and satisfy<nbsp><eqref|eq:localunit>. For
+    every fixed <math|f> as above, uniformly
+    over<nbsp><eqref|eq:responseuniform>,
+
+    <\equation>
+      <frac|1|l>*<big|int>f<around|(|x|)>*\<bbb-E\><rsub|\<gamma\>>*<around|[|Y<around|(|F|)>*m<around|(|F<rsub|x,l>|)>|]>\<mathd\>x=<frac|a|<sqrt|l>>*\<bbb-E\><rsub|\<gamma\>>*<around|[|Y*u<around|(|f|)>|]>+b*<space|0.17em>\<Omega\><rsub|f><around|(|Y|)>+o<around|(|1|)>*<space|2em><around|(|l*\<downarrow\>*0|)>.<label|eq:twocoef>
+    </equation>
+
+    The estimate is also uniform for a family of centred <math|m> bounded in
+    <math|L<rsup|4>> when the series in<nbsp><eqref|eq:localunit> has
+    uniformly vanishing tails.
+  </lemma>
+
+  <\proof>
+    <paragraph|Variation inside an interval>For an interval <math|I> let
+    <math|P<rsub|I>> condition on the exterior white variables and
+    <math|u<around|(|\<b-1\><rsub|I>|)>>. For
+    <math|1\<leqslant\>q\<leqslant\>2>,
+
+    <\equation>
+      <around|\<\|\|\>|Y-P<rsub|I>*Y|\<\|\|\>><rsub|q>\<leqslant\>C<rsub|q>*<sqrt|<around|\||I|\|>><space|0.17em><around|\<\|\|\>|<around|\||R<rsub|Y>|\|><around|(|I|)>|\<\|\|\>><rsub|q>.<label|eq:bridgechange>
+    </equation>
+
+    To see this use a finite orthonormal list of smooth directions supported
+    inside <math|I> of integral zero. A linear combination <math|h> of unit
+    norm has primitive vanishing off <math|I> and bounded by
+    <math|<sqrt|<around|\||I|\|>>>. The Euclidean length of the gradient
+    along the list is thus at most <math|<sqrt|<around|\||I|\|>><around|\||R<rsub|Y>|\|><around|(|I|)>>,
+    by the weak derivative identity on rational combinations. Replace the
+    variables in the list by independent copies. For a smooth function the
+    cost of this replacement in <math|L<rsup|q>> is at most <math|C<rsub|q>>
+    times the <math|L<rsup|q>> norm of the gradient length. Indeed rotate the
+    Gaussian vector into its independent copy through angle <math|\<pi\>/2>.
+    At each angle the velocity is independent of the current vector and has
+    the same covariance. Integrate the derivative and use the scalar Gaussian
+    moment bound. This proof applies conditionally on all remaining
+    variables, and to weak derivatives by finite dimensional approximation.
+    Explicitly one may first cut off in the chosen coordinates, then mollify
+    on a compact set where the Gaussian density is bounded above and below.
+    The cutoff error vanishes by <math|L<rsup|q>> integrability of the value
+    and derivatives. Conditional Jensen gives the same estimate for averaging
+    the list. Exhaust the zero integral subspace of
+    <math|L<rsup|2><around|(|I|)>> and use convergence of conditional
+    expectations, or first approximate by finite coordinate functions. This
+    gives<nbsp><eqref|eq:bridgechange>.
+
+    <paragraph|A local remainder>Let <math|g> depend on slopes on
+    <math|<around|[|-L,L|]>>, <math|L\<geqslant\>1>, and be orthogonal to
+    <math|1,Z<rsub|L>,Z<rsub|L><rsup|2>> in
+    <math|L<rsup|2><around|(|\<gamma\>|)>>. We claim that
+
+    <\equation>
+      <frac|1|l>*<big|int>f<around|(|x|)>*\<bbb-E\><rsub|\<gamma\>>*<around|[|Y*g<around|(|F<rsub|x,l>|)>|]>\<mathd\>x\<longrightarrow\>0<label|eq:localzero>
+    </equation>
+
+    uniformly for the stated <math|Y>, and that its absolute value is bounded
+    by <math|C<rsub|f>*L<around|\<\|\|\>|g|\<\|\|\>><rsub|2>> for all
+    <math|l\<gtr\>0>. Here and below the constant may depend on the bound
+    in<nbsp><eqref|eq:responseuniform>.
+
+    Put <math|r<rsub|j>=2<rsup|j>*l*L> and
+    <math|I<rsub|j>=<around|[|x-r<rsub|j>,x+r<rsub|j>|]>>. Write
+    <math|g<rsub|0><rsup|x>=g<around|(|F<rsub|x,l>|)>> and for
+    <math|j\<geqslant\>1> put <math|g<rsub|j><rsup|x>=P<rsub|I<rsub|j>>*g<rsub|0><rsup|x>>.
+    This is a function only of the total on <math|I<rsub|j>> by independence.
+    Its norm satisfies
+
+    <\equation*>
+      <around|\<\|\|\>|g<rsub|j><rsup|x>|\<\|\|\>><rsub|2>\<leqslant\>2<rsup|-3*j/2><around|\<\|\|\>|g|\<\|\|\>><rsub|2>.
+    </equation*>
+
+    Indeed first project onto the normalised total on <math|I<rsub|0>>. The
+    Hermite orders below three vanish and the correlation of the two
+    normalised totals is <math|2<rsup|-j/2>>. The error of the first
+    projection has zero prediction from the larger total by independence of
+    the added increments.
+
+    In the pairing with <math|g<rsub|j><rsup|x>-g<rsub|j+1><rsup|x>> we may
+    replace <math|Y> by <math|Y-P<rsub|I<rsub|j+1>>*Y>, since the
+    conditioning fields are nested. By<nbsp><eqref|eq:bridgechange>,
+
+    <\equation*>
+      <big|int><rsub|<math-up|supp>f><around|\<\|\|\>|Y-P<rsub|I<rsub|j+1>>*Y|\<\|\|\>><rsub|q>\<mathd\>x\<leqslant\>C<rsub|f>*r<rsub|j><rsup|1/2+1/q>.
+    </equation*>
+
+    Indeed integrate the <math|q>th powers of the masses first, using the
+    mass bound and <math|<big|int><around|\||R<rsub|Y>|\|><around|(|I<rsub|j+1>|)>\<mathd\>x=2*r<rsub|j+1><around|\||R<rsub|Y>|\|><around|(|\<bbb-R\>|)>>.
+    Taking <math|q=2> and dividing by <math|l> gives the summable bound
+    <math|C<rsub|f>*2<rsup|-j/2>*L<around|\<\|\|\>|g|\<\|\|\>><rsub|2>> on
+    the differences. For <math|g\<in\>L<rsup|4>> use <math|q=4/3> at each
+    fixed <math|j>, with <math|<around|\<\|\|\>|g<rsub|j><rsup|x>-g<rsub|j+1><rsup|x>|\<\|\|\>><rsub|4>\<leqslant\>2<around|\<\|\|\>|g|\<\|\|\>><rsub|4>>.
+    Now <math|r<rsub|j><rsup|5/4>/l\<to\>0>. Summation
+    proves<nbsp><eqref|eq:localzero> in this case. Truncate an arbitrary
+    <math|g> in <math|L<rsup|2>> and subtract the projection on
+    <math|1,Z<rsub|L>,Z<rsub|L><rsup|2>>. The summable estimate permits the
+    limit. For each fixed <math|L> the preceding <math|L<rsup|4>> proof is
+    uniform on bounded subsets of <math|L<rsup|4>>.
+
+    <paragraph|Removing the first two terms>Write <math|L<rsub|j>=2<rsup|j>>
+    and <math|m=<big|sum><rsub|j\<geqslant\>0>m<rsub|j>>, with
+    <math|m<rsub|0>=\<Pi\><rsub|1>*m> and
+    <math|m<rsub|j>=\<Pi\><rsub|L<rsub|j>>*m-\<Pi\><rsub|L<rsub|j-1>>*m>
+    thereafter. Then
+
+    <\equation*>
+      <big|sum><rsub|j>L<rsub|j><around|\<\|\|\>|m<rsub|j>|\<\|\|\>><rsub|2>\<less\>\<infty\>.
+    </equation*>
+
+    Define <math|a<rsub|j>,b<rsub|j>> by<nbsp><eqref|eq:clockcoef> with
+    <math|m<rsub|j>> and <math|L<rsub|j>> in place of <math|m> and <math|L>,
+    without taking the limits. These contributions are unchanged on enlarging
+    <math|L> past <math|L<rsub|j>>, by independent increments and centring.
+    They satisfy
+
+    <\equation*>
+      <around|\||a<rsub|j>|\|>\<leqslant\>C*<sqrt|L<rsub|j>><around|\<\|\|\>|m<rsub|j>|\<\|\|\>><rsub|2>,<space|2em><around|\||b<rsub|j>|\|>\<leqslant\>C*L<rsub|j><around|\<\|\|\>|m<rsub|j>|\<\|\|\>><rsub|2>.
+    </equation*>
+
+    The bounds also hold for the contributions of <math|m<rsub|j>> at smaller
+    <math|L>. This proves existence of the two limits and
+    <math|a=<big|sum><rsub|j>a<rsub|j>>, <math|b=<big|sum><rsub|j>b<rsub|j>>.
+
+    Let <math|\<eta\><rsub|j>=u<around|(|\<rho\><rsub|L<rsub|j>>|)>>.
+    Subtract
+
+    <\equation*>
+      a<rsub|j>*\<eta\><rsub|j>+b<rsub|j>*<around|(|\<eta\><rsub|j><rsup|2>-\<bbb-E\><rsub|\<gamma\>>*\<eta\><rsub|j><rsup|2>|)>
+    </equation*>
+
+    from <math|m<rsub|j>>. Since <math|\<bbb-E\><rsub|\<gamma\>>*<around|[|\<eta\><rsub|j>*Z<rsub|L<rsub|j>>|]>=2>,
+    the remainder meets the three orthogonality conditions with
+    <math|L=L<rsub|j>>, and its norm is at most
+    <math|C<around|\<\|\|\>|m<rsub|j>|\<\|\|\>><rsub|2>>.
+    Thus<nbsp><eqref|eq:localzero> and summation remove all the remainders.
+
+    On <math|F<rsub|x,l>> the variable <math|\<eta\><rsub|j>> is
+    <math|<sqrt|l>*<space|0.17em>u<around|(|\<rho\><rsub|l*L<rsub|j>><around|(|x-\<cdot\>|)>|)>>.
+    Replacing <math|f\<ast\>\<rho\><rsub|l*L<rsub|j>>> by <math|f> in the
+    linear term after division by <math|l> costs at most
+
+    <\equation*>
+      C<rsub|f><around|\||a<rsub|j>|\|>l<rsup|-1/2>*min
+      <around|(|1,l*L<rsub|j>|)>.
+    </equation*>
+
+    This tends to zero and is dominated by
+    <math|C<rsub|f>*<sqrt|L<rsub|j>><around|\||a<rsub|j>|\|>>. The square
+    gives the approximant to <math|\<Omega\><rsub|f><around|(|Y|)>> at radius
+    <math|l*L<rsub|j>>, with coefficient <math|b<rsub|j>>. It is uniformly
+    bounded before multiplication by <math|b<rsub|j>>, also at radii larger
+    than one by the Gaussian moments. Dominated convergence
+    proves<nbsp><eqref|eq:twocoef>. For the family assertion, first discard
+    the large <math|j> terms in the errors by the same summable bounds. For
+    each remaining index the projected variables and remainders have bounded
+    fourth moments. Use the uniform version of<nbsp><eqref|eq:localzero>.
+  </proof>
+
+  <subsection|Identification of the transition and height>
+
+  <\render-proof|Proof of Theorem<nbsp><reference|thm:rigidity>>
+    Write <math|m<rsub|l>> for the predictor at duration one and position
+    zero on <math|H<rsup|<around|(|l|)>>>, and <math|a<rsub|l>,b<rsub|l>> for
+    its coefficients in<nbsp><eqref|eq:clockcoef>. By the estimates above
+    they are bounded uniformly and <math|b<rsub|l>\<geqslant\>0>. We work in
+    the original space and time units. In pairings the subscript <math|H>
+    still denotes <math|L<rsup|2><around|(|\<gamma\>|)>>.
+
+    Write <math|v<rsub|s>> for the slope of <math|-X<rsub|s>> in <em|forward>
+    time. For a linear observation <math|v<around|(|\<phi\>|)>> put
+    <math|f=-\<phi\><rprime|'>>. By the definition of <math|m<rsub|l>> and
+    translation in space, the prediction of a step of length
+    <math|h=l<rsup|3/2>> satisfies
+
+    <\equation>
+      \<bbb-E\>*<around|[|v<rsub|s+h><around|(|\<phi\>|)>-v<rsub|s><around|(|\<phi\>|)>\<mid\>-X<rsub|s>=F|]>=-<sqrt|l>*<big|int>f<around|(|x|)>*m<rsub|l>*<around|(|-F<rsub|x,l>|)>\<mathd\>x.<label|eq:reversestep>
+    </equation>
+
+    Indeed, before negating, the height gain at <math|x> has conditional mean
+    <math|<sqrt|l>*<space|0.17em>m<rsub|l>*<around|(|-F<rsub|x,l>|)>>. This
+    holds for each <math|x> in <math|L<rsup|2>>, hence also after
+    integration. The predictor <math|m<rsub|l>*<around|(|-\<cdot\>|)>> has
+    coefficients <math|-a<rsub|l>,b<rsub|l>>. All uses of
+    Lemma<nbsp><reference|lem:twocoef> below are uniform
+    by<nbsp><eqref|eq:localunit> and the uniform fourth moments.
+
+    Take <math|Y=v<around|(|\<phi\>|)>> in<nbsp><eqref|eq:twocoef>. The
+    linear pairing vanishes since <math|<big|int>\<phi\>*\<phi\><rprime|'>=0>,
+    and the square pairing vanishes by Gaussian symmetry. Stationarity gives
+
+    <\equation>
+      \<bbb-E\><around|\||v<rsub|s+h><around|(|\<phi\>|)>-v<rsub|s><around|(|\<phi\>|)>|\|><rsup|2>=-2*\<bbb-E\>*<around|[|v<rsub|s><around|(|\<phi\>|)>*<around|(|v<rsub|s+h><around|(|\<phi\>|)>-v<rsub|s><around|(|\<phi\>|)>|)>|]>=o<around|(|h|)>.<label|eq:zeroquad>
+    </equation>
+
+    This justifies a first order Taylor expansion even though the equation is
+    still unknown.
+
+    <paragraph|Only a forward prediction is needed>Fix <math|T> and a bounded
+    difference <math|B<rsub|\<ast\>>> of terminal maxima as in
+    Section<nbsp><reference|sec:exchange>. Put
+
+    <\equation*>
+      Y<rsub|r><around|(|v|)>=\<bbb-E\>*<around|[|B<rsub|\<ast\>>\<mid\>v<rsub|T-r>=v|]>,<space|2em>N<rsub|s>=\<bbb-E\><around|[|B<rsub|\<ast\>>\<mid\>\<cal-F\><rsub|s>|]>=Y<rsub|T-s><around|(|v<rsub|s>|)>.
+    </equation*>
+
+    Here <math|\<cal-F\><rsub|s>> is the height history. The second equality
+    uses the Markov property proved above. The mass bound, increasing
+    exterior bound and weak continuity of <math|Y<rsub|r>> follow as in the
+    selection step after<nbsp><eqref|eq:dualsigns>, before any use of the
+    current identity.
+
+    For a smooth bounded cylinder <math|B> of
+    <math|v<around|(|\<phi\><rsub|i>|)>> with bounded first two derivatives
+    take <math|n=<around|\<lfloor\>|r/h|\<rfloor\>>> steps of length <math|h>
+    ending at <math|T>, and put <math|r<rsub|h>=n*h>. Write
+    <math|\<Delta\><rsub|s>*B=B<around|(|v<rsub|s+h>|)>-B<around|(|v<rsub|s>|)>>
+    on a step starting at <math|s>. Then
+
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|<around|\<langle\>|Y<rsub|r<rsub|h>>-Y<rsub|0>,B|\<rangle\>><rsub|H>>|<cell|=-<big|sum><rsub|s>\<bbb-E\>*<around|[|N<rsub|s+h>*\<Delta\><rsub|s>*B|]>=-<big|sum><rsub|s>\<bbb-E\>*<around|[|N<rsub|s>*\<Delta\><rsub|s>*B|]>+o<around|(|1|)>.>>>>>
+    </equation*>
+
+    Indeed the cost of the replacement is at most
+
+    <\equation*>
+      <around*|(|<big|sum><rsub|s>\<bbb-E\><around|\||N<rsub|s+h>-N<rsub|s>|\|><rsup|2>|)><rsup|1/2><around*|(|<big|sum><rsub|s>\<bbb-E\><around|\||\<Delta\><rsub|s>*B|\|><rsup|2>|)><rsup|1/2>=o<around|(|1|)>
+    </equation*>
+
+    by martingale orthogonality and<nbsp><eqref|eq:zeroquad>. No estimate of
+    a reversed transition enters.
+
+    Taylor expansion costs <math|o<around|(|h|)>> in each expectation. In the
+    linear terms use<nbsp><eqref|eq:reversestep> with multiplier
+    <math|Y<rsub|T-s>*\<partial\><rsub|i>*B>, which
+    has<nbsp><eqref|eq:responseuniform> by the product rule.
+    Lemma<nbsp><reference|lem:twocoef> gives, uniformly over steps,
+
+    <\equation>
+      -<frac|1|h>*\<bbb-E\>*<around|[|N<rsub|s>*\<Delta\><rsub|s>*B|]>=-<frac|a<rsub|l>|<sqrt|l>>*<big|sum><rsub|i>\<bbb-E\><rsub|\<gamma\>>*<around|[|Y<rsub|T-s>*\<partial\><rsub|i>*B*<space|0.17em>v*<around|(|-\<phi\><rsub|i><rprime|'>|)>|]>+4*b<rsub|l>*<space|0.17em>\<cal-B\><around|(|Y<rsub|T-s>,B|)>+o<around|(|1|)>.<label|eq:twodrift>
+    </equation>
+
+    The factor four compensates for the <math|1/4> in the definition of
+    <math|\<cal-B\>> in<nbsp><cite|C>. We can use a linear <math|B> directly
+    as well. The displayed pairings on the right, without their scalar
+    prefactors, are continuous in <math|s>. For the current form use its
+    uniform approximation at fixed radius and weak continuity of
+    <math|Y<rsub|r>>.
+
+    <paragraph|A possible spatial velocity>Define
+
+    <\equation*>
+      \<mathD\>B<around|(|v|)>=<big|sum><rsub|i>\<partial\><rsub|i>*B*<space|0.17em>v*<around|(|-\<phi\><rsub|i><rprime|'>|)>,<space|2em>c<rsub|l>=a<rsub|l>/<sqrt|l>.
+    </equation*>
+
+    This is the derivative operator for spatial translation of the profile,
+    with repinning. Choose a linear <math|B> and terminal
+    <math|B<rsub|\<ast\>>> for which <math|<around|\<langle\>|Y<rsub|0>,\<mathD\>B|\<rangle\>><rsub|H>\<ne\>0>.
+    Such a choice exists because the <math|Y<rsub|0>> for arbitrary terminal
+    differences of maxima, together with constants, have dense linear span in
+    <math|H>. Indeed right difference quotients of differences of maxima give
+    every lower orthant of a finite list of spatial differences, as in
+    Section<nbsp><reference|sec:exchange>. They converge in <math|L<rsup|2>>
+    by bounded convergence. For small fixed <math|r\<gtr\>0> the sum of the
+    pairings with <math|\<mathD\>B>, with weight <math|h>, then has a nonzero
+    limit. The telescoped left side stays bounded, as does the sum of the
+    current pairings with weight <math|h>. Thus <math|c<rsub|l>> is bounded
+    as <math|l*\<downarrow\>*0>.
+
+    Pass along a sequence with <math|c<rsub|l>\<to\>c> and
+    <math|4*b<rsub|l>\<to\>\<kappa\>>. Summing<nbsp><eqref|eq:twodrift>,
+    using weak continuity at <math|r<rsub|h>\<to\>r>, gives
+
+    <\equation>
+      <around|\<langle\>|Y<rsub|r>-Y<rsub|0>,B|\<rangle\>><rsub|H>=<big|int><rsub|0><rsup|r><around*|(|-c<space|0.17em><around|\<langle\>|Y<rsub|s>,\<mathD\>B|\<rangle\>><rsub|H>+\<kappa\>*\<cal-B\><around|(|Y<rsub|s>,B|)>|)>\<mathd\>s.<label|eq:observeddrift>
+    </equation>
+
+    This holds for polynomial cylinders too. Truncate in the finite
+    coordinates with common polynomial bounds through the second derivatives.
+    As in<nbsp><cite|C>, Section<nbsp>9, the radius error for the forms is
+    uniform under these bounds, using Gaussian moments and the response bound
+    on <math|Y<rsub|r>>. At fixed radius use dominated convergence.
+
+    Let <math|\<theta\><rsub|z>*F<around|(|x|)>=F*<around|(|x+z|)>-F<around|(|z|)>>
+    and <math|T<rsub|z>*B=B\<circ\>\<theta\><rsub|z>> in profile notation.
+    Test at time <math|s> with <math|T<rsub|c*s>*B>. Its derivative
+    <math|c\<mathD\>T<rsub|c*s>*B> cancels the transport. This product rule
+    follows by summing increments on a partition. The test is differentiable
+    in <math|H>, and the forms with translated tests are jointly continuous
+    in translation and time by fixed-radius approximation with uniform error
+    on bounded translation intervals. Translation preserves <math|\<gamma\>>,
+    so <math|T<rsub|z><rsup|\<ast\>>=T<rsub|-z>>. A compact height shift
+    <math|g> becomes <math|g*<around|(|\<cdummy\>+z|)>> after translation and
+    repinning. Hence on every interval <math|I>,
+
+    <\equation*>
+      R<rsub|T<rsub|z>*Y>*<around|(|F,I|)>=R<rsub|Y>*<around|(|\<theta\><rsub|z>*F,I-z|)>,<space|2em>K<rsub|T<rsub|z>*Y>*<around|(|F,I|)>=K<rsub|Y>*<around|(|\<theta\><rsub|z>*F,I-z|)>,
+    </equation*>
+
+    where the second formula defines a dominating measure from any exterior
+    bound <math|K<rsub|Y>> for <math|Y>. If <math|g> vanishes near <math|I>,
+    its translate vanishes near <math|I-z>, so this measure has the same
+    exterior order and mass bound. At a fixed radius change the spatial
+    integration variable in the current form, then pass to the limit to
+    obtain <math|\<cal-B\><around|(|Y,T<rsub|z>*B|)>=\<cal-B\><around|(|T<rsub|-z>*Y,B|)>>.
+    Consequently <math|T<rsub|c*r><rsup|\<ast\>>*Y<rsub|r>>
+    satisfies<nbsp><eqref|eq:observeddrift> with zero transport, with all the
+    response bounds required for comparison. For <math|\<kappa\>\<gtr\>0>
+    change time and apply<nbsp><cite|C>, Theorem<nbsp>9.1, to get
+    <math|T<rsub|c*r><rsup|\<ast\>>*Y<rsub|r>=P<rsub|\<kappa\>*r><rsup|\<ast\>>*Y<rsub|0>>.
+    For <math|\<kappa\>=0> the translated prediction is constant in time by
+    density, giving the same formula. Undoing the negation gives
+
+    <\equation*>
+      Q<rsub|r>=T<rsub|c*r>*P<rsub|\<kappa\>*r>
+    </equation*>
+
+    for the pinned transition. Indeed, writing <math|\<cal-R\>> for negation
+    of the state, <math|Y<rsub|r>=\<cal-R\>*Q<rsub|r>*B<rsub|\<ast\>>>,
+    <math|P<rsub|s><rsup|\<ast\>>*\<cal-R\>=\<cal-R\>*P<rsub|s>> by reversed
+    negation of the reference process. Negation commutes with
+    <math|T<rsub|z>>. Use again the density of the span of terminal
+    differences of maxima and constants.
+
+    <paragraph|Excluding transport>If <math|c\<ne\>0> take
+    <math|L=<around|\||c|\|><space|0.17em>t/2> at large <math|t>. We have
+    <math|<around|\<\|\|\>|X<rsub|t><around|(|L|)>-X<rsub|0><around|(|L|)>|\<\|\|\>><rsub|2>\<leqslant\>2*C*t<rsup|1/3>>.
+    By the identified transition the same difference in law is the spatial
+    increment over <math|<around|[|c*t,c*t+L|]>> at reference time
+    <math|\<kappa\>*t> minus the initial increment over
+    <math|<around|[|0,L|]>>. Moving the first increment back to time zero
+    costs at most <math|C<rsub|\<kappa\>>*t<rsup|1/3>> in <math|L<rsup|2>> by
+    the reference bound. At time zero the two intervals are disjoint and the
+    difference has norm <math|2*<sqrt|L>>, a contradiction. Hence <math|c=0>.
+
+    <paragraph|No extra level process>On the given pinned trajectory form the
+    reference height increments <math|<wide|J|^>> at speed <math|\<kappa\>>.
+    For <math|\<kappa\>\<gtr\>0> use its actual quadratic current with factor
+    <math|\<kappa\>/4> and then point readings, justified by the identified
+    law and a change of time. For <math|\<kappa\>=0> set <math|<wide|J|^>=0>.
+    The difference <math|J<rsub|s,t><around|(|x|)>-<wide|J|^><rsub|s,t><around|(|x|)>>
+    does not depend on <math|x>, since the changes of all spatial differences
+    agree. Its prediction from the height history at <math|s> is a function
+    of <math|X<rsub|s>>. For <math|J> this was proved using a single peak.
+    For <math|<wide|J|^>> use the Markov property in that history and
+    measurability on its own strip. This function is invariant under spatial
+    translations by stationarity and independence of the choice of position.
+    It is constant by ergodicity of the Brownian slope, and is zero by
+    centring. Consequently the difference is a martingale increment with
+    stationary second moments. Its variance is additive in the duration. It
+    is bounded by <math|C<rprime|'>*t<rsup|2/3>> at duration <math|t>
+    by<nbsp><eqref|eq:globalbound> and the reference estimate. Letting
+    <math|t> increase over multiples of a fixed duration shows that the
+    variance vanishes. Continuity gives agreement simultaneously.
+
+    <paragraph|The normalisation and converse>We have obtained the reference
+    height at speed <math|\<kappa\>>. It has exact scaling, so
+    <math|m<rsub|l>=m<rsub|1>> for every <math|l>. Boundedness of
+    <math|c<rsub|l>> now implies <math|a<rsub|1>=0> and the coefficient used
+    in the proof is <math|4*b<rsub|1>>. This gives<nbsp><eqref|eq:fixspeed>.
+
+    The reference laws at all positive speeds satisfy the hypotheses and the
+    exchange condition by the landscape estimate in
+    Section<nbsp><reference|sec:exchange> with step <math|\<kappa\>*h> and by
+    exact scaling. For speed zero the increments vanish. The speeds describe
+    distinct laws. Indeed
+
+    <\equation*>
+      v<rsub|\<ast\>>=\<bbb-E\><rsub|P><around|\||J<rsub|0,1><around|(|0|)>|\|><rsup|2>\<gtr\>0,
+    </equation*>
+
+    since otherwise scaling, translation and continuity would make the
+    reference height constant in time. A frozen profile cannot
+    satisfy<nbsp><eqref|eq:burg>. Pair its current in the direction
+    <math|-\<phi\><rprime|'>> with <math|u<around|(|\<alpha\>|)><rsup|2>> at
+    time zero. By the Gaussian fourth moment formula the expectation on a
+    time interval of length one is <math|-2*<big|int>\<phi\><rprime|'><around|(|x|)>*\<alpha\><around|(|x|)><rsup|2>\<mathd\>x>,
+    which can be nonzero. The second moment at duration one and speed
+    <math|\<kappa\>> is <math|\<kappa\><rsup|2/3>*v<rsub|\<ast\>>>. In
+    particular the speed recovered from a reference law is its original
+    speed. For speed one the results of<nbsp><cite|C>,<nbsp><cite|K> give the
+    asserted kinetic limits, with the height increments just identified.
+  </render-proof>
+
+  <section|Taking the limit of a short-time test><label|sec:rgselection>
+
+  There is no need to pass conditional probabilities to the limit. In fact
+  one time step for each approximating law will suffice. We state a version
+  allowing the measurement of a maximum to change with the scale.
+
+  <\theorem>
+    <dueto|Passage through the RG><label|thm:rgselection> Let
+    <math|H<rsup|n>> be continuous heights anchored at
+    <math|<around|(|0,0|)>>, tight for local uniform convergence on the
+    plane. Assume every subsequential limit has the stationarity, Brownian
+    marginal and bound<nbsp><eqref|eq:globalbound> of
+    Theorem<nbsp><reference|thm:rigidity>. For steps
+    <math|h<rsub|n>*\<downarrow\>*0> suppose each approximant is stationary
+    under time shifts by multiples of <math|h<rsub|n>> with subtraction of
+    the new level at zero.
+
+    For every <math|R> in an unbounded sequence use two independent copies of
+    <math|H<rsup|n>>, with their whole pasts, at this step. Use either the
+    tail error<nbsp><eqref|eq:exchangetail> or the mean
+    error<nbsp><eqref|eq:exchangemean>. In the gains we may replace
+    <math|M<rsub|R>> by continuous functions <math|M<rsub|R><rsup|n>> of the
+    two profiles on <math|<around|[|-R,R|]>> that carry added constants to
+    their sum in the output and converge to <math|M<rsub|R>> uniformly on
+    compact sets of pairs. Keep the event <math|B<rsub|R>> unchanged. Require
+    integrability of the gains. For the mean error require in addition that,
+    at each fixed <math|R,T>,
+
+    <\equation>
+      sup<rsub|0\<leqslant\>s,v\<leqslant\>T><around|\||M<rsub|R><rsup|n>*<around|(|H<rsup|n><rsub|s>,<around|(|H<rsup|n>|)><rprime|'><rsub|v>|)>|\|><space|1em><text|are
+      uniformly integrable in >n.<label|eq:rgui>
+    </equation>
+
+    Suppose for each such <math|R>,
+
+    <\equation>
+      e<rsub|R><rsup|n><around|(|h<rsub|n>|)>=o<around|(|h<rsub|n>|)>.<label|eq:rgtest>
+    </equation>
+
+    Then every limit is the stationary fixed point at a constant speed. If
+    the second moments of the increments <math|J<rsup|n><rsub|0,1><around|(|0|)>>
+    converge to <math|v> and their squares are uniformly integrable, the
+    sequence converges with speed
+
+    <\equation*>
+      \<kappa\>=<around|(|v/v<rsub|\<ast\>>|)><rsup|3/2>,<space|2em>v<rsub|\<ast\>>=\<bbb-E\><rsub|P><around|\||J<rsub|0,1><around|(|0|)>|\|><rsup|2>\<gtr\>0.
+    </equation*>
+  </theorem>
+
+  For example, one can use
+
+  <\equation*>
+    M<rsub|R><rsup|n>*<around|(|f,g|)>=\<delta\><rsub|n>*log
+    <around*|(|<frac|1|2*R>*<big|int><rsub|-R><rsup|R>exp
+    <around|(|<around|(|f<around|(|x|)>+g*<around|(|-x|)>|)>/\<delta\><rsub|n>|)>\<mathd\>x|)>*<space|1em><around|(|\<delta\><rsub|n>*\<downarrow\>*0|)>.
+  </equation*>
+
+  For the lower bound on a compact set of profiles use their common modulus
+  of continuity on an interval at a maximum. The upper bound follows from the
+  maximum itself.
+
+  <\proof>
+    Pass to a convergent subsequence, still denoted by <math|n>. We
+    prove<nbsp><eqref|eq:transfermax> under the limiting product law with a
+    bounded nonnegative continuous weight <math|A> of the two initial
+    histories vanishing outside<nbsp><eqref|eq:room>. Use a discrete version
+    of time transfer. Put <math|h=h<rsub|n>>,
+    <math|m=<around|\<lfloor\>|T/h|\<rfloor\>>> and let
+
+    <\equation*>
+      Z<rsub|i>=\<varphi\>*<around|(|M<rsub|R><rsup|n>*<around|(|H<rsup|n><rsub|i*h>,<around|(|H<rsup|n>|)><rprime|'><rsub|<around|(|m-i|)>*h>|)>|)>,<space|2em>0\<leqslant\>i\<leqslant\>m,
+    </equation*>
+
+    using an exponential in the distribution case and the identity in the
+    mean case. In the difference <math|Z<rsub|i+1>-Z<rsub|i>> the two
+    starting times are <math|i*h> and <math|<around|(|m-i-1|)>*h>. Keep it
+    only when the quantities <math|k> of the transfer argument for each path
+    up to its starting time are both less than <math|b<rsub|R>>. On the
+    support of <math|A> this implies <math|B<rsub|R>> for the two repinned
+    states at the step starts. The decision and the weight are known at those
+    times.
+
+    The two arguments of <math|\<varphi\>> in this difference are the
+    respective gains plus a common value known at these starting times. This
+    uses exactly the rule for constants in <math|M<rsub|R><rsup|n>>.
+    Condition on the two pasts there. Shift the test by this common value and
+    integrate its derivative against the two kinetic functions, as in
+    Section<nbsp><reference|sec:exchange>. By independence and grid
+    stationarity the absolute expectation of the weighted sum of kept terms
+    is at most
+
+    <\equation*>
+      <around|\<\|\|\>|A|\<\|\|\>><rsub|\<infty\>><around|\<\|\|\>|\<varphi\><rprime|'>|\<\|\|\>><rsub|\<infty\>>m*e<rsub|R><rsup|n><around|(|h|)>.
+    </equation*>
+
+    The kept indices form an interval of integers, possibly empty, by the two
+    opposite monotonicities in <math|i>. The sum thus involves at most two
+    endpoints. Off <math|D<rsub|R>> it equals the full difference
+    <math|Z<rsub|m>-Z<rsub|0>>.
+
+    The remaining cost is at most four times the expectation of
+    <math|A*U<rsub|R><rsup|n>> on <math|D<rsub|R>>, with
+    <math|U<rsub|R><rsup|n>> equal to one in the tail case and to the
+    variable in<nbsp><eqref|eq:rgui> otherwise. The latter expectation has
+    upper limit bounded by its counterpart under the limit law. Indeed
+    <math|D<rsub|R>> is closed by continuity of the spatial quantile, and
+    <math|U<rsub|R><rsup|n>> converges on convergent sequences of path pairs,
+    by compactness of the set of restricted profiles of any such sequence.
+    First work with a bounded truncation and then use uniform integrability.
+    The two endpoint observations after applying a bounded exponential pass
+    in expectation by local uniform convergence in law, independence of the
+    copies and convergence of the measurements on compact sets. For the mean
+    test use the identity in place of the bounded test and
+    use<nbsp><eqref|eq:rgui> to truncate all unbounded terms. Here the last
+    time <math|<around|\<lfloor\>|T/h<rsub|n>|\<rfloor\>>*h<rsub|n>> tends to
+    <math|T>. This proves the claimed bound with weight <math|A>.
+
+    The allowed initial region is open in the two histories. Approximate any
+    bounded nonnegative measurable weight supported there in <math|L<rsup|1>>
+    of the limiting product law by continuous ones with the same bound,
+    multiplying by continuous cutoffs increasing to the indicator of the open
+    set. In the mean test the same approximation works in expectations
+    weighted by <math|U<rsub|R>>, by first truncating this integrable
+    variable. Truncation of the weights then allows all the absolutely
+    continuous couplings in the proof of Lemma<nbsp><reference|lem:currentdual>.
+    Those used to cancel the Brownian parts satisfy the strict restriction
+    for all large <math|R>. We have therefore proved the conditional duality
+    for the limit. The only use of the local test in
+    Theorem<nbsp><reference|thm:rigidity> was to get this identity and its
+    consequences through<nbsp><eqref|eq:dualsigns>. In the tail case take
+    means in the identity since the limit
+    satisfies<nbsp><eqref|eq:exchangebox>. The same identity holds on
+    rescaling the limit. In fact to use <math|d> on
+    <math|H<rsup|<around|(|l|)>>> take <math|<sqrt|l>*<space|0.17em>d*<around|(|\<cdummy\>/l|)>>
+    on <math|H> and time <math|l<rsup|3/2>*T>. Its derivative is still square
+    integrable and its tail has the required form with a new positive
+    constant. The coupled profiles, pasts and conditional kernels are
+    transported by the invertible change of units. The proof of
+    Theorem<nbsp><reference|thm:rigidity> from conditional duality thus
+    applies. With the additional second moment assumption,
+    <math|\<kappa\><rsup|2/3>*v<rsub|\<ast\>>=v> identifies all subsequences.
+  </proof>
+
+  <paragraph|A test using ordinary expectations>If the approximants are
+  stationary under all time shifts with recentring, one may
+  replace<nbsp><eqref|eq:rgtest> by the scalar test<nbsp><eqref|eq:balance>
+  along <math|h=h<rsub|n>>, using <math|H<rsup|n>,M<rsub|R><rsup|n>> at the
+  <math|n>th step. Take fixed bounded continuous <math|A,B> of the two past
+  height histories with the present levels removed.
+  Retain<nbsp><eqref|eq:rgui> for the mean test. In particular no convergence
+  of predictions conditioned on a varying state is needed.
+
+  Indeed use the continuous product weights with support
+  in<nbsp><eqref|eq:room> in the proof of<nbsp><eqref|eq:doubletime>. They
+  give fixed continuous integrated past multipliers by that proof. Only the
+  two readings vary with <math|n>. Thus<nbsp><eqref|eq:doubletime> holds
+  along the sequence. The integration by parts limit there also holds on any
+  converging sequence of path pairs. On the compact time rectangle the
+  observations <math|Z<rsup|n>> and cutoffs <math|w<rsup|n>> converge
+  uniformly to the limiting ones. The variation measures of the nonincreasing
+  cutoffs have mass at most one and converge weakly, since the functions
+  converge uniformly to continuous limits. Consequently the averages of
+  <math|Z<rsup|n>> over intervals of length <math|h<rsub|n>> against these
+  measures converge to the integrals of <math|Z> against the limiting
+  measures. The boundary terms converge in the same way. Passing in
+  expectation is legitimate by convergence in law on the continuous path
+  spaces and the bound in the integration by parts argument,
+  using<nbsp><eqref|eq:rgui> in the mean case. For instance one may realise
+  the convergence of path pairs almost surely in the local uniform topology.
+  We obtain the limiting boundary identity for polynomial weights and
+  hence<nbsp><eqref|eq:transfermax> exactly as before. The rest of the proof
+  is unchanged.
+
+  <paragraph|One microscopic time unit>In particular take one stationary
+  height process <math|H> and its rescalings <math|H<rsup|<around|(|n|)>>>.
+  For the maximum itself, the condition
+
+  <\equation>
+    lim<rsub|L\<to\>\<infty\>> L*e<rsub|L><around|(|1|)>=0<label|eq:oneunittest>
+  </equation>
+
+  gives<nbsp><eqref|eq:rgtest> with <math|h<rsub|n>=n<rsup|-3/2>> by change
+  of units. The same holds for a fixed positive parameter in the logarithmic
+  measurement above, with that parameter divided by <math|<sqrt|n>> on the
+  rescaled profiles. The law of the unscaled process need not have exact
+  scale invariance. The assumptions on tightness and one-time profiles in
+  Theorem<nbsp><reference|thm:rgselection> are separate. In particular this
+  criterion does not assume convergence of any regularised square along the
+  approximating sequence.
+
+  <section|Application to stationary KPZ on the line><label|sec:temperature>
+
+  We verify the test on the positive viscosity equation. Convergence to the
+  fixed point is known, see Virág<nbsp><cite|V> and Wu<nbsp><cite|Wu>. An
+  earlier preprint of Quastel and Sarkar<nbsp><cite|QS> has been withdrawn
+  because of a gap in the proof of its main estimates, and nothing from it is
+  used here. The purpose here is to give a proof for equilibrium data by the
+  short-time observation in Theorem<nbsp><reference|thm:rgselection>. No
+  limit theorem for the random heat kernel is used. We check the balance over
+  one microscopic time unit and identify the coefficient from the initial
+  white slope.
+
+  Use units in which the Itô stochastic heat equation is
+
+  <\equation>
+    \<mathd\>Z=<tfrac|1|4>\<partial\><rsub|x><rsup|2>*Z\<mathd\>t+Z\<mathd\>W<rsup|<math-up|heat>>,<space|2em>Z<rsub|0><around|(|x|)>=exp
+    <around|(|F<around|(|x|)>|)>.<label|eq:temperature>
+  </equation>
+
+  Here <math|W<rsup|<math-up|heat>>> is space-time white noise independent of
+  <math|F\<sim\>\<gamma\>>. Put <math|d=\<bbb-E\>*log
+  Z<rsub|1><around|(|0|)>> and
+
+  <\equation*>
+    H<rsub|t><around|(|x|)>=log Z<rsub|t><around|(|x|)>-d*t.
+  </equation*>
+
+  Only the additive centring uses <math|d>. In these units both the viscosity
+  and the coefficient of the square in the height equation are <math|1/4>.
+  The change of units defining <math|H<rsup|<around|(|n|)>>>
+  in<nbsp><eqref|eq:heightrg> leaves the latter coefficient fixed, and
+  changes the viscosity to <math|1/<around|(|4*<sqrt|n>|)>>.
+
+  <\theorem>
+    <dueto|Stationary scaling limit><label|thm:heatrg> For the stationary
+    increment extension of this height, <math|H<rsup|<around|(|n|)>>>
+    converges in law locally uniformly on the plane to the stationary fixed
+    point at speed one. The convergence holds jointly with the slope
+    observations against all fixed smooth compact tests. The limiting height
+    increments are the point readings of the first moment of the signed
+    kinetic measure.
+  </theorem>
+
+  <subsection|Finite time inputs>
+
+  We state what we use about<nbsp><eqref|eq:temperature>. Denote its positive
+  random kernel from <math|<around|(|s,x|)>> to <math|<around|(|t,y|)>> by
+  <math|K<rsub|s,t>*<around|(|x,y|)>> and the deterministic heat kernel by
+  <math|p<rsub|t><around|(|x|)>=<around|(|\<pi\>*t|)><rsup|-1/2>*exp
+  <around|(|-x<rsup|2>/t|)>>. We use the following finite time facts.
+
+  <\enumerate>
+    <item>The pinned log profile at each time has law <math|\<gamma\>>. This
+    is the Brownian invariance of Funaki and Quastel<nbsp><cite|FQ>,
+    Theorem<nbsp>1.2. To remove the independent Lebesgue height coordinate
+    there, test by a function of the pinned profile times an integrable
+    density of the height at zero and integrate out the common additive
+    shift. The normalisation here is obtained from unit noise, diffusivity
+    <math|1/2> and standard Brownian input by evaluating at
+    <math|<around|(|2*t,2*x|)>>.
+
+    <item>The kernel is continuous for <math|s\<less\>t>, composes on
+    successive time intervals and acts on positive initial data by
+    integration. The solution with the given data is continuous up to time
+    zero. We use spatial translation, reflection, time reversal with
+    interchange of the endpoints, and invariance of
+    <math|K<rsub|s,t>*<around|(|x,y|)>/p<rsub|t-s>*<around|(|y-x|)>> in law
+    under a common shear of space by a linear function of time. This ratio
+    has bounded moments of each real order uniformly in <math|x,y> and
+    <math|0\<less\>t-s\<leqslant\>T> for each fixed <math|T>.
+
+    <item>Products of the kernels, with the initial weight <math|exp
+    <around|(|F|)>> and a given target, normalise to the finite-dimensional
+    laws of a continuous polymer path. For <math|x<rsub|1>\<less\>x<rsub|2>>,
+    <math|y<rsub|1>\<less\>y<rsub|2>>, <math|det
+    <around|[|K<rsub|s,t>*<around|(|x<rsub|i>,y<rsub|j>|)>|]><rsub|i,j=1,2>\<gtr\>0>.
+  </enumerate>
+
+  For the last two items see Alberts, Janjigian, Rassoul-Agha and
+  Seppäläinen<nbsp><cite|AJRS>, Sections<nbsp>2\U3, in particular
+  Theorems<nbsp>2.5, 2.13 and 2.16 and Lemmas<nbsp>3.1\U3.2. Only the noise
+  on the corresponding time interval enters a kernel. Its expectation is the
+  heat kernel by the mild equation.
+
+  The logarithms are integrable. In fact for each fixed <math|T> and each
+  finite <math|p\<geqslant\>2>,
+
+  <\equation*>
+    <around|\<\|\|\>|Z<rsub|t><around|(|y|)>|\<\|\|\>><rsub|p>+<around|\<\|\|\>|Z<rsub|t><around|(|y|)><rsup|-1>|\<\|\|\>><rsub|p>\<leqslant\>C<rsub|p,T>\<mathe\><rsup|C<rsub|p,T><around|\||y|\|>>,<space|2em>0\<less\>t\<leqslant\>T.
+  </equation*>
+
+  Use Jensen with <math|p<rsub|t>*<around|(|y-x|)>\<mathd\>x> on the integral
+  defining <math|Z<rsub|t><around|(|y|)>>, the ratio moments and the Brownian
+  exponential moments. For <math|0\<less\>t\<leqslant\>1> the initial heat
+  average at zero differs from one by <math|O<around|(|t<rsup|1/4>|)>> in
+  <math|L<rsup|p>> by Brownian scaling. The stochastic convolution has the
+  same bound, by the martingale moment inequality and
+
+  <\equation*>
+    <big|int><rsub|0><rsup|t><big|int>p<rsub|t-s><around|(|x|)><rsup|2><around|\<\|\|\>|Z<rsub|s><around|(|x|)>|\<\|\|\>><rsub|p><rsup|2>\<mathd\>x\<mathd\>s\<leqslant\>C<rsub|p>*<sqrt|t>.
+  </equation*>
+
+  Use <math|<around|\||log z|\|>\<leqslant\><around|\||z-1|\|><around|(|1+z<rsup|-1>|)>>
+  to obtain
+
+  <\equation>
+    <around|\<\|\|\>|log Z<rsub|t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C<rsub|p>*t<rsup|1/4>*<space|2em><around|(|0\<less\>t\<leqslant\>1|)>.<label|eq:heatsmall>
+  </equation>
+
+  The invariance of the pinned profile, independence of fresh noise and
+  linearity in the initial height factor give stationarity of the increments,
+  with repinning also under spatial translations. In particular
+  <math|\<bbb-E\>*log Z<rsub|t><around|(|0|)>> is additive and hence equals
+  <math|d*t>. These consistent laws on finite time windows give the two-sided
+  extension after setting the level at <math|<around|(|0,0|)>> to zero. Every
+  future window uses independent fresh noise given the initial height
+  history.
+
+  <subsection|The exchange estimate>
+
+  Use the logarithmic average of Section<nbsp><reference|sec:rgselection>
+  with parameter one on <math|<around|[|-L,L|]>>. Given two pasts we may use
+  the same kernel for the two readings, flipped in space and time for the
+  second. Apart from common normalisations the two exponential integrals have
+  integrand
+
+  <\equation*>
+    \<mathe\><rsup|F<around|(|x|)>+G*<around|(|-y|)>>K<rsub|0,1>*<around|(|x,y|)>
+  </equation*>
+
+  on <math|<around|\||y|\|>\<leqslant\>L> and on
+  <math|<around|\||x|\|>\<leqslant\>L> respectively, with the other
+  coordinate free. We show that<nbsp><eqref|eq:oneunittest> holds even for
+  the tail error of the gains.
+
+  Outside sets of probability <math|O<rsub|N><around|(|L<rsup|-N>|)>> for
+  each <math|N>, the median <math|m<rsub|L>> is at least <math|L<rsup|1/4>>,
+  by Brownian scaling and the occupation estimate in
+  Section<nbsp><reference|sec:exchange>. Also, about each endpoint
+  <math|a=\<pm\>L> the Brownian increments of <math|F> and
+  <math|G*<around|(|-\<cdot\>|)>> are bounded by
+  <math|L<rsup|1/16>*<around|(|1+<around|\||x-a|\|>|)>> simultaneously for
+  all <math|x>, by the Brownian maximal bound. On <math|B<rsub|L>>, in the
+  two regions where just one of <math|x,y> is in the box, an endpoint lies
+  between them. Thus
+
+  <\equation*>
+    F<around|(|x|)>+G*<around|(|-y|)>\<leqslant\>-<tfrac|1|2>L<rsup|1/4>+L<rsup|1/16>*<around|(|2+<around|\||x-y|\|>|)>.
+  </equation*>
+
+  Conditional on the inputs, the expected integral on these regions is at
+  most <math|C*exp <around|(|-c*L<rsup|1/4>|)>> for large <math|L>. Indeed
+  replace the kernel by <math|p<rsub|1>> and note that at given displacement
+  <math|z> the length of the crossing set is at most
+  <math|2<around|\||z|\|>>. The integral on the common square dominates the
+  one on <math|<around|[|-1,1|]><rsup|2>>, which has all negative moments by
+  Jensen and the finite time bounds. By Markov's inequality the difference of
+  the logarithms is at most <math|C*exp <around|(|-c<rprime|'>*L<rsup|1/4>|)>>
+  on the test event except for errors of arbitrarily high polynomial order in
+  probability. Each log reading has <math|L<rsup|2>> norm
+  <math|O<around|(|1+<sqrt|L>|)>>, by the one-time Brownian bound on the
+  interval and the second moment at zero, using the normalised spatial
+  integral. The coupling was made conditionally on the pair of pasts.
+  Averaging the conditional costs, Cauchy\USchwarz on the exceptional set
+  gives <math|e<rsub|L><around|(|1|)>=O<rsub|N><around|(|L<rsup|-N>|)>> for
+  every <math|N> as in Section<nbsp><reference|sec:exchange>.
+
+  <subsection|Tightness by localisation>
+
+  We give details for the moment input to the selection theorem. The variance
+  estimate is due to Balázs, Quastel and Seppäläinen<nbsp><cite|BQS>. We
+  include the short argument using the variance identity and slope tilt of Gu
+  and Komorowski<nbsp><cite|GK>, then use independence of disjoint regions to
+  get higher moments. For all finite <math|p\<geqslant\>2> we will prove
+
+  <\equation>
+    <around|\<\|\|\>|H<rsub|t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C<rsub|p>*t<rsup|1/3>*<space|2em><around|(|t\<geqslant\>1|)>.<label|eq:heatlarge>
+  </equation>
+
+  <paragraph|One displacement>For a time interval of length <math|t> ending
+  at the target zero take the initial time to be zero. Conditional on
+  <math|F> and the noise, denote the polymer probability by <math|\<Pi\>>.
+  Its starting location <math|S> has law
+
+  <\equation*>
+    \<Pi\>*<around|(|S\<in\>\<mathd\>x|)>=<frac|\<mathe\><rsup|F<around|(|x|)>>K<rsub|0,t>*<around|(|x,0|)>|Z<rsub|t><around|(|0|)>>\<mathd\>x.
+  </equation*>
+
+  For the input <math|F<around|(|x|)>+\<lambda\>*x> write
+  <math|H<rsub|t><rsup|\<lambda\>><around|(|0|)>>,
+  <math|\<Pi\><rsup|\<lambda\>>> with the same centring <math|d*t>.
+  Completing the square in <math|exp <around|(|\<lambda\>*x|)>*p<rsub|t><around|(|x|)>>
+  and using the shear give the joint law of the tilted height and starting
+  distribution. It is the untilted law for target <math|y=\<lambda\>*t/2>
+  with <math|\<lambda\><rsup|2>*t/4> added to the height. In particular
+
+  <\equation>
+    <math-up|Law><around|(|H<rsub|t><rsup|\<lambda\>><around|(|0|)>|)>=<math-up|Law><around|(|H<rsub|t><around|(|y|)>+\<lambda\><rsup|2>*t/4|)>,<space|2em><math-up|Law><around|(|\<Pi\><rsup|\<lambda\>><around|(|S\<in\>y+\<cdot\>|)>|)>=<math-up|Law><around|(|\<Pi\><around|(|S\<in\>\<cdot\>|)>|)>.<label|eq:heattilt>
+  </equation>
+
+  The second assertion also uses translation of the pinned input about
+  <math|y>. For <math|a\<gtr\>0>, set <math|\<lambda\>=a/t>. Then
+
+  <\equation*>
+    \<Pi\>*<around|(|S\<gtr\>a|)>\<leqslant\>exp
+    <around|(|-a<rsup|2>/t+H<rsub|t><rsup|\<lambda\>><around|(|0|)>-H<rsub|t><around|(|0|)>|)>
+  </equation*>
+
+  and there is the analogous bound on the other side. Using the Brownian tail
+  for <math|H<rsub|t><around|(|y|)>-H<rsub|t><around|(|0|)>>
+  in<nbsp><eqref|eq:heattilt> gives universal constants <math|C,c\<gtr\>0>
+  with
+
+  <\equation>
+    \<bbb-E\>*\<Pi\>*<around|(|<around|\||S|\|>\<gtr\>a|)>\<leqslant\>C\<mathe\><rsup|-c*a<rsup|2>/t>+C\<mathe\><rsup|-c*a<rsup|3>/t<rsup|2>>+C*\<bbb-P\>*<around*|(|<around|\||H<rsub|t><around|(|0|)>|\|>\<gtr\>c*a<rsup|2>/t|)>.<label|eq:heatjump>
+  </equation>
+
+  For instance allow each of the centred heights at zero and the spatial
+  Brownian increment an error <math|a<rsup|2>/<around|(|8*t|)>>, using a
+  union bound in their respective laws. The Gaussian probability is bounded
+  by <math|C*exp <around|(|-c*a<rsup|3>/t<rsup|2>|)>> since the spatial
+  distance is <math|a/2>.
+
+  <paragraph|The variance to start the iteration>Put
+  <math|V<around|(|t|)>=\<bbb-E\>*H<rsub|t><around|(|0|)><rsup|2>>. We have
+
+  <\equation*>
+    V<around|(|t|)>=2*\<bbb-E\>*\<Pi\><around|(|<around|\||S|\|>|)>,
+  </equation*>
+
+  where <math|\<Pi\><around|(|g|)>> denotes integration. Indeed let
+  <math|w<rsub|L><around|(|x|)>=min <around|(|L,max <around|(|0,x|)>|)>>.
+  Gaussian integration by parts against <math|F<around|(|L|)>> differentiates
+  the height in the initial direction <math|2*w<rsub|L>>, giving twice the
+  polymer average of <math|w<rsub|L>> at the starting point. This follows by
+  bounded difference quotients of the log integral. Subtract the identities
+  for targets <math|L> and zero. By translation and the two Brownian
+  marginals we get
+
+  <\equation*>
+    <eq-table|<tformat|<table|<row|<cell|\<bbb-E\><around|\||J<rsub|0,t><around|(|L|)>-J<rsub|0,t><around|(|0|)>|\|><rsup|2>>|<cell|=4*L-4*\<bbb-E\>*\<Pi\>*<around|(|w<rsub|L>*<around|(|S+L|)>-w<rsub|L><around|(|S|)>|)>>>|<row|<cell|>|<cell|=4*\<bbb-E\>*\<Pi\><around|(|min
+    <around|(|L,<around|\||S|\|>|)>|)>.>>>>>
+  </equation*>
+
+  At fixed <math|t> the left side tends to <math|2*V<around|(|t|)>> by
+  spatial mixing. Indeed <math|J<rsub|0,t><around|(|x|)>> is a translate of a
+  square integrable function of the initial white slopes and the noise on the
+  time interval. Approximate it by a function of these variables on a bounded
+  spatial interval and use independence at large separations. This proves the
+  formula by monotone convergence.
+
+  For <math|t\<geqslant\>1> integrate<nbsp><eqref|eq:heatjump> above
+  <math|A*t<rsup|2/3>>, <math|A\<geqslant\>1>, and bound the height tail
+  there by <math|C*V<around|(|t|)>*t<rsup|2>/a<rsup|4>>. The two exponential
+  terms have integrals on the positive line bounded by <math|C*t<rsup|2/3>>.
+  Together with the trivial estimate below the cutoff this gives
+
+  <\equation*>
+    V<around|(|t|)>\<leqslant\><around|(|2*A+C|)>*t<rsup|2/3>+C*A<rsup|-3>*V<around|(|t|)>.
+  </equation*>
+
+  Choose <math|A> large to start<nbsp><eqref|eq:heatlarge> with <math|p=2>.
+
+  <paragraph|From a displacement to a path>Suppose for some
+  <math|N\<geqslant\>2> we have
+
+  <\equation>
+    sup<rsub|t\<geqslant\>1> \<bbb-P\>*<around*|(|<around|\||H<rsub|t><around|(|0|)>|\|>\<gtr\>u*t<rsup|1/3>|)>\<leqslant\>C<rsub|N>*u<rsup|-N>,<space|2em>u\<geqslant\>1.<label|eq:inductail>
+  </equation>
+
+  For <math|t\<geqslant\>1>, <math|D\<geqslant\>t<rsup|2/3>> and the polymer
+  path <math|B> ending at zero at time <math|t> we claim
+
+  <\equation>
+    \<bbb-E\>*\<Pi\>*<around*|(|sup<rsub|0\<leqslant\>s\<leqslant\>t><around|\||B<rsub|s>|\|>\<gtr\>D|)>\<leqslant\>C<rsub|N>*<around|(|D/t<rsup|2/3>|)><rsup|-2*N>.<label|eq:heatwhole>
+  </equation>
+
+  For one backward step from <math|v> to <math|v-r>, conditional on
+  <math|B<rsub|v>=y> and the later path, the predecessor has density
+  proportional to
+
+  <\equation*>
+    Z<rsub|v-r><around|(|x|)>*K<rsub|v-r,v>*<around|(|x,y|)>.
+  </equation*>
+
+  This follows by kernel composition. For each fixed <math|y> the expected
+  tail of the displacement is bounded by<nbsp><eqref|eq:heatjump> with
+  <math|r> in place of <math|t>, by stationarity and fresh noise. We have to
+  allow <math|y> to be chosen by the path itself. The predecessor law is
+  stochastically increasing in <math|y>, since the density ratio for two
+  ordered targets is increasing in <math|x> by the positive determinant. For
+  <math|<around|\||y|\|>\<leqslant\>D> take a mesh of spacing at most
+  <math|a/2> on <math|<around|[|-D,D|]>>. Bound the event <math|x\<gtr\>y+a>
+  by using the next mesh target and threshold <math|a/2> for its
+  displacement. Use the preceding target for the lower tail. Thus the
+  supremum of the conditional probabilities costs at most
+  <math|C*<around|(|1+D/a|)>> copies of the fixed-target bound in
+  expectation.
+
+  At level <math|j\<geqslant\>0> use steps of length
+  <math|r<rsub|j>=t*2<rsup|-j>> starting backwards at the right endpoints of
+  dyadic subintervals. Take <math|a<rsub|j>=c<rsub|0>*D*2<rsup|-j/10>> with
+  <math|<big|sum><rsub|j\<geqslant\>0>a<rsub|j>=D>. Test the displacement on
+  the whole interval first, and thereafter from each old grid point to the
+  new midpoint to its left. Until the first failure all tested positions lie
+  in <math|<around|[|-D,D|]>>, by summing along ancestors. If there is no
+  failure the path stays there by continuity. The union bound at level
+  <math|j> thus uses at most <math|C*2<rsup|11*j/10>> copies of the
+  fixed-target bound with <math|a<rsub|j>/2> and <math|r<rsub|j>>.
+
+  Write <math|U=D/t<rsup|2/3>>. For <math|r<rsub|j>\<geqslant\>1>
+  use<nbsp><eqref|eq:inductail> and <math|a<rsub|j><rsup|2>/r<rsub|j><rsup|4/3>=c<rsub|0><rsup|2>*U<rsup|2>*2<rsup|<around|(|4/3-1/5|)>*j>>.
+  For <math|r<rsub|j>\<less\>1> use<nbsp><eqref|eq:heatsmall> and
+  <math|a<rsub|j><rsup|2>/r<rsub|j>\<geqslant\>c<rsub|0><rsup|2>*U<rsup|2>*2<rsup|4*j/5>>.
+  The latter inequality holds for all <math|j>, as does
+  <math|a<rsub|j><rsup|3>/r<rsub|j><rsup|2>=c<rsub|0><rsup|3>*U<rsup|3>*2<rsup|17*j/10>>.
+  Thus each copy of the bound costs at most
+  <math|C<rsub|N>*U<rsup|-2*N>*2<rsup|-4*N*j/5>>, including the two
+  exponential terms. The series converges already at <math|N=2>,
+  proving<nbsp><eqref|eq:heatwhole>.
+
+  <paragraph|Independence of two restricted integrals>Let <math|E<rsub|D>>
+  denote confinement of the path to <math|<around|[|-D,D|]>>. The restricted
+  partition function
+
+  <\equation*>
+    Z<rsub|t><around|(|0|)>*\<Pi\><around|(|E<rsub|D>|)>
+  </equation*>
+
+  uses only the initial profile and the noise in this spatial interval. We
+  justify this assertion for white noise, where evaluation of the noise on a
+  path would be inappropriate.
+
+  Condition on <math|F>. For a smooth compact deterministic function <math|g>
+  of space and time on the strip let <math|\<cal-E\><around|(|g|)>=exp
+  <around|(|W<rsup|<math-up|heat>><around|(|g|)>-<around|\<\|\|\>|g|\<\|\|\>><rsub|2><rsup|2>/2|)>>.
+  For every path event <math|E>,
+
+  <\equation>
+    \<bbb-E\>*<around*|[|\<cal-E\><around|(|g|)>*Z<rsub|t><around|(|0|)>*\<Pi\><around|(|E|)>\<mid\>F|]>=\<bbb-E\><rsub|B>*<around*|[|\<b-1\><rsub|E>*<space|0.17em>exp
+    <around*|(|F<around|(|B<rsub|0>|)>+<big|int><rsub|0><rsup|t>g*<around|(|s,B<rsub|s>|)>\<mathd\>s|)>|]>.<label|eq:killed>
+  </equation>
+
+  On the right <math|B> is ordinary Brownian motion run backwards from zero
+  with variance parameter <math|1/2>. For a cylinder event use the product of
+  kernels on its successive time intervals. Each kernel paired with the
+  exponential of its noise becomes the deterministic heat kernel with
+  potential <math|g>. Indeed translation of the noise by <math|g> adds the
+  potential to the mild equation. Taking expectation gives the heat equation
+  with this potential, whose iterated integral series is the expansion of the
+  Brownian exponential. Equivalently pair each ordered noise integral of the
+  kernel with <math|\<cal-E\><around|(|g|)>>, which replaces each noise
+  factor by <math|g>. This computation is justified by square integrability
+  and the bounded potential. Independence on successive time intervals
+  proves<nbsp><eqref|eq:killed> for cylinders. The two finite measures on
+  continuous paths then agree.
+
+  For <math|E<rsub|D>> the right side uses only the restriction of <math|g>
+  to the spatial interval. Independence of the two parts of the noise and
+  density of their Gaussian exponentials therefore give the claimed
+  measurability. More explicitly use sums of smooth tests supported strictly
+  inside and strictly outside the interval. The pairing with the exterior
+  factor is unchanged on deleting that factor. Products of the exponentials
+  are total in <math|L<rsup|2>>, and the restricted variable is dominated by
+  <math|Z<rsub|t><around|(|0|)>>. Dependence on the initial path is only
+  through the restriction of <math|F>, by the same identity and a countable
+  total list.
+
+  For target <math|y> use the translated interval and divide by <math|exp
+  <around|(|F<around|(|y|)>|)>>. The restricted integral now uses only the
+  initial white slopes on that interval and the noise there. Such integrals
+  for disjoint intervals are independent.
+
+  <paragraph|Doubling the tail exponent>For <math|u\<geqslant\>4> use
+  <math|D=t<rsup|2/3>*u<rsup|3/2>> and targets <math|0,3*D>. Except for
+  probability <math|C*exp <around|(|-c*<sqrt|u>|)>> the two height increments
+  differ by at most <math|u*t<rsup|1/3>/2>, by the two Brownian spatial
+  bounds. Replace each increment by the centred log of its restricted
+  integral just defined, using the same centring <math|d*t> and allowing
+  value <math|-\<infty\>>. The cost in either increment is at most <math|log
+  2> unless the polymer probability of leaving the interval exceeds
+  <math|1/2>, an event of probability at most <math|C<rsub|N>*u<rsup|-3*N>>
+  by<nbsp><eqref|eq:heatwhole>. If the first absolute increment exceeds
+  <math|u*t<rsup|1/3>> outside these exceptions, both restricted absolute
+  increments exceed <math|u*t<rsup|1/3>/4>. Each of the latter events has
+  probability at most <math|C<rsub|N><rprime|'>*u<rsup|-N>>
+  by<nbsp><eqref|eq:inductail> and the same restriction estimate, increasing
+  the constant for bounded <math|u>. By independence the product costs at
+  most <math|C<rsub|N><rprime|''>*u<rsup|-2*N>>. Adding the exceptional
+  probabilities proves<nbsp><eqref|eq:inductail> with <math|2*N>. Iteration
+  and integration of the tails prove<nbsp><eqref|eq:heatlarge>.
+
+  <subsection|Fixing the speed before the limit>
+
+  <\render-proof|Proof of Theorem<nbsp><reference|thm:heatrg>>
+    By<nbsp><eqref|eq:heatsmall> and<nbsp><eqref|eq:heatlarge>, for
+    <math|n\<geqslant\>1> and all <math|t\<gtr\>0>,
+
+    <\equation*>
+      <around|\<\|\|\>|H<rsup|<around|(|n|)>><rsub|t><around|(|0|)>|\<\|\|\>><rsub|p>\<leqslant\>C<rsub|p>*<around|(|t<rsup|1/3>+n<rsup|-1/8>*t<rsup|1/4>|)>.
+    </equation*>
+
+    Together with the Brownian spatial bound and stationarity of increments
+    this gives tightness on compact rectangles, by dyadic grids with
+    <math|p\<gtr\>8>. Every limit satisfies<nbsp><eqref|eq:globalbound> by
+    truncation, with the required stationarity and marginal. The exchange
+    estimate above, at step <math|n<rsup|-3/2>> with logarithmic parameter
+    <math|n<rsup|-1/2>> in rescaled units, gives<nbsp><eqref|eq:rgtest>
+    by<nbsp><eqref|eq:oneunittest>. Thus each subsequential limit is a fixed
+    point at some speed. We determine that speed without a limit formula for
+    any height distribution.
+
+    Set <math|t=n<rsup|3/2>> and denote by <math|\<Pi\><rsub|n>> the
+    conditional law of <math|S/n> for target zero, using <math|x> for its
+    integration variable. By<nbsp><eqref|eq:heatwhole> and the iteration,
+
+    <\equation>
+      sup<rsub|n\<geqslant\>1> \<bbb-E\>*\<Pi\><rsub|n>*<around|(|<around|\||x|\|>\<gtr\>L|)>\<leqslant\>C<rsub|N>*L<rsup|-N>*<space|2em><around|(|L\<geqslant\>1|)><label|eq:heattail>
+    </equation>
+
+    for every <math|N>. Put <math|Y=H<rsup|<around|(|n|)>><rsub|1><around|(|0|)>>,
+    <math|F<rsub|n>=H<rsup|<around|(|n|)>><rsub|0>> and
+    <math|Z<rsub|n,L>=F<rsub|n><around|(|L|)>-F<rsub|n>*<around|(|-L|)>>. A
+    shift by a bounded pinned function <math|w> in the input of these
+    rescaled variables changes <math|Y> by
+
+    <\equation*>
+      n<rsup|-1/2>*log \<Pi\><rsub|n><around|(|exp
+      <around|(|<sqrt|n>*<space|0.17em>w|)>|)>.
+    </equation*>
+
+    For <math|w<rsub|L><around|(|x|)>=max <around|(|-L,min
+    <around|(|L,x|)>|)>>, differentiate twice along <math|w<rsub|L>> and use
+    the Gaussian likelihood for <math|F<rsub|n>>. This gives
+
+    <\equation>
+      <tfrac|1|4>\<bbb-E\>*<around|[|Y*<around|(|Z<rsub|n,L><rsup|2>-4*L|)>|]>=<sqrt|n>*<space|0.17em>\<bbb-E\><space|0.17em><math-up|Var><rsub|\<Pi\><rsub|n>><around|(|w<rsub|L>|)>.<label|eq:clockheat>
+    </equation>
+
+    The derivatives at fixed <math|n,L> are bounded since <math|w<rsub|L>> is
+    bounded.
+
+    For fixed <math|n> the right side tends to
+    <math|<sqrt|n>*<space|0.17em>\<bbb-E\><space|0.17em><math-up|Var><rsub|\<Pi\><rsub|n>><around|(|x|)>=1/2>.
+    To check the last equality tilt <math|\<Pi\><rsub|n>> by <math|exp
+    <around|(|<sqrt|n>*<space|0.17em>q*x|)>> and normalise. The tilted random
+    probability measure has the law of <math|\<Pi\><rsub|n>> translated by
+    <math|q/2>, by<nbsp><eqref|eq:heattilt> with
+    <math|\<lambda\>=q/<sqrt|n>>. Its mean has derivative in <math|q> equal
+    to <math|<sqrt|n>> times its variance. All exponential integrals exist
+    simultaneously almost surely by finiteness of the heat integrals at
+    integer tilts and interpolation. Integrate the derivative from zero to
+    one and take expectation by nonnegativity. The mean changes by <math|1/2>
+    in expectation and the expected variance is constant, proving the
+    equality.
+
+    To see uniform convergence in <math|n> use one derivative instead of two.
+    For <math|L\<leqslant\>M\<leqslant\>2*L>,
+
+    <\equation*>
+      <eq-table|<tformat|<table|<row|<cell|>|<cell|\<bbb-E\>*<around|[|Y*<around|{|Z<rsub|n,M><rsup|2>-4*M-Z<rsub|n,L><rsup|2>+4*L|}>|]>>>|<row|<cell|>|<cell|<space|12mm>=2*\<bbb-E\>*<around|[|<around|(|Z<rsub|n,M>+Z<rsub|n,L>|)>*<space|0.17em>\<Pi\><rsub|n>*<around|(|w<rsub|M>-w<rsub|L>|)>|]>.>>>>>
+    </equation*>
+
+    Indeed integrate by parts in the direction <math|w<rsub|M>-w<rsub|L>>.
+    The derivative of the sum of the two Gaussian readings accounts for the
+    subtracted constant. Cauchy\USchwarz,
+    <math|<around|\||w<rsub|M>-w<rsub|L>|\|>\<leqslant\>2*L*\<b-1\><rsub|<around|{|<around|\||x|\|>\<gtr\>L|}>>>
+    and<nbsp><eqref|eq:heattail> bound this by
+    <math|C<rsub|N>*L<rsup|3/2-N/2>>. Summing on doubled radii gives a
+    uniform tail tending to zero.
+
+    At each fixed <math|L> the left side of<nbsp><eqref|eq:clockheat> passes
+    to any subsequential limit by the moment bounds. Taking <math|L> to
+    infinity now gives speed one by<nbsp><eqref|eq:fixspeed>. This proves
+    convergence of the heights. Slope observations are continuous in the
+    height by integration against the negative test derivative. The kinetic
+    conclusion concerns the limit process and follows from
+    Theorem<nbsp><reference|thm:rigidity>.
+  </render-proof>
+
   <section|Scope of the result><label|sec:scope>
 
   The scalar regularisation<nbsp><eqref|eq:square> and the second kinetic
@@ -5277,14 +8799,51 @@
   physical noise with the required bracket fixes the solution. If one
   prescribes directly the martingales of the linear predictions,
   Theorem<nbsp><reference|thm:lagnoise> proves pathwise uniqueness without
-  any bracket hypothesis. To identify the law of the noise itself we still
-  need selection, for example by<nbsp><eqref|eq:closable> or the test on
-  lists in<nbsp><cite|K>, Theorem<nbsp>12.7.
+  any bracket hypothesis. The law of the noise itself still needs selection.
 
-  This argument starts from the conventional fixed point and the martingale
-  and kinetic results in the companion papers. It concerns a neighbourhood
-  specified by<nbsp><eqref|eq:bound>. Classification outside it, including
-  possible parameters of norm one, is left open. The deformed laws arise from
+  Theorem<nbsp><reference|thm:exchange> selects the stationary kinetic law by
+  a short-time balance on two independent copies. The maximum is taken on a
+  bounded interval. Under exact scaling one radius suffices. The two past
+  observations can see the whole line and the entire history. In general a
+  fixed bound on the number of past times leaves other laws, as shown in
+  Section<nbsp><reference|sec:pairweight>. The balance passes to all time
+  lags by moving time from one copy to the other. The resulting identity
+  holds even when the two input profiles are coupled to have a prescribed sum
+  after reflection. It forces the signs on competing positions needed to
+  identify the transition. Proposition<nbsp><reference|prop:sewmom> justifies
+  using the mean version in the class of Section<nbsp><reference|sec:order>.
+  Whether the two signs at a single position suffice there without a further
+  test remains open.
+
+  Theorem<nbsp><reference|thm:subweight> uses a stronger family of past
+  weights to avoid assuming path continuity.
+  Theorem<nbsp><reference|thm:energyinverse> gives at most one solution for a
+  prescribed <math|W> under its two reconstruction conditions, using the
+  actual current equation and white marginals. Existence holds for the
+  selected law of <math|W> and separately for each law of <math|W> in
+  Theorem<nbsp><reference|thm:main>. The current contains the incoming state
+  in arbitrarily short initial intervals. For the selected law
+  Corollary<nbsp><reference|cor:finitealone> identifies the additional
+  randomness on each strip as an independent landscape.
+
+  Theorem<nbsp><reference|thm:rigidity> starts from continuous heights with
+  stationary increments, Brownian profiles and the all-time
+  bound<nbsp><eqref|eq:globalbound>. The mean balance then gives the equation
+  up to a constant speed, which is measured by<nbsp><eqref|eq:fixspeed>.
+  Control at large times is essential even for the height level.
+  Theorem<nbsp><reference|thm:rgselection> requires tightness and the stated
+  assumptions on every limiting law. Section<nbsp><reference|sec:temperature>
+  verifies them and the exchange estimate for stationary KPZ at positive
+  viscosity. It uses finite time properties of the stochastic heat kernel and
+  Brownian invariance. The convergence concerns heights and tested slopes.
+  The kinetic measure is constructed on the limit. For uniqueness in law the
+  common analytic input is the inviscid comparison of<nbsp><cite|C>,
+  Theorem<nbsp>9.1. It is independent of the classification of alternative
+  laws.
+
+  The classification concerns the neighbourhood specified
+  by<nbsp><eqref|eq:bound>. Classification outside it, including possible
+  parameters of norm one, is left open. The deformed laws arise from
   equations for conditional predictions. Their construction does not identify
   a new directed landscape with independent time strips.
 
@@ -5292,10 +8851,20 @@
 
   <section*|References>
 
-  <\bib-list|PP>
+  <\bib-list|AJRS>
     <bibitem*|A><label|bib-A><em|Reading a Brownian profile from the spatial
     bracket>. Companion research draft, 17 December 2026,
     <with|font-family|tt|kpz-bracket.tex>.
+
+    <bibitem*|AJRS><label|bib-AJRS>T.<nbsp>Alberts, C.<nbsp>Janjigian,
+    F.<nbsp>Rassoul-Agha and T.<nbsp>Seppäläinen. <hlink|<em|The Green's
+    function of the parabolic Anderson model and the continuum directed
+    polymer>|https://arxiv.org/abs/2208.11255>. arXiv 2208.11255.
+
+    <bibitem*|BQS><label|bib-BQS>M.<nbsp>Balázs, J.<nbsp>Quastel and
+    T.<nbsp>Seppäläinen. <hlink|<em|Scaling exponent for the Hopf\UCole
+    solution of KPZ/stochastic Burgers>|https://arxiv.org/abs/0909.4816>.
+    arXiv 0909.4816.
 
     <bibitem*|BS><label|bib-BS>C.<nbsp>Badea and L.<nbsp>Suciu.
     <hlink|<em|Harnack and Shmul'yan pre-order relations for Hilbert space
@@ -5304,6 +8873,18 @@
     <bibitem*|C><label|bib-C><em|The quadratic current of the stationary KPZ
     fixed point>. Companion research draft, 17 December 2026,
     <with|font-family|tt|kpz-current.tex>.
+
+    <bibitem*|DOV><label|bib-DOV>D.<nbsp>Dauvergne, J.<nbsp>Ortmann and
+    B.<nbsp>Virág. <hlink|<em|The directed
+    landscape>|https://arxiv.org/abs/1812.00309>. arXiv 1812.00309.
+
+    <bibitem*|FQ><label|bib-FQ>T.<nbsp>Funaki and J.<nbsp>Quastel.
+    <hlink|<em|KPZ equation, its renormalization and invariant
+    measures>|https://arxiv.org/abs/1407.7310>. arXiv 1407.7310.
+
+    <bibitem*|GK><label|bib-GK>Y.<nbsp>Gu and T.<nbsp>Komorowski.
+    <hlink|<em|Another look at the Balázs\UQuastel\USeppäläinen
+    theorem>|https://arxiv.org/abs/2203.03733>. arXiv 2203.03733.
 
     <bibitem*|J><label|bib-J><em|Brownian martingales and local comparison
     for the KPZ fixed point>. Companion research draft, 17 December 2026,
@@ -5326,9 +8907,21 @@
     of quasilinear SPDEs>|https://www.i2m.univ-amu.fr/perso/etienne.pardoux/_media/epsp.pdf>.
     Probab. Theory Related Fields 98 (1994), 209\U227.
 
+    <bibitem*|QS><label|bib-QS>J.<nbsp>Quastel and S.<nbsp>Sarkar.
+    <hlink|<em|Convergence of exclusion processes and KPZ equation to the KPZ
+    fixed point>|https://arxiv.org/abs/2008.06584>. arXiv 2008.06584.
+    Withdrawn by the authors, May 2025.
+
     <bibitem*|S><label|bib-S><em|Nonuniqueness of Markov solutions for the
     inviscid KPZ current>. Companion research draft, 17 December 2026,
     <with|font-family|tt|kpz-markov.tex>.
+
+    <bibitem*|V><label|bib-V>B.<nbsp>Virág. <hlink|<em|The heat and the
+    landscape I>|https://arxiv.org/abs/2008.07241>. arXiv 2008.07241.
+
+    <bibitem*|Wu><label|bib-Wu>X.<nbsp>Wu. <hlink|<em|The KPZ equation and
+    the directed landscape>|https://arxiv.org/abs/2301.00547>. arXiv
+    2301.00547.
   </bib-list>
 </body>
 
@@ -5353,292 +8946,448 @@
 
 <\references>
   <\collection>
-    <associate|auto-1|<tuple|1|2>>
-    <associate|auto-10|<tuple|2|8>>
-    <associate|auto-100|<tuple|2|53>>
-    <associate|auto-101|<tuple|3|53>>
-    <associate|auto-102|<tuple|23|54>>
-    <associate|auto-103|<tuple|4|54>>
-    <associate|auto-104|<tuple|5|55>>
-    <associate|auto-105|<tuple|6|55>>
-    <associate|auto-106|<tuple|7|55>>
-    <associate|auto-107|<tuple|24|56>>
-    <associate|auto-108|<tuple|24|57>>
-    <associate|auto-11|<tuple|3.1|8>>
-    <associate|auto-12|<tuple|4|9>>
-    <associate|auto-13|<tuple|4.1|9>>
-    <associate|auto-14|<tuple|4.2|10>>
-    <associate|auto-15|<tuple|4.3|11>>
-    <associate|auto-16|<tuple|5|11>>
-    <associate|auto-17|<tuple|5.1|12>>
-    <associate|auto-18|<tuple|1|12>>
-    <associate|auto-19|<tuple|2|13>>
+    <associate|auto-1|<tuple|1|3>>
+    <associate|auto-10|<tuple|2.1|7>>
+    <associate|auto-100|<tuple|3|53>>
+    <associate|auto-101|<tuple|22|53>>
+    <associate|auto-102|<tuple|22.1|54>>
+    <associate|auto-103|<tuple|1|55>>
+    <associate|auto-104|<tuple|2|55>>
+    <associate|auto-105|<tuple|3|56>>
+    <associate|auto-106|<tuple|23|56>>
+    <associate|auto-107|<tuple|4|57>>
+    <associate|auto-108|<tuple|5|57>>
+    <associate|auto-109|<tuple|6|57>>
+    <associate|auto-11|<tuple|2.2|8>>
+    <associate|auto-110|<tuple|7|58>>
+    <associate|auto-111|<tuple|24|58>>
+    <associate|auto-112|<tuple|24.1|58>>
+    <associate|auto-113|<tuple|1|59>>
+    <associate|auto-114|<tuple|2|60>>
+    <associate|auto-115|<tuple|3|60>>
+    <associate|auto-116|<tuple|24.2|60>>
+    <associate|auto-117|<tuple|24.3|61>>
+    <associate|auto-118|<tuple|1|62>>
+    <associate|auto-119|<tuple|2|62>>
+    <associate|auto-12|<tuple|3|9>>
+    <associate|auto-120|<tuple|24.4|63>>
+    <associate|auto-121|<tuple|1|63>>
+    <associate|auto-122|<tuple|2|64>>
+    <associate|auto-123|<tuple|3|64>>
+    <associate|auto-124|<tuple|24.5|64>>
+    <associate|auto-125|<tuple|1|65>>
+    <associate|auto-126|<tuple|2|65>>
+    <associate|auto-127|<tuple|3|66>>
+    <associate|auto-128|<tuple|4|66>>
+    <associate|auto-129|<tuple|24.6|67>>
+    <associate|auto-13|<tuple|1|10>>
+    <associate|auto-130|<tuple|1|67>>
+    <associate|auto-131|<tuple|2|68>>
+    <associate|auto-132|<tuple|24.7|68>>
+    <associate|auto-133|<tuple|1|69>>
+    <associate|auto-134|<tuple|24.8|69>>
+    <associate|auto-135|<tuple|24.9|70>>
+    <associate|auto-136|<tuple|1|71>>
+    <associate|auto-137|<tuple|2|72>>
+    <associate|auto-138|<tuple|3|72>>
+    <associate|auto-139|<tuple|4|72>>
+    <associate|auto-14|<tuple|2|10>>
+    <associate|auto-140|<tuple|5|73>>
+    <associate|auto-141|<tuple|6|74>>
+    <associate|auto-142|<tuple|7|74>>
+    <associate|auto-143|<tuple|24.10|74>>
+    <associate|auto-144|<tuple|1|76>>
+    <associate|auto-145|<tuple|2|77>>
+    <associate|auto-146|<tuple|3|77>>
+    <associate|auto-147|<tuple|25|78>>
+    <associate|auto-148|<tuple|4|79>>
+    <associate|auto-149|<tuple|5|79>>
+    <associate|auto-15|<tuple|3.1|10>>
+    <associate|auto-150|<tuple|25.1|79>>
+    <associate|auto-151|<tuple|1|80>>
+    <associate|auto-152|<tuple|2|80>>
+    <associate|auto-153|<tuple|3|81>>
+    <associate|auto-154|<tuple|4|81>>
+    <associate|auto-155|<tuple|25.2|81>>
+    <associate|auto-156|<tuple|1|82>>
+    <associate|auto-157|<tuple|2|82>>
+    <associate|auto-158|<tuple|3|82>>
+    <associate|auto-159|<tuple|25.3|83>>
+    <associate|auto-16|<tuple|4|11>>
+    <associate|auto-160|<tuple|1|83>>
+    <associate|auto-161|<tuple|2|84>>
+    <associate|auto-162|<tuple|3|85>>
+    <associate|auto-163|<tuple|4|85>>
+    <associate|auto-164|<tuple|5|85>>
+    <associate|auto-165|<tuple|26|85>>
+    <associate|auto-166|<tuple|6|87>>
+    <associate|auto-167|<tuple|7|87>>
+    <associate|auto-168|<tuple|27|88>>
+    <associate|auto-169|<tuple|27.1|88>>
+    <associate|auto-17|<tuple|4.1|11>>
+    <associate|auto-170|<tuple|27.2|89>>
+    <associate|auto-171|<tuple|27.3|90>>
+    <associate|auto-172|<tuple|1|90>>
+    <associate|auto-173|<tuple|2|90>>
+    <associate|auto-174|<tuple|3|91>>
+    <associate|auto-175|<tuple|4|91>>
+    <associate|auto-176|<tuple|5|92>>
+    <associate|auto-177|<tuple|27.4|92>>
+    <associate|auto-178|<tuple|28|93>>
+    <associate|auto-179|<tuple|28|95>>
+    <associate|auto-18|<tuple|4.2|12>>
+    <associate|auto-19|<tuple|4.3|13>>
     <associate|auto-2|<tuple|1.1|3>>
-    <associate|auto-20|<tuple|5.2|13>>
-    <associate|auto-21|<tuple|6|13>>
+    <associate|auto-20|<tuple|5|13>>
+    <associate|auto-21|<tuple|5.1|14>>
     <associate|auto-22|<tuple|1|14>>
-    <associate|auto-23|<tuple|2|14>>
-    <associate|auto-24|<tuple|3|15>>
-    <associate|auto-25|<tuple|4|15>>
-    <associate|auto-26|<tuple|6.1|15>>
-    <associate|auto-27|<tuple|1|17>>
-    <associate|auto-28|<tuple|7|17>>
-    <associate|auto-29|<tuple|7.1|17>>
-    <associate|auto-3|<tuple|1.2|4>>
-    <associate|auto-30|<tuple|7.2|18>>
-    <associate|auto-31|<tuple|1|18>>
-    <associate|auto-32|<tuple|2|19>>
-    <associate|auto-33|<tuple|3|19>>
-    <associate|auto-34|<tuple|4|20>>
-    <associate|auto-35|<tuple|8|20>>
-    <associate|auto-36|<tuple|5|20>>
-    <associate|auto-37|<tuple|6|21>>
-    <associate|auto-38|<tuple|9|21>>
-    <associate|auto-39|<tuple|9.1|21>>
-    <associate|auto-4|<tuple|1|4>>
-    <associate|auto-40|<tuple|9.2|22>>
-    <associate|auto-41|<tuple|10|23>>
-    <associate|auto-42|<tuple|10.1|23>>
-    <associate|auto-43|<tuple|10.2|23>>
-    <associate|auto-44|<tuple|10.3|24>>
-    <associate|auto-45|<tuple|11|25>>
-    <associate|auto-46|<tuple|11.1|25>>
-    <associate|auto-47|<tuple|11.2|26>>
-    <associate|auto-48|<tuple|12|26>>
-    <associate|auto-49|<tuple|1|27>>
+    <associate|auto-23|<tuple|2|15>>
+    <associate|auto-24|<tuple|5.2|15>>
+    <associate|auto-25|<tuple|6|15>>
+    <associate|auto-26|<tuple|1|16>>
+    <associate|auto-27|<tuple|2|16>>
+    <associate|auto-28|<tuple|3|17>>
+    <associate|auto-29|<tuple|4|17>>
+    <associate|auto-3|<tuple|1.2|5>>
+    <associate|auto-30|<tuple|6.1|17>>
+    <associate|auto-31|<tuple|1|19>>
+    <associate|auto-32|<tuple|7|19>>
+    <associate|auto-33|<tuple|7.1|19>>
+    <associate|auto-34|<tuple|7.2|20>>
+    <associate|auto-35|<tuple|1|20>>
+    <associate|auto-36|<tuple|2|21>>
+    <associate|auto-37|<tuple|3|21>>
+    <associate|auto-38|<tuple|4|22>>
+    <associate|auto-39|<tuple|8|22>>
+    <associate|auto-4|<tuple|1|5>>
+    <associate|auto-40|<tuple|5|22>>
+    <associate|auto-41|<tuple|6|23>>
+    <associate|auto-42|<tuple|9|23>>
+    <associate|auto-43|<tuple|9.1|23>>
+    <associate|auto-44|<tuple|9.2|24>>
+    <associate|auto-45|<tuple|10|25>>
+    <associate|auto-46|<tuple|10.1|25>>
+    <associate|auto-47|<tuple|10.2|25>>
+    <associate|auto-48|<tuple|10.3|26>>
+    <associate|auto-49|<tuple|11|27>>
     <associate|auto-5|<tuple|2|5>>
-    <associate|auto-50|<tuple|2|27>>
-    <associate|auto-51|<tuple|3|28>>
-    <associate|auto-52|<tuple|4|28>>
-    <associate|auto-53|<tuple|13|29>>
-    <associate|auto-54|<tuple|13.1|29>>
-    <associate|auto-55|<tuple|14|30>>
-    <associate|auto-56|<tuple|14.1|31>>
-    <associate|auto-57|<tuple|15|32>>
-    <associate|auto-58|<tuple|15.1|33>>
-    <associate|auto-59|<tuple|15.2|33>>
-    <associate|auto-6|<tuple|2.1|5>>
-    <associate|auto-60|<tuple|1|34>>
-    <associate|auto-61|<tuple|16|35>>
-    <associate|auto-62|<tuple|16.1|35>>
-    <associate|auto-63|<tuple|16.2|35>>
+    <associate|auto-50|<tuple|11.1|27>>
+    <associate|auto-51|<tuple|11.2|28>>
+    <associate|auto-52|<tuple|12|28>>
+    <associate|auto-53|<tuple|1|29>>
+    <associate|auto-54|<tuple|2|29>>
+    <associate|auto-55|<tuple|3|30>>
+    <associate|auto-56|<tuple|4|30>>
+    <associate|auto-57|<tuple|13|31>>
+    <associate|auto-58|<tuple|13.1|31>>
+    <associate|auto-59|<tuple|14|32>>
+    <associate|auto-6|<tuple|3|5>>
+    <associate|auto-60|<tuple|14.1|33>>
+    <associate|auto-61|<tuple|15|34>>
+    <associate|auto-62|<tuple|15.1|35>>
+    <associate|auto-63|<tuple|15.2|35>>
     <associate|auto-64|<tuple|1|36>>
-    <associate|auto-65|<tuple|2|36>>
-    <associate|auto-66|<tuple|16.3|36>>
-    <associate|auto-67|<tuple|17|37>>
-    <associate|auto-68|<tuple|17.1|37>>
-    <associate|auto-69|<tuple|17.2|38>>
-    <associate|auto-7|<tuple|2.2|6>>
-    <associate|auto-70|<tuple|1|38>>
-    <associate|auto-71|<tuple|2|39>>
-    <associate|auto-72|<tuple|3|39>>
-    <associate|auto-73|<tuple|18|40>>
-    <associate|auto-74|<tuple|18.1|40>>
-    <associate|auto-75|<tuple|1|40>>
-    <associate|auto-76|<tuple|2|41>>
-    <associate|auto-77|<tuple|18.2|41>>
-    <associate|auto-78|<tuple|1|41>>
-    <associate|auto-79|<tuple|2|42>>
-    <associate|auto-8|<tuple|3|7>>
-    <associate|auto-80|<tuple|19|43>>
-    <associate|auto-81|<tuple|19.1|43>>
-    <associate|auto-82|<tuple|19.2|44>>
-    <associate|auto-83|<tuple|1|44>>
-    <associate|auto-84|<tuple|2|45>>
-    <associate|auto-85|<tuple|3|45>>
-    <associate|auto-86|<tuple|20|45>>
-    <associate|auto-87|<tuple|20.1|46>>
-    <associate|auto-88|<tuple|20.2|47>>
-    <associate|auto-89|<tuple|1|47>>
-    <associate|auto-9|<tuple|1|8>>
-    <associate|auto-90|<tuple|2|47>>
-    <associate|auto-91|<tuple|3|48>>
-    <associate|auto-92|<tuple|20.3|48>>
-    <associate|auto-93|<tuple|21|49>>
-    <associate|auto-94|<tuple|1|50>>
-    <associate|auto-95|<tuple|2|50>>
-    <associate|auto-96|<tuple|3|51>>
-    <associate|auto-97|<tuple|22|51>>
-    <associate|auto-98|<tuple|22.1|52>>
-    <associate|auto-99|<tuple|1|52>>
-    <associate|bib-A|<tuple|A|57>>
-    <associate|bib-BS|<tuple|BS|57>>
-    <associate|bib-C|<tuple|C|57>>
-    <associate|bib-J|<tuple|J|57>>
-    <associate|bib-K|<tuple|K|57>>
-    <associate|bib-L|<tuple|L|57>>
-    <associate|bib-N|<tuple|N|57>>
-    <associate|bib-PP|<tuple|PP|57>>
-    <associate|bib-S|<tuple|S|57>>
-    <associate|cor:distance|<tuple|10.1|24>>
-    <associate|cor:local|<tuple|7.1|18>>
-    <associate|cor:transfer|<tuple|4.3|11>>
-    <associate|eq:A|<tuple|2.1|6>>
-    <associate|eq:Gamma|<tuple|3.3|8>>
-    <associate|eq:J|<tuple|9.2|21>>
-    <associate|eq:Th|<tuple|13.2|29>>
-    <associate|eq:U|<tuple|12.1|27>>
-    <associate|eq:Wnoise|<tuple|21.3|49>>
-    <associate|eq:YZ|<tuple|16.4|37>>
-    <associate|eq:allprefix|<tuple|18.2|40>>
-    <associate|eq:avgsize|<tuple|12.3|27>>
-    <associate|eq:backstat|<tuple|5.4|12>>
-    <associate|eq:bias|<tuple|7.1|17>>
-    <associate|eq:bin|<tuple|18.6|42>>
-    <associate|eq:bit|<tuple|17.1|38>>
-    <associate|eq:bitbounds|<tuple|17.2|38>>
-    <associate|eq:block|<tuple|5.3|12>>
-    <associate|eq:bound|<tuple|1.5|4>>
-    <associate|eq:burg|<tuple|1.2|3>>
-    <associate|eq:bv|<tuple|22.2|52>>
-    <associate|eq:canchange|<tuple|18.4|41>>
-    <associate|eq:chainQ|<tuple|7.4|18>>
-    <associate|eq:character|<tuple|23.4|54>>
-    <associate|eq:closable|<tuple|19.1|43>>
-    <associate|eq:cocyclem|<tuple|21.4|50>>
-    <associate|eq:commonM|<tuple|19.5|43>>
-    <associate|eq:commonZ|<tuple|19.7|44>>
-    <associate|eq:compareG|<tuple|18.5|41>>
-    <associate|eq:comparison|<tuple|1.7|4>>
-    <associate|eq:convex|<tuple|23.5|55>>
-    <associate|eq:cos|<tuple|11.1|26>>
-    <associate|eq:crossread|<tuple|22.5|53>>
-    <associate|eq:curve|<tuple|18.1|40>>
-    <associate|eq:defect|<tuple|5.1|11>>
-    <associate|eq:deficit|<tuple|14.1|30>>
-    <associate|eq:distance|<tuple|6.2|14>>
-    <associate|eq:divide|<tuple|12.4|28>>
-    <associate|eq:double|<tuple|17.4|38>>
-    <associate|eq:duhamel|<tuple|4.1|9>>
-    <associate|eq:endlocal|<tuple|16.1|35>>
-    <associate|eq:endpoint|<tuple|14.2|30>>
-    <associate|eq:energy|<tuple|4.2|10>>
-    <associate|eq:equiv|<tuple|9.3|21>>
-    <associate|eq:excess|<tuple|6.10|16>>
-    <associate|eq:factor|<tuple|9.4|22>>
-    <associate|eq:fail|<tuple|19.4|43>>
-    <associate|eq:family|<tuple|10.6|24>>
-    <associate|eq:fb|<tuple|3.1|7>>
-    <associate|eq:forecasttransport|<tuple|23.1|54>>
-    <associate|eq:freeze|<tuple|15.5|34>>
-    <associate|eq:green|<tuple|5.6|13>>
-    <associate|eq:high|<tuple|17.3|38>>
-    <associate|eq:iniA|<tuple|19.2|43>>
-    <associate|eq:isom|<tuple|3.2|8>>
-    <associate|eq:ito|<tuple|3.4|9>>
-    <associate|eq:kin|<tuple|1.4|3>>
-    <associate|eq:lagfields|<tuple|23.2|54>>
-    <associate|eq:lapbound|<tuple|6.1|13>>
-    <associate|eq:large|<tuple|10.1|23>>
-    <associate|eq:length|<tuple|10.2|23>>
-    <associate|eq:liminf|<tuple|6.3|14>>
-    <associate|eq:lin|<tuple|19.3|43>>
-    <associate|eq:linearMod|<tuple|20.3|47>>
-    <associate|eq:linspan|<tuple|19.6|44>>
-    <associate|eq:loc|<tuple|7.2|18>>
-    <associate|eq:localL|<tuple|15.2|32>>
-    <associate|eq:localrow|<tuple|15.1|32>>
-    <associate|eq:lowerframe|<tuple|15.8|34>>
-    <associate|eq:marked|<tuple|17.5|39>>
-    <associate|eq:observed|<tuple|20.4|48>>
-    <associate|eq:oneerror|<tuple|23.3|54>>
-    <associate|eq:operator|<tuple|10.5|24>>
-    <associate|eq:orderm|<tuple|20.2|46>>
-    <associate|eq:pairing|<tuple|6.6|15>>
-    <associate|eq:physical|<tuple|7.3|18>>
-    <associate|eq:point|<tuple|6.5|15>>
-    <associate|eq:probe|<tuple|16.3|36>>
-    <associate|eq:push|<tuple|9.1|21>>
-    <associate|eq:quant|<tuple|14.3|31>>
-    <associate|eq:ratio|<tuple|6.8|16>>
-    <associate|eq:recoverlocal|<tuple|22.4|52>>
-    <associate|eq:resC|<tuple|5.7|13>>
-    <associate|eq:rescale|<tuple|10.3|23>>
-    <associate|eq:rotation|<tuple|13.4|29>>
-    <associate|eq:scalar|<tuple|16.2|35>>
-    <associate|eq:schwarz|<tuple|14.5|31>>
-    <associate|eq:second|<tuple|1.3|3>>
-    <associate|eq:sharp|<tuple|1.6|4>>
-    <associate|eq:signcouple|<tuple|15.4|33>>
-    <associate|eq:singleheight|<tuple|20.1|45>>
-    <associate|eq:smallobs|<tuple|22.3|52>>
-    <associate|eq:spectrum|<tuple|12.2|27>>
-    <associate|eq:square|<tuple|1.1|3>>
-    <associate|eq:stat|<tuple|5.2|12>>
-    <associate|eq:statecomm|<tuple|15.3|32>>
-    <associate|eq:statenergy|<tuple|5.5|12>>
-    <associate|eq:strict|<tuple|6.4|14>>
-    <associate|eq:sumMeans|<tuple|21.5|50>>
-    <associate|eq:terminal|<tuple|16.5|37>>
-    <associate|eq:testnoise|<tuple|21.1|49>>
-    <associate|eq:time|<tuple|8.1|20>>
-    <associate|eq:tiny|<tuple|22.1|52>>
-    <associate|eq:tinyrows|<tuple|15.7|34>>
-    <associate|eq:two|<tuple|14.4|31>>
-    <associate|eq:twostates|<tuple|15.6|34>>
-    <associate|eq:uitest|<tuple|21.2|49>>
-    <associate|eq:unitpar|<tuple|18.3|41>>
-    <associate|eq:vanish|<tuple|13.5|30>>
-    <associate|eq:vector|<tuple|10.4|23>>
-    <associate|eq:weakT|<tuple|13.3|29>>
-    <associate|eq:weakdefect|<tuple|6.9|16>>
-    <associate|eq:window|<tuple|6.7|16>>
-    <associate|eq:zero|<tuple|13.1|29>>
-    <associate|lem:curve|<tuple|18.1|40>>
-    <associate|lem:dense|<tuple|5.2|13>>
-    <associate|lem:equiv|<tuple|9.1|21>>
-    <associate|lem:ito|<tuple|3.2|9>>
-    <associate|lem:localrow|<tuple|15.1|32>>
-    <associate|lem:lower|<tuple|17.1|38>>
-    <associate|lem:resC|<tuple|5.3|13>>
-    <associate|lem:rotation|<tuple|13.2|29>>
-    <associate|lem:signcouple|<tuple|15.2|33>>
-    <associate|lem:state|<tuple|2.1|7>>
-    <associate|prop:linear|<tuple|11.1|25>>
-    <associate|prop:mix|<tuple|9.2|22>>
-    <associate|prop:scalar|<tuple|16.1|35>>
-    <associate|prop:semi|<tuple|4.1|9>>
-    <associate|prop:solve|<tuple|3.1|8>>
-    <associate|prop:stat|<tuple|5.1|12>>
-    <associate|sec:class|<tuple|6|13>>
-    <associate|sec:continuity|<tuple|8|20>>
-    <associate|sec:cross|<tuple|13|29>>
-    <associate|sec:crossproof|<tuple|14|30>>
-    <associate|sec:intro|<tuple|1|2>>
-    <associate|sec:inverse|<tuple|12|26>>
-    <associate|sec:lagnoise|<tuple|23|54>>
-    <associate|sec:law|<tuple|4|9>>
-    <associate|sec:linunique|<tuple|19|43>>
-    <associate|sec:locality|<tuple|7|17>>
-    <associate|sec:lower|<tuple|17|37>>
-    <associate|sec:mix|<tuple|9|21>>
-    <associate|sec:order|<tuple|20|45>>
-    <associate|sec:prediction|<tuple|3|7>>
-    <associate|sec:reference|<tuple|2|5>>
-    <associate|sec:res|<tuple|5|11>>
-    <associate|sec:rough|<tuple|22|51>>
-    <associate|sec:scalar|<tuple|16|35>>
-    <associate|sec:scale|<tuple|10|23>>
-    <associate|sec:scope|<tuple|24|56>>
-    <associate|sec:short|<tuple|15|32>>
-    <associate|sec:singleNoise|<tuple|21|49>>
-    <associate|sec:tests|<tuple|11|25>>
-    <associate|sec:upper|<tuple|18|40>>
-    <associate|sec:window|<tuple|6.1|15>>
-    <associate|thm:add|<tuple|4.2|10>>
-    <associate|thm:all|<tuple|6.1|14>>
-    <associate|thm:class|<tuple|1.2|4>>
-    <associate|thm:endpoint|<tuple|14.1|30>>
-    <associate|thm:intrinsic|<tuple|13.1|29>>
-    <associate|thm:lagnoise|<tuple|23.1|54>>
-    <associate|thm:linunique|<tuple|19.1|43>>
-    <associate|thm:main|<tuple|1.1|3>>
-    <associate|thm:noise|<tuple|7.2|18>>
-    <associate|thm:orderm|<tuple|20.1|46>>
-    <associate|thm:recover|<tuple|12.1|26>>
-    <associate|thm:rough|<tuple|22.1|52>>
-    <associate|thm:singleNoise|<tuple|21.1|49>>
-    <associate|thm:window|<tuple|6.2|16>>
+    <associate|auto-65|<tuple|16|37>>
+    <associate|auto-66|<tuple|16.1|37>>
+    <associate|auto-67|<tuple|16.2|37>>
+    <associate|auto-68|<tuple|1|38>>
+    <associate|auto-69|<tuple|2|38>>
+    <associate|auto-7|<tuple|1.3|6>>
+    <associate|auto-70|<tuple|16.3|38>>
+    <associate|auto-71|<tuple|17|39>>
+    <associate|auto-72|<tuple|17.1|39>>
+    <associate|auto-73|<tuple|17.2|40>>
+    <associate|auto-74|<tuple|1|40>>
+    <associate|auto-75|<tuple|2|41>>
+    <associate|auto-76|<tuple|3|41>>
+    <associate|auto-77|<tuple|18|42>>
+    <associate|auto-78|<tuple|18.1|42>>
+    <associate|auto-79|<tuple|1|42>>
+    <associate|auto-8|<tuple|1|6>>
+    <associate|auto-80|<tuple|2|43>>
+    <associate|auto-81|<tuple|18.2|43>>
+    <associate|auto-82|<tuple|1|43>>
+    <associate|auto-83|<tuple|2|44>>
+    <associate|auto-84|<tuple|19|45>>
+    <associate|auto-85|<tuple|19.1|46>>
+    <associate|auto-86|<tuple|19.2|46>>
+    <associate|auto-87|<tuple|1|47>>
+    <associate|auto-88|<tuple|2|47>>
+    <associate|auto-89|<tuple|3|47>>
+    <associate|auto-9|<tuple|2|7>>
+    <associate|auto-90|<tuple|20|47>>
+    <associate|auto-91|<tuple|20.1|48>>
+    <associate|auto-92|<tuple|20.2|49>>
+    <associate|auto-93|<tuple|1|49>>
+    <associate|auto-94|<tuple|2|49>>
+    <associate|auto-95|<tuple|3|50>>
+    <associate|auto-96|<tuple|20.3|50>>
+    <associate|auto-97|<tuple|21|51>>
+    <associate|auto-98|<tuple|1|52>>
+    <associate|auto-99|<tuple|2|52>>
+    <associate|bib-A|<tuple|A|95>>
+    <associate|bib-AJRS|<tuple|AJRS|95>>
+    <associate|bib-BQS|<tuple|BQS|95>>
+    <associate|bib-BS|<tuple|BS|95>>
+    <associate|bib-C|<tuple|C|95>>
+    <associate|bib-DOV|<tuple|DOV|95>>
+    <associate|bib-FQ|<tuple|FQ|95>>
+    <associate|bib-GK|<tuple|GK|95>>
+    <associate|bib-J|<tuple|J|95>>
+    <associate|bib-K|<tuple|K|95>>
+    <associate|bib-L|<tuple|L|95>>
+    <associate|bib-N|<tuple|N|95>>
+    <associate|bib-PP|<tuple|PP|95>>
+    <associate|bib-QS|<tuple|QS|95>>
+    <associate|bib-S|<tuple|S|95>>
+    <associate|bib-V|<tuple|V|95>>
+    <associate|bib-Wu|<tuple|Wu|95>>
+    <associate|cor:distance|<tuple|10.1|26>>
+    <associate|cor:finiteN|<tuple|24.3|67>>
+    <associate|cor:finitealone|<tuple|24.8|78>>
+    <associate|cor:local|<tuple|7.1|20>>
+    <associate|cor:onlynoise|<tuple|24.4|68>>
+    <associate|cor:transfer|<tuple|4.3|13>>
+    <associate|eq:A|<tuple|2.1|8>>
+    <associate|eq:Gamma|<tuple|3.3|10>>
+    <associate|eq:J|<tuple|9.2|23>>
+    <associate|eq:Th|<tuple|13.2|31>>
+    <associate|eq:U|<tuple|12.1|29>>
+    <associate|eq:Wnoise|<tuple|21.3|52>>
+    <associate|eq:YZ|<tuple|16.4|39>>
+    <associate|eq:allprefix|<tuple|18.2|42>>
+    <associate|eq:avgsize|<tuple|12.3|29>>
+    <associate|eq:backstat|<tuple|5.4|14>>
+    <associate|eq:balance|<tuple|24.1|59>>
+    <associate|eq:bias|<tuple|7.1|19>>
+    <associate|eq:bin|<tuple|18.6|44>>
+    <associate|eq:bit|<tuple|17.1|40>>
+    <associate|eq:bitbounds|<tuple|17.2|40>>
+    <associate|eq:block|<tuple|5.3|14>>
+    <associate|eq:bound|<tuple|1.5|6>>
+    <associate|eq:bridgechange|<tuple|25.10|82>>
+    <associate|eq:burg|<tuple|1.2|4>>
+    <associate|eq:bv|<tuple|22.2|54>>
+    <associate|eq:canchange|<tuple|18.4|43>>
+    <associate|eq:chainQ|<tuple|7.4|20>>
+    <associate|eq:character|<tuple|23.4|57>>
+    <associate|eq:clockcoef|<tuple|25.7|81>>
+    <associate|eq:clockconvex|<tuple|25.5|80>>
+    <associate|eq:clockheat|<tuple|27.10|92>>
+    <associate|eq:closable|<tuple|19.1|45>>
+    <associate|eq:cocyclem|<tuple|21.4|52>>
+    <associate|eq:commonM|<tuple|19.5|46>>
+    <associate|eq:commonZ|<tuple|19.7|46>>
+    <associate|eq:companion|<tuple|24.11|63>>
+    <associate|eq:compareG|<tuple|18.5|44>>
+    <associate|eq:comparison|<tuple|1.7|7>>
+    <associate|eq:convex|<tuple|23.5|57>>
+    <associate|eq:cos|<tuple|11.1|28>>
+    <associate|eq:crossread|<tuple|22.5|55>>
+    <associate|eq:currentdual|<tuple|24.12|63>>
+    <associate|eq:curve|<tuple|18.1|42>>
+    <associate|eq:defect|<tuple|5.1|13>>
+    <associate|eq:deficit|<tuple|14.1|32>>
+    <associate|eq:distance|<tuple|6.2|16>>
+    <associate|eq:divide|<tuple|12.4|30>>
+    <associate|eq:double|<tuple|17.4|40>>
+    <associate|eq:doubletime|<tuple|24.10|62>>
+    <associate|eq:dualmajorant|<tuple|24.13|64>>
+    <associate|eq:dualpeaks|<tuple|24.14|65>>
+    <associate|eq:dualshift|<tuple|24.15|65>>
+    <associate|eq:dualsigns|<tuple|24.16|66>>
+    <associate|eq:duhamel|<tuple|4.1|11>>
+    <associate|eq:endlocal|<tuple|16.1|37>>
+    <associate|eq:endpoint|<tuple|14.2|32>>
+    <associate|eq:energy|<tuple|4.2|12>>
+    <associate|eq:equiv|<tuple|9.3|23>>
+    <associate|eq:excess|<tuple|6.10|18>>
+    <associate|eq:exchange|<tuple|24.6|60>>
+    <associate|eq:exchangebox|<tuple|24.2|59>>
+    <associate|eq:exchangeholder|<tuple|24.19|69>>
+    <associate|eq:exchangemean|<tuple|24.5|59>>
+    <associate|eq:exchangescale|<tuple|24.7|60>>
+    <associate|eq:exchangetail|<tuple|24.4|59>>
+    <associate|eq:exchangeweak|<tuple|24.3|59>>
+    <associate|eq:factor|<tuple|9.4|24>>
+    <associate|eq:fail|<tuple|19.4|45>>
+    <associate|eq:family|<tuple|10.6|26>>
+    <associate|eq:farresponse|<tuple|25.6|80>>
+    <associate|eq:fb|<tuple|3.1|9>>
+    <associate|eq:finiteN|<tuple|24.17|67>>
+    <associate|eq:fixedmoment|<tuple|24.20|70>>
+    <associate|eq:fixspeed|<tuple|25.3|78>>
+    <associate|eq:forecasttransport|<tuple|23.1|56>>
+    <associate|eq:freeze|<tuple|15.5|36>>
+    <associate|eq:globalbound|<tuple|25.1|78>>
+    <associate|eq:green|<tuple|5.6|15>>
+    <associate|eq:heatjump|<tuple|27.5|90>>
+    <associate|eq:heatlarge|<tuple|27.3|90>>
+    <associate|eq:heatsmall|<tuple|27.2|89>>
+    <associate|eq:heattail|<tuple|27.9|92>>
+    <associate|eq:heattilt|<tuple|27.4|90>>
+    <associate|eq:heatwhole|<tuple|27.7|91>>
+    <associate|eq:heightrg|<tuple|25.2|78>>
+    <associate|eq:high|<tuple|17.3|40>>
+    <associate|eq:inductail|<tuple|27.6|91>>
+    <associate|eq:iniA|<tuple|19.2|45>>
+    <associate|eq:isom|<tuple|3.2|10>>
+    <associate|eq:ito|<tuple|3.4|11>>
+    <associate|eq:killed|<tuple|27.8|91>>
+    <associate|eq:kin|<tuple|1.4|4>>
+    <associate|eq:lagfields|<tuple|23.2|56>>
+    <associate|eq:lapbound|<tuple|6.1|15>>
+    <associate|eq:large|<tuple|10.1|25>>
+    <associate|eq:length|<tuple|10.2|25>>
+    <associate|eq:liminf|<tuple|6.3|16>>
+    <associate|eq:lin|<tuple|19.3|45>>
+    <associate|eq:linearMod|<tuple|20.3|49>>
+    <associate|eq:linspan|<tuple|19.6|46>>
+    <associate|eq:loc|<tuple|7.2|20>>
+    <associate|eq:localL|<tuple|15.2|34>>
+    <associate|eq:localrow|<tuple|15.1|34>>
+    <associate|eq:localunit|<tuple|25.4|79>>
+    <associate|eq:localzero|<tuple|25.11|82>>
+    <associate|eq:lowerframe|<tuple|15.8|36>>
+    <associate|eq:marked|<tuple|17.5|41>>
+    <associate|eq:matched|<tuple|24.25|71>>
+    <associate|eq:naturalscale|<tuple|24.24|71>>
+    <associate|eq:observed|<tuple|20.4|51>>
+    <associate|eq:observeddrift|<tuple|25.15|84>>
+    <associate|eq:oneerror|<tuple|23.3|57>>
+    <associate|eq:oneunittest|<tuple|26.3|87>>
+    <associate|eq:onlynoise|<tuple|24.18|68>>
+    <associate|eq:operator|<tuple|10.5|26>>
+    <associate|eq:orderm|<tuple|20.2|48>>
+    <associate|eq:pairing|<tuple|6.6|17>>
+    <associate|eq:physical|<tuple|7.3|20>>
+    <associate|eq:point|<tuple|6.5|17>>
+    <associate|eq:probe|<tuple|16.3|38>>
+    <associate|eq:push|<tuple|9.1|23>>
+    <associate|eq:quant|<tuple|14.3|33>>
+    <associate|eq:ratio|<tuple|6.8|18>>
+    <associate|eq:readinitial|<tuple|24.29|75>>
+    <associate|eq:recoverlocal|<tuple|22.4|54>>
+    <associate|eq:resC|<tuple|5.7|15>>
+    <associate|eq:rescale|<tuple|10.3|25>>
+    <associate|eq:responseuniform|<tuple|25.8|81>>
+    <associate|eq:reversestep|<tuple|25.12|83>>
+    <associate|eq:rgtest|<tuple|26.2|86>>
+    <associate|eq:rgui|<tuple|26.1|86>>
+    <associate|eq:room|<tuple|24.8|61>>
+    <associate|eq:rotation|<tuple|13.4|31>>
+    <associate|eq:scalar|<tuple|16.2|37>>
+    <associate|eq:schwarz|<tuple|14.5|33>>
+    <associate|eq:second|<tuple|1.3|4>>
+    <associate|eq:sharedstate|<tuple|24.31|78>>
+    <associate|eq:sharp|<tuple|1.6|6>>
+    <associate|eq:signcouple|<tuple|15.4|35>>
+    <associate|eq:singleheight|<tuple|20.1|48>>
+    <associate|eq:smallobs|<tuple|22.3|54>>
+    <associate|eq:spectrum|<tuple|12.2|29>>
+    <associate|eq:square|<tuple|1.1|4>>
+    <associate|eq:stat|<tuple|5.2|14>>
+    <associate|eq:statecomm|<tuple|15.3|34>>
+    <associate|eq:statenergy|<tuple|5.5|14>>
+    <associate|eq:strict|<tuple|6.4|16>>
+    <associate|eq:subcost|<tuple|24.22|70>>
+    <associate|eq:sublimit|<tuple|24.23|71>>
+    <associate|eq:subrescale|<tuple|24.26|72>>
+    <associate|eq:subtel|<tuple|24.27|73>>
+    <associate|eq:subweight|<tuple|24.21|70>>
+    <associate|eq:sumMeans|<tuple|21.5|52>>
+    <associate|eq:temperature|<tuple|27.1|88>>
+    <associate|eq:terminal|<tuple|16.5|39>>
+    <associate|eq:testnoise|<tuple|21.1|51>>
+    <associate|eq:time|<tuple|8.1|22>>
+    <associate|eq:timeenergy|<tuple|24.28|75>>
+    <associate|eq:timeenergyid|<tuple|24.30|75>>
+    <associate|eq:tiny|<tuple|22.1|54>>
+    <associate|eq:tinyrows|<tuple|15.7|36>>
+    <associate|eq:transfermax|<tuple|24.9|61>>
+    <associate|eq:two|<tuple|14.4|33>>
+    <associate|eq:twocoef|<tuple|25.9|81>>
+    <associate|eq:twodrift|<tuple|25.14|84>>
+    <associate|eq:twostates|<tuple|15.6|36>>
+    <associate|eq:uitest|<tuple|21.2|51>>
+    <associate|eq:unitpar|<tuple|18.3|43>>
+    <associate|eq:vanish|<tuple|13.5|32>>
+    <associate|eq:vector|<tuple|10.4|25>>
+    <associate|eq:weakT|<tuple|13.3|31>>
+    <associate|eq:weakdefect|<tuple|6.9|18>>
+    <associate|eq:window|<tuple|6.7|18>>
+    <associate|eq:zero|<tuple|13.1|31>>
+    <associate|eq:zeroquad|<tuple|25.13|83>>
+    <associate|lem:currentdual|<tuple|24.2|63>>
+    <associate|lem:curve|<tuple|18.1|42>>
+    <associate|lem:dense|<tuple|5.2|15>>
+    <associate|lem:equiv|<tuple|9.1|23>>
+    <associate|lem:ito|<tuple|3.2|11>>
+    <associate|lem:localrow|<tuple|15.1|34>>
+    <associate|lem:lower|<tuple|17.1|40>>
+    <associate|lem:resC|<tuple|5.3|15>>
+    <associate|lem:rotation|<tuple|13.2|31>>
+    <associate|lem:signcouple|<tuple|15.2|35>>
+    <associate|lem:state|<tuple|2.1|9>>
+    <associate|lem:twocoef|<tuple|25.2|81>>
+    <associate|prop:linear|<tuple|11.1|27>>
+    <associate|prop:mix|<tuple|9.2|24>>
+    <associate|prop:scalar|<tuple|16.1|37>>
+    <associate|prop:semi|<tuple|4.1|11>>
+    <associate|prop:sewmom|<tuple|24.5|69>>
+    <associate|prop:solve|<tuple|3.1|10>>
+    <associate|prop:stat|<tuple|5.1|14>>
+    <associate|sec:class|<tuple|6|15>>
+    <associate|sec:continuity|<tuple|8|22>>
+    <associate|sec:cross|<tuple|13|31>>
+    <associate|sec:crossproof|<tuple|14|32>>
+    <associate|sec:exchange|<tuple|24|58>>
+    <associate|sec:intro|<tuple|1|3>>
+    <associate|sec:inverse|<tuple|12|28>>
+    <associate|sec:lagnoise|<tuple|23|56>>
+    <associate|sec:law|<tuple|4|11>>
+    <associate|sec:linunique|<tuple|19|45>>
+    <associate|sec:locality|<tuple|7|19>>
+    <associate|sec:lower|<tuple|17|39>>
+    <associate|sec:mix|<tuple|9|23>>
+    <associate|sec:oneduration|<tuple|25|78>>
+    <associate|sec:order|<tuple|20|47>>
+    <associate|sec:pairweight|<tuple|24.9|70>>
+    <associate|sec:prediction|<tuple|3|9>>
+    <associate|sec:reference|<tuple|2|7>>
+    <associate|sec:res|<tuple|5|13>>
+    <associate|sec:rgselection|<tuple|26|85>>
+    <associate|sec:rough|<tuple|22|53>>
+    <associate|sec:scalar|<tuple|16|37>>
+    <associate|sec:scale|<tuple|10|25>>
+    <associate|sec:scope|<tuple|28|93>>
+    <associate|sec:short|<tuple|15|34>>
+    <associate|sec:singleNoise|<tuple|21|51>>
+    <associate|sec:temperature|<tuple|27|88>>
+    <associate|sec:tests|<tuple|11|27>>
+    <associate|sec:timezero|<tuple|24.10|74>>
+    <associate|sec:upper|<tuple|18|42>>
+    <associate|sec:window|<tuple|6.1|17>>
+    <associate|thm:add|<tuple|4.2|12>>
+    <associate|thm:all|<tuple|6.1|16>>
+    <associate|thm:class|<tuple|1.2|6>>
+    <associate|thm:endpoint|<tuple|14.1|32>>
+    <associate|thm:energyinverse|<tuple|24.7|75>>
+    <associate|thm:exchange|<tuple|24.1|59>>
+    <associate|thm:heatrg|<tuple|27.1|88>>
+    <associate|thm:intrinsic|<tuple|13.1|31>>
+    <associate|thm:lagnoise|<tuple|23.1|56>>
+    <associate|thm:linunique|<tuple|19.1|45>>
+    <associate|thm:main|<tuple|1.1|4>>
+    <associate|thm:noise|<tuple|7.2|20>>
+    <associate|thm:orderm|<tuple|20.1|48>>
+    <associate|thm:recover|<tuple|12.1|28>>
+    <associate|thm:rgselection|<tuple|26.1|86>>
+    <associate|thm:rigidity|<tuple|25.1|78>>
+    <associate|thm:rough|<tuple|22.1|54>>
+    <associate|thm:singleNoise|<tuple|21.1|51>>
+    <associate|thm:subweight|<tuple|24.6|71>>
+    <associate|thm:window|<tuple|6.2|18>>
   </collection>
 </references>
 
@@ -5659,7 +9408,7 @@
 
       K
 
-      K
+      C
 
       K
 
@@ -5823,7 +9572,57 @@
 
       K
 
+      DOV
+
+      C
+
+      C
+
+      C
+
       K
+
+      K
+
+      C
+
+      C
+
+      K
+
+      C
+
+      K
+
+      K
+
+      C
+
+      C
+
+      C
+
+      C
+
+      C
+
+      K
+
+      V
+
+      Wu
+
+      QS
+
+      FQ
+
+      AJRS
+
+      BQS
+
+      GK
+
+      C
     </associate>
     <\associate|toc>
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|1<space|2spc>The
@@ -5834,432 +9633,716 @@
       principal result <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-2>>
 
-      <with|par-left|<quote|1tab>|1.2<space|2spc>A classification by
-      prediction errors <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|1.2<space|2spc>Closing the kinetic equation
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-3>>
 
-      <with|par-left|<quote|2tab>|Strategy
+      <with|par-left|<quote|2tab>|Uniqueness in law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-4>>
 
+      <with|par-left|<quote|2tab>|Pathwise uniqueness for a prescribed
+      current <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-5>>
+
+      <with|par-left|<quote|2tab>|Derivation of the equation by rescaling
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-6>>
+
+      <with|par-left|<quote|1tab>|1.3<space|2spc>A classification by
+      prediction errors <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-7>>
+
+      <with|par-left|<quote|2tab>|Strategy
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-8>>
+
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|2<space|2spc>The
       two martingale spaces> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-5><vspace|0.2fn>
+      <no-break><pageref|auto-9><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|2.1<space|2spc>Inputs from the reference
       law <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-6>>
+      <no-break><pageref|auto-10>>
 
       <with|par-left|<quote|1tab>|2.2<space|2spc>Integrals with coefficients
       depending on the state <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-7>>
+      <no-break><pageref|auto-11>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|3<space|2spc>An
       equation for predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-8><vspace|0.2fn>
+      <no-break><pageref|auto-12><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Prescribing the backward integrand
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-9>>
+      <no-break><pageref|auto-13>>
 
       <with|par-left|<quote|2tab>|The isometry
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-10>>
+      <no-break><pageref|auto-14>>
 
       <with|par-left|<quote|1tab>|3.1<space|2spc>The sign in the change of
       variables formula <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-11>>
+      <no-break><pageref|auto-15>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|4<space|2spc>The
       Markov law and the current> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-12><vspace|0.2fn>
+      <no-break><pageref|auto-16><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|4.1<space|2spc>Semigroup and adjoint
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-13>>
+      <no-break><pageref|auto-17>>
 
       <with|par-left|<quote|1tab>|4.2<space|2spc>Second moments of additive
       observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-14>>
+      <no-break><pageref|auto-18>>
 
       <with|par-left|<quote|1tab>|4.3<space|2spc>Transfer of the kinetic
       equation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-15>>
+      <no-break><pageref|auto-19>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|5<space|2spc>Resolvents
       and dense ranges> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-16><vspace|0.2fn>
+      <no-break><pageref|auto-20><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|5.1<space|2spc>Stationary equations on the
       reference path <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-17>>
+      <no-break><pageref|auto-21>>
 
       <with|par-left|<quote|2tab>|Construction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-18>>
+      <no-break><pageref|auto-22>>
 
       <with|par-left|<quote|2tab>|Adjoints
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-19>>
+      <no-break><pageref|auto-23>>
 
       <with|par-left|<quote|1tab>|5.2<space|2spc>Why two independent tests
       can be prescribed in the limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-20>>
+      <no-break><pageref|auto-24>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|6<space|2spc>Classification
       of the semigroups> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-21><vspace|0.2fn>
+      <no-break><pageref|auto-25><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|From small times to one resolvent
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-22>>
+      <no-break><pageref|auto-26>>
 
       <with|par-left|<quote|2tab>|Recovering a strict contraction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-23>>
+      <no-break><pageref|auto-27>>
 
       <with|par-left|<quote|2tab>|Positivity forces action at each state
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-24>>
+      <no-break><pageref|auto-28>>
 
       <with|par-left|<quote|2tab>|The best constants
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-25>>
+      <no-break><pageref|auto-29>>
 
       <with|par-left|<quote|1tab>|6.1<space|2spc>Comparison on a single
       observation window <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-26>>
+      <no-break><pageref|auto-30>>
 
       <with|par-left|<quote|2tab>|Longer observation windows
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-27>>
+      <no-break><pageref|auto-31>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|7<space|2spc>Spatial
       locality and physical martingales> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-28><vspace|0.2fn>
+      <no-break><pageref|auto-32><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|7.1<space|2spc>Which contractions leave
       space unchanged? <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-29>>
+      <no-break><pageref|auto-33>>
 
       <with|par-left|<quote|1tab>|7.2<space|2spc>The noise of each new law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-30>>
+      <no-break><pageref|auto-34>>
 
       <with|par-left|<quote|2tab>|Prediction martingales on the new process
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-31>>
+      <no-break><pageref|auto-35>>
 
       <with|par-left|<quote|2tab>|Continuity
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-32>>
+      <no-break><pageref|auto-36>>
 
       <with|par-left|<quote|2tab>|The representing measure
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-33>>
+      <no-break><pageref|auto-37>>
 
       <with|par-left|<quote|2tab>|Changing to ordinary white noise
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-34>>
+      <no-break><pageref|auto-38>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|8<space|2spc>Continuous
       profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-35><vspace|0.2fn>
+      <no-break><pageref|auto-39><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Differences of radii
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-36>>
+      <no-break><pageref|auto-40>>
 
       <with|par-left|<quote|2tab>|Control at infinity
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-37>>
+      <no-break><pageref|auto-41>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|9<space|2spc>Symmetries
       and spatial mixing> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-38><vspace|0.2fn>
+      <no-break><pageref|auto-42><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|9.1<space|2spc>Transport of the martingale
       spaces <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-39>>
+      <no-break><pageref|auto-43>>
 
       <with|par-left|<quote|1tab>|9.2<space|2spc>Mixing of the entire path
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-40>>
+      <no-break><pageref|auto-44>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|10<space|2spc>Choosing
       a scale from the profile> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-41><vspace|0.2fn>
+      <no-break><pageref|auto-45><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|10.1<space|2spc>Small and large scales at
       an exceptional point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-42>>
+      <no-break><pageref|auto-46>>
 
       <with|par-left|<quote|1tab>|10.2<space|2spc>An equivariant contraction
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-43>>
+      <no-break><pageref|auto-47>>
 
       <with|par-left|<quote|1tab>|10.3<space|2spc>The continuum of laws
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-44>>
+      <no-break><pageref|auto-48>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|11<space|2spc>Linear
       tests and signs> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-45><vspace|0.2fn>
+      <no-break><pageref|auto-49><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|11.1<space|2spc>A difference visible in
       linear predictions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-46>>
+      <no-break><pageref|auto-50>>
 
       <with|par-left|<quote|1tab>|11.2<space|2spc>Why the driving measure has
       no entropy sign <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-47>>
+      <no-break><pageref|auto-51>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|12<space|2spc>Recovering
       the incoming state> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-48><vspace|0.2fn>
+      <no-break><pageref|auto-52><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Time averages are spatial functions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-49>>
+      <no-break><pageref|auto-53>>
 
       <with|par-left|<quote|2tab>|Different time averages
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-50>>
+      <no-break><pageref|auto-54>>
 
       <with|par-left|<quote|2tab>|A quadratic identity
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-51>>
+      <no-break><pageref|auto-55>>
 
       <with|par-left|<quote|2tab>|Removing the unknown constants
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-52>>
+      <no-break><pageref|auto-56>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|13<space|2spc>An
       intrinsic test in the two time directions>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-53><vspace|0.2fn>
+      <no-break><pageref|auto-57><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|13.1<space|2spc>The transfer on one time
       step <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-54>>
+      <no-break><pageref|auto-58>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|14<space|2spc>Selection
       by opposite predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-55><vspace|0.2fn>
+      <no-break><pageref|auto-59><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|14.1<space|2spc>How a nonzero parameter is
       detected <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-56>>
+      <no-break><pageref|auto-60>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|15<space|2spc>Locality
       of the oriented increments> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-57><vspace|0.2fn>
+      <no-break><pageref|auto-61><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|15.1<space|2spc>Changing both exteriors of
       the input <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-58>>
+      <no-break><pageref|auto-62>>
 
       <with|par-left|<quote|1tab>|15.2<space|2spc>Fixing the sign and
       amplitude <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-59>>
+      <no-break><pageref|auto-63>>
 
       <with|par-left|<quote|2tab>|Applying the lower bound for short
       forecasts <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-60>>
+      <no-break><pageref|auto-64>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|16<space|2spc>Reduction
       to a single projection estimate> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-61><vspace|0.2fn>
+      <no-break><pageref|auto-65><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|16.1<space|2spc>Locality at the terminal
       state <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-62>>
+      <no-break><pageref|auto-66>>
 
       <with|par-left|<quote|1tab>|16.2<space|2spc>The limiting quadratic form
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-63>>
+      <no-break><pageref|auto-67>>
 
       <with|par-left|<quote|2tab>|Commutation with spatial restrictions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-64>>
+      <no-break><pageref|auto-68>>
 
       <with|par-left|<quote|2tab>|Only a germ is available
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65>>
+      <no-break><pageref|auto-69>>
 
       <with|par-left|<quote|1tab>|16.3<space|2spc>One observation suffices to
       prove positivity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-66>>
+      <no-break><pageref|auto-70>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|17<space|2spc>Changes
       at high points> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-67><vspace|0.2fn>
+      <no-break><pageref|auto-71><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|17.1<space|2spc>Exposing independent
       choices <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-68>>
+      <no-break><pageref|auto-72>>
 
       <with|par-left|<quote|1tab>|17.2<space|2spc>A pair of maxima in the
       same cell <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-69>>
+      <no-break><pageref|auto-73>>
 
       <with|par-left|<quote|2tab>|First compare with two Brownian
       perturbations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-70>>
+      <no-break><pageref|auto-74>>
 
       <with|par-left|<quote|2tab>|Inserting the true slices
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-71>>
+      <no-break><pageref|auto-75>>
 
       <with|par-left|<quote|2tab>|The exterior of the comparison window
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-72>>
+      <no-break><pageref|auto-76>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|18<space|2spc>The
       cost of using a high point in reverse>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-73><vspace|0.2fn>
+      <no-break><pageref|auto-77><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|18.1<space|2spc>Two comparisons with a
       growing threshold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-74>>
+      <no-break><pageref|auto-78>>
 
       <with|par-left|<quote|2tab>|Flat comparison on one side
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-75>>
+      <no-break><pageref|auto-79>>
 
       <with|par-left|<quote|2tab>|Change of threshold
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-76>>
+      <no-break><pageref|auto-80>>
 
       <with|par-left|<quote|1tab>|18.2<space|2spc>The estimate for a marked
       cell <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-77>>
+      <no-break><pageref|auto-81>>
 
       <with|par-left|<quote|2tab>|Where a change can occur
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-78>>
+      <no-break><pageref|auto-82>>
 
       <with|par-left|<quote|2tab>|The comparison for two independent slices
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-79>>
+      <no-break><pageref|auto-83>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|19<space|2spc>Determination
       by linear predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-80><vspace|0.2fn>
+      <no-break><pageref|auto-84><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|19.1<space|2spc>Which predictions span the
       martingale integrands? <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-81>>
+      <no-break><pageref|auto-85>>
 
       <with|par-left|<quote|1tab>|19.2<space|2spc>Replacing a stochastic
       integral by additive observations <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-82>>
+      <no-break><pageref|auto-86>>
 
       <with|par-left|<quote|2tab>|Convergence under the reference law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-83>>
+      <no-break><pageref|auto-87>>
 
       <with|par-left|<quote|2tab>|Initial prediction under the candidate law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-84>>
+      <no-break><pageref|auto-88>>
 
       <with|par-left|<quote|2tab>|What replaces the Markov assumption
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-85>>
+      <no-break><pageref|auto-89>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|20<space|2spc>An
       order test on the first moment> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-86><vspace|0.2fn>
+      <no-break><pageref|auto-90><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|20.1<space|2spc>Comparison with an
       unbounded initial test <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-87>>
+      <no-break><pageref|auto-91>>
 
       <with|par-left|<quote|1tab>|20.2<space|2spc>The equation for the
       predicted slope <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-88>>
+      <no-break><pageref|auto-92>>
 
       <with|par-left|<quote|2tab>|Response
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-89>>
+      <no-break><pageref|auto-93>>
 
       <with|par-left|<quote|2tab>|Temporal estimates
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-90>>
+      <no-break><pageref|auto-94>>
 
       <with|par-left|<quote|2tab>|Testing the equation in reversed time
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-91>>
+      <no-break><pageref|auto-95>>
 
       <with|par-left|<quote|1tab>|20.3<space|2spc>The inequalities on
       stochastic observables <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-92>>
+      <no-break><pageref|auto-96>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|21<space|2spc>Noise
       from the predicted first moment> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-93><vspace|0.2fn>
+      <no-break><pageref|auto-97><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Restoring the mean level
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-94>>
+      <no-break><pageref|auto-98>>
 
       <with|par-left|<quote|2tab>|Second moments
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-95>>
+      <no-break><pageref|auto-99>>
 
       <with|par-left|<quote|2tab>|The spatial noise
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-96>>
+      <no-break><pageref|auto-100>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|22<space|2spc>Removing
       an unknown smooth part of the height>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-97><vspace|0.2fn>
+      <no-break><pageref|auto-101><vspace|0.2fn>
 
       <with|par-left|<quote|1tab>|22.1<space|2spc>Local observations
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-98>>
+      <no-break><pageref|auto-102>>
 
       <with|par-left|<quote|2tab>|Expanding the measured square
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-99>>
+      <no-break><pageref|auto-103>>
 
       <with|par-left|<quote|2tab>|Keeping only the local slope
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-100>>
+      <no-break><pageref|auto-104>>
 
       <with|par-left|<quote|2tab>|Division
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-101>>
+      <no-break><pageref|auto-105>>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|23<space|2spc>Driving
       by changes in linear predictions> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-102><vspace|0.2fn>
+      <no-break><pageref|auto-106><vspace|0.2fn>
 
       <with|par-left|<quote|2tab>|Prediction errors from a single starting
       time <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-103>>
+      <no-break><pageref|auto-107>>
 
       <with|par-left|<quote|2tab>|Spatial regularity of the unknown term
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-104>>
+      <no-break><pageref|auto-108>>
 
       <with|par-left|<quote|2tab>|Inverting the observations
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-105>>
+      <no-break><pageref|auto-109>>
 
       <with|par-left|<quote|2tab>|Prescribing a law
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-106>>
+      <no-break><pageref|auto-110>>
 
-      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|24<space|2spc>Scope
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|24<space|2spc>Exchanging
+      the two profiles> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-111><vspace|0.2fn>
+
+      <with|par-left|<quote|1tab>|24.1<space|2spc>The local condition
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-112>>
+
+      <with|par-left|<quote|2tab>|Equivalent errors on the kinetic functions
+      of gains <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-113>>
+
+      <with|par-left|<quote|2tab>|Testing with stochastic observations
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-114>>
+
+      <with|par-left|<quote|2tab>|Strategy
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-115>>
+
+      <with|par-left|<quote|1tab>|24.2<space|2spc>Verification on the fixed
+      point <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-116>>
+
+      <with|par-left|<quote|1tab>|24.3<space|2spc>Transferring time
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-117>>
+
+      <with|par-left|<quote|2tab>|Two separate cutoffs
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-118>>
+
+      <with|par-left|<quote|2tab>|Integration up to the boundary
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-119>>
+
+      <with|par-left|<quote|1tab>|24.4<space|2spc>Cancelling the Brownian
+      parts <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-120>>
+
+      <with|par-left|<quote|2tab>|Estimates at infinity
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-121>>
+
+      <with|par-left|<quote|2tab>|Approximation of the coupling
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-122>>
+
+      <with|par-left|<quote|2tab>|The endpoint identity
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-123>>
+
+      <with|par-left|<quote|1tab>|24.5<space|2spc>From one maximum to the
+      trajectory <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-124>>
+
+      <with|par-left|<quote|2tab>|Testing finitely many positions
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-125>>
+
+      <with|par-left|<quote|2tab>|Changing the input
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-126>>
+
+      <with|par-left|<quote|2tab>|Selection
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-127>>
+
+      <with|par-left|<quote|2tab>|The actual kinetic limits
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-128>>
+
+      <with|par-left|<quote|1tab>|24.6<space|2spc>The initial value problem
+      for the signed measure <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-129>>
+
+      <with|par-left|<quote|2tab>|Transfer at deterministic times
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-130>>
+
+      <with|par-left|<quote|2tab>|Identification
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-131>>
+
+      <with|par-left|<quote|1tab>|24.7<space|2spc>A stationary problem with
+      just one unknown <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-132>>
+
+      <with|par-left|<quote|2tab>|What it means to prescribe the driver
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-133>>
+
+      <with|par-left|<quote|1tab>|24.8<space|2spc>The moment bound from the
+      first predictions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-134>>
+
+      <with|par-left|<quote|1tab>|24.9<space|2spc>Selection before proving
+      time continuity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-135>>
+
+      <with|par-left|<quote|2tab>|Finite observations of the past
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-136>>
+
+      <with|par-left|<quote|2tab>|Readings at deterministic times
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-137>>
+
+      <with|par-left|<quote|2tab>|Necessity and change of units
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-138>>
+
+      <with|par-left|<quote|2tab>|A time step under paired pasts
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-139>>
+
+      <with|par-left|<quote|2tab>|The endpoints and their tails
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-140>>
+
+      <with|par-left|<quote|2tab>|Conclusion
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-141>>
+
+      <with|par-left|<quote|2tab>|Why the number of past times must be
+      allowed to grow <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-142>>
+
+      <with|par-left|<quote|1tab>|24.10<space|2spc>Pathwise uniqueness for a
+      given current <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-143>>
+
+      <with|par-left|<quote|2tab>|One variance bound under scaling
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-144>>
+
+      <with|par-left|<quote|2tab>|Why the two conditions alone do not ensure
+      existence <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-145>>
+
+      <with|par-left|<quote|2tab>|A finite interval with one unknown
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-146>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|25<space|2spc>Recovering
+      the equation from one observation> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-147><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|Why the bound extends to large times
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-148>>
+
+      <with|par-left|<quote|2tab>|Proof strategy
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-149>>
+
+      <with|par-left|<quote|1tab>|25.1<space|2spc>Locality of the prediction
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-150>>
+
+      <with|par-left|<quote|2tab>|Convexity
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-151>>
+
+      <with|par-left|<quote|2tab>|A distant change of height
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-152>>
+
+      <with|par-left|<quote|2tab>|Removing the exterior white variables
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-153>>
+
+      <with|par-left|<quote|2tab>|Tilting the slope
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-154>>
+
+      <with|par-left|<quote|1tab>|25.2<space|2spc>What survives the change of
+      scale <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-155>>
+
+      <with|par-left|<quote|2tab>|Variation inside an interval
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-156>>
+
+      <with|par-left|<quote|2tab>|A local remainder
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-157>>
+
+      <with|par-left|<quote|2tab>|Removing the first two terms
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-158>>
+
+      <with|par-left|<quote|1tab>|25.3<space|2spc>Identification of the
+      transition and height <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-159>>
+
+      <with|par-left|<quote|2tab>|Only a forward prediction is needed
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-160>>
+
+      <with|par-left|<quote|2tab>|A possible spatial velocity
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-161>>
+
+      <with|par-left|<quote|2tab>|Excluding transport
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-162>>
+
+      <with|par-left|<quote|2tab>|No extra level process
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-163>>
+
+      <with|par-left|<quote|2tab>|The normalisation and converse
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-164>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|26<space|2spc>Taking
+      the limit of a short-time test> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-165><vspace|0.2fn>
+
+      <with|par-left|<quote|2tab>|A test using ordinary expectations
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-166>>
+
+      <with|par-left|<quote|2tab>|One microscopic time unit
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-167>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|27<space|2spc>Application
+      to stationary KPZ on the line> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-168><vspace|0.2fn>
+
+      <with|par-left|<quote|1tab>|27.1<space|2spc>Finite time inputs
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-169>>
+
+      <with|par-left|<quote|1tab>|27.2<space|2spc>The exchange estimate
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-170>>
+
+      <with|par-left|<quote|1tab>|27.3<space|2spc>Tightness by localisation
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-171>>
+
+      <with|par-left|<quote|2tab>|One displacement
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-172>>
+
+      <with|par-left|<quote|2tab>|The variance to start the iteration
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-173>>
+
+      <with|par-left|<quote|2tab>|From a displacement to a path
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-174>>
+
+      <with|par-left|<quote|2tab>|Independence of two restricted integrals
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-175>>
+
+      <with|par-left|<quote|2tab>|Doubling the tail exponent
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-176>>
+
+      <with|par-left|<quote|1tab>|27.4<space|2spc>Fixing the speed before the
+      limit <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-177>>
+
+      <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|28<space|2spc>Scope
       of the result> <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-107><vspace|0.2fn>
+      <no-break><pageref|auto-178><vspace|0.2fn>
 
       <vspace*|0.6fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|color|<quote|#8c1c13>|References>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-108><vspace|0.2fn>
+      <no-break><pageref|auto-179><vspace|0.2fn>
     </associate>
   </collection>
 </auxiliary>
