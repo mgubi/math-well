@@ -35,7 +35,7 @@ White noise is invariant for every viscosity $\nu$, and the $1:2:3$ rescaling se
 - The limit covers the Burgers family and the specific lattice models treated, with no universality claim for general growth models. The directed landscape is not constructed.
 - The name "KPZ fixed point" relies on the published construction of Matetski, Quastel and Remenik. The construction of the limit itself does not use it.
 
-**Earlier work.** The fixed point was constructed by K. Matetski, J. Quastel and D. Remenik, [*The KPZ fixed point*](https://arxiv.org/abs/1701.00018), and convergence of the KPZ equation to it was already known from Quastel and Sarkar. What the paper proposes is a different construction and characterisation.
+**Earlier work.** The fixed point was constructed by K. Matetski, J. Quastel and D. Remenik, [*The KPZ fixed point*](https://arxiv.org/abs/1701.00018). Convergence of the KPZ equation to it was proved by B. Virág ([arXiv:2008.07241](https://arxiv.org/abs/2008.07241)), with a further proof by X. Wu ([arXiv:2301.00547](https://arxiv.org/abs/2301.00547)). The idea of comparing generators comes from a preprint of Quastel and Sarkar ([arXiv:2008.06584](https://arxiv.org/abs/2008.06584)), since withdrawn because of a gap; the paper uses none of its results. What the paper proposes is a different construction and characterisation.
 
 # Companion notes on the KPZ fixed point
 

@@ -545,13 +545,15 @@
   The renormalisation picture of KPZ was developed by Corwin, Quastel and
   Remenik<nbsp><cite|CQR>. Matetski, Quastel and Remenik<nbsp><cite|MQR>
   constructed the fixed point from totally asymmetric simple exclusion
-  (TASEP). Convergence of the KPZ equation itself is known from Quastel and
-  Sarkar<nbsp><cite|QS>. Our aim is to construct and characterise the
-  limiting evolution by a stochastic equation for its observables. We use the
-  comparison of symmetric generators with a common current
-  from<nbsp><cite|QS>, and give direct proofs of the estimates for Burgers
-  and for nearest-neighbour exclusion. The external identification by TASEP
-  comes at the end of the argument.
+  (TASEP). Convergence of the KPZ equation itself was proved by
+  Virág<nbsp><cite|V>, with a further proof by Wu<nbsp><cite|Wu>. Our aim is
+  to construct and characterise the limiting evolution by a stochastic
+  equation for its observables. We use the idea of comparing symmetric
+  generators with a common current from Quastel and Sarkar<nbsp><cite|QS>.
+  That preprint has been withdrawn because of a gap in the proof of its main
+  estimates. We use none of its results, and give direct proofs of the
+  estimates for Burgers and for nearest-neighbour exclusion. The external
+  identification by TASEP comes at the end of the argument.
 
   In Wilson's formulation<nbsp><cite|W>, a renormalisation step eliminates
   variables and restores units. Here it acts on the equation for a
@@ -5960,16 +5962,24 @@
     <bibitem*|QS><label|bib-QS>J.<nbsp>Quastel and S.<nbsp>Sarkar.
     <hlink|<em|Convergence of exclusion processes and KPZ equation to the KPZ
     fixed point>|https://arxiv.org/abs/2008.06584>. arXiv 2008.06584.
+    Withdrawn by the authors, May 2025.
 
     <bibitem*|SS><label|bib-SS>T.<nbsp>Sasamoto and H.<nbsp>Spohn.
     <hlink|<em|Superdiffusivity of the 1D lattice Kardar\UParisi\UZhang
     equation>|https://arxiv.org/abs/0908.2096>. arXiv 0908.2096.
+
+    <bibitem*|V><label|bib-V>B.<nbsp>Virág. <hlink|<em|The heat and the
+    landscape I>|https://arxiv.org/abs/2008.07241>. arXiv 2008.07241.
 
     <bibitem*|W><label|bib-W>K.<nbsp>G.<nbsp>Wilson.
     <hlink|<em|Renormalization group and critical phenomena. I.
     Renormalization group and the Kadanoff scaling
     picture>|https://doi.org/10.1103/PhysRevB.4.3174>. Phys. Rev. B 4 (1971),
     3174\U3183.
+
+    <bibitem*|Wu><label|bib-Wu>X.<nbsp>Wu. <hlink|<em|The KPZ equation and
+    the directed landscape>|https://arxiv.org/abs/2301.00547>. arXiv
+    2301.00547.
   </bib-list>
 </body>
 
@@ -6030,21 +6040,21 @@
     <associate|auto-3|<tuple|1.2|2>>
     <associate|auto-30|<tuple|4.3|15>>
     <associate|auto-31|<tuple|1|16>>
-    <associate|auto-32|<tuple|2|16>>
+    <associate|auto-32|<tuple|2|17>>
     <associate|auto-33|<tuple|4.4|17>>
     <associate|auto-34|<tuple|4.5|18>>
     <associate|auto-35|<tuple|5|19>>
     <associate|auto-36|<tuple|5.1|19>>
     <associate|auto-37|<tuple|5.2|20>>
     <associate|auto-38|<tuple|5.3|21>>
-    <associate|auto-39|<tuple|5.4|21>>
+    <associate|auto-39|<tuple|5.4|22>>
     <associate|auto-4|<tuple|1|2>>
     <associate|auto-40|<tuple|6|22>>
     <associate|auto-41|<tuple|6.1|22>>
     <associate|auto-42|<tuple|6.2|23>>
-    <associate|auto-43|<tuple|6.3|24>>
+    <associate|auto-43|<tuple|6.3|25>>
     <associate|auto-44|<tuple|1|25>>
-    <associate|auto-45|<tuple|2|25>>
+    <associate|auto-45|<tuple|2|26>>
     <associate|auto-46|<tuple|3|26>>
     <associate|auto-47|<tuple|7|27>>
     <associate|auto-48|<tuple|7.1|27>>
@@ -6119,17 +6129,19 @@
     <associate|bib-O|<tuple|O|65>>
     <associate|bib-QS|<tuple|QS|66>>
     <associate|bib-SS|<tuple|SS|66>>
+    <associate|bib-V|<tuple|V|66>>
     <associate|bib-W|<tuple|W|66>>
-    <associate|cor:random|<tuple|6.3|24>>
+    <associate|bib-Wu|<tuple|Wu|66>>
+    <associate|cor:random|<tuple|6.3|25>>
     <associate|def:burgers|<tuple|2.1|8>>
-    <associate|def:inv|<tuple|7.1|27>>
+    <associate|def:inv|<tuple|7.1|28>>
     <associate|eq:Aprod|<tuple|7.13|30>>
     <associate|eq:GH|<tuple|13.1|58>>
     <associate|eq:Hminus|<tuple|3.1|12>>
     <associate|eq:Jdef|<tuple|2.1|8>>
     <associate|eq:V|<tuple|13.2|58>>
     <associate|eq:backintegrand|<tuple|9.17|43>>
-    <associate|eq:beta|<tuple|5.6|21>>
+    <associate|eq:beta|<tuple|5.6|22>>
     <associate|eq:brack|<tuple|2.13|10>>
     <associate|eq:brwide|<tuple|12.6|54>>
     <associate|eq:burgers|<tuple|1.1|1>>
@@ -6158,10 +6170,10 @@
     <associate|eq:energy|<tuple|3.7|13>>
     <associate|eq:envelope|<tuple|1.2|3>>
     <associate|eq:fb|<tuple|13.9|60>>
-    <associate|eq:filter|<tuple|9.4|36>>
+    <associate|eq:filter|<tuple|9.4|37>>
     <associate|eq:fine|<tuple|5.4|20>>
     <associate|eq:finite|<tuple|3.6|13>>
-    <associate|eq:firsttrace|<tuple|7.8|28>>
+    <associate|eq:firsttrace|<tuple|7.8|29>>
     <associate|eq:fkglocal|<tuple|7.14|30>>
     <associate|eq:forwardinnov|<tuple|9.19|43>>
     <associate|eq:fullresolved|<tuple|8.9|34>>
@@ -6181,9 +6193,9 @@
     <associate|eq:histrepair|<tuple|9.9|38>>
     <associate|eq:histtail|<tuple|9.7|37>>
     <associate|eq:initorder|<tuple|11.2|49>>
-    <associate|eq:innov|<tuple|9.3|36>>
+    <associate|eq:innov|<tuple|9.3|37>>
     <associate|eq:introhistory|<tuple|1.7|6>>
-    <associate|eq:inv|<tuple|7.5|27>>
+    <associate|eq:inv|<tuple|7.5|28>>
     <associate|eq:ito|<tuple|2.9|9>>
     <associate|eq:jointmod|<tuple|12.4|53>>
     <associate|eq:kern|<tuple|13.3|59>>
@@ -6196,13 +6208,13 @@
     <associate|eq:local|<tuple|11.4|50>>
     <associate|eq:localibp|<tuple|12.3|53>>
     <associate|eq:localmass|<tuple|6.1|22>>
-    <associate|eq:loglip|<tuple|4.4|15>>
+    <associate|eq:loglip|<tuple|4.4|16>>
     <associate|eq:low|<tuple|2.11|10>>
     <associate|eq:lowercomp|<tuple|11.6|50>>
     <associate|eq:mainstrong|<tuple|1.4|4>>
     <associate|eq:mainweak|<tuple|1.3|4>>
     <associate|eq:mart|<tuple|3.2|12>>
-    <associate|eq:massscale|<tuple|8.12|35>>
+    <associate|eq:massscale|<tuple|8.12|36>>
     <associate|eq:massweight|<tuple|4.12|18>>
     <associate|eq:mehler|<tuple|7.11|29>>
     <associate|eq:microdrift|<tuple|2.4|8>>
@@ -6210,7 +6222,7 @@
     <associate|eq:mixed|<tuple|7.12|29>>
     <associate|eq:mqr|<tuple|14.2|63>>
     <associate|eq:multitime|<tuple|14.1|61>>
-    <associate|eq:noisetrace|<tuple|7.9|28>>
+    <associate|eq:noisetrace|<tuple|7.9|29>>
     <associate|eq:nonclosed|<tuple|9.11|39>>
     <associate|eq:opposite|<tuple|13.5|59>>
     <associate|eq:outer|<tuple|7.3|27>>
@@ -6222,8 +6234,8 @@
     <associate|eq:projnu|<tuple|6.5|24>>
     <associate|eq:projtime|<tuple|6.3|23>>
     <associate|eq:qgauss|<tuple|2.6|9>>
-    <associate|eq:random|<tuple|6.7|24>>
-    <associate|eq:range|<tuple|4.13|18>>
+    <associate|eq:random|<tuple|6.7|25>>
+    <associate|eq:range|<tuple|4.13|19>>
     <associate|eq:rates|<tuple|2.3|8>>
     <associate|eq:ratio|<tuple|8.3|32>>
     <associate|eq:reads|<tuple|9.2|36>>
@@ -6242,7 +6254,7 @@
     <associate|eq:scorehist|<tuple|9.10|38>>
     <associate|eq:secondclass|<tuple|13.4|59>>
     <associate|eq:shell|<tuple|8.5|33>>
-    <associate|eq:shiftatinfinity|<tuple|6.8|25>>
+    <associate|eq:shiftatinfinity|<tuple|6.8|26>>
     <associate|eq:signal|<tuple|9.1|36>>
     <associate|eq:slopemod|<tuple|4.10|18>>
     <associate|eq:slopepower|<tuple|10.8|47>>
@@ -6253,7 +6265,7 @@
     <associate|eq:tailA|<tuple|7.15|30>>
     <associate|eq:tangent|<tuple|4.5|16>>
     <associate|eq:testreg|<tuple|7.16|31>>
-    <associate|eq:testtrace|<tuple|7.10|28>>
+    <associate|eq:testtrace|<tuple|7.10|29>>
     <associate|eq:tilt|<tuple|2.7|9>>
     <associate|eq:timecurrent|<tuple|6.6|24>>
     <associate|eq:trace|<tuple|7.6|28>>
@@ -6263,7 +6275,7 @@
     <associate|eq:unitbound|<tuple|10.5|46>>
     <associate|eq:usual|<tuple|14.3|64>>
     <associate|eq:varpoint|<tuple|10.6|47>>
-    <associate|eq:vertexnorm|<tuple|8.4|32>>
+    <associate|eq:vertexnorm|<tuple|8.4|33>>
     <associate|eq:wickibp|<tuple|6.4|23>>
     <associate|eq:wicktest|<tuple|6.2|23>>
     <associate|eq:wtbound|<tuple|5.3|20>>
@@ -6303,14 +6315,14 @@
     <associate|sec:unique|<tuple|3|11>>
     <associate|sec:uv|<tuple|2|7>>
     <associate|subsec:equationrg|<tuple|8.4|34>>
-    <associate|subsec:random|<tuple|6.3|24>>
+    <associate|subsec:random|<tuple|6.3|25>>
     <associate|thm:detlat|<tuple|12.2|56>>
     <associate|thm:diagonal|<tuple|12.1|52>>
     <associate|thm:height|<tuple|1.4|6>>
     <associate|thm:history|<tuple|9.1|37>>
     <associate|thm:histuniq|<tuple|9.2|40>>
     <associate|thm:introinv|<tuple|1.3|5>>
-    <associate|thm:inv|<tuple|7.2|27>>
+    <associate|thm:inv|<tuple|7.2|28>>
     <associate|thm:joint|<tuple|14.1|61>>
     <associate|thm:main|<tuple|1.1|4>>
     <associate|thm:obs|<tuple|1.2|5>>
@@ -6337,7 +6349,9 @@
 
       MQR
 
-      QS
+      V
+
+      Wu
 
       QS
 
