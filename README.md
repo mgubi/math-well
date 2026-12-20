@@ -36,4 +36,4 @@ English versions by Sheenagh Pugh, Kai Arste and Peter D. Hertz are collected [o
 | Folder | Result | Draft |
 | --- | --- | --- |
 | [polaron-brownian-control](polaron-brownian-control/) | The Coulomb polaron through Brownian control: infinite-volume law, strong-coupling limit, sharp effective mass | 23 October 2026 |
-| [kpz-fixed-point](kpz-fixed-point/) | The KPZ fixed point from stochastic Burgers observables, with an introduction, a self-contained note on existence and uniqueness, a kinetic formulation at each resolution and nine companion notes on its current, its noise and uniqueness | 20 December 2026 |
+| [kpz-fixed-point](kpz-fixed-point/) | The KPZ fixed point from stochastic Burgers observables, with an introduction, a self-contained note on existence and uniqueness, a kinetic formulation at each resolution, a reading of the KPZ equation as a Polchinski equation with a forward–backward system, and nine companion notes on its current, its noise and uniqueness | 20 December 2026 |
