@@ -7,7 +7,7 @@ The main paper [B]:
 - [PDF](kpz-observables.pdf)
 - [TeXmacs source](kpz-observables.tm)
 
-Nine [companion notes](#companion-notes-on-the-kpz-fixed-point) with later results are described at the end of this page.
+A self-contained note [E] on existence and uniqueness is described [below](#existence-and-uniqueness-in-one-self-contained-note). A note [G] that continues the paper with its own methods is described [below](#a-kinetic-formulation-inside-the-construction). Nine [companion notes](#companion-notes-on-the-kpz-fixed-point) with later results, which use the directed landscape, are described at the end of this page.
 
 Draft of 17 December 2026, generated with AI. The PDF is typeset from the TeXmacs source. The TeXmacs documents use the style package `stochfieldsopedia.ts` of [Stochfieldsopedia](https://github.com/stochfields/stochfieldsopedia), which has to stay in the same folder.
 
@@ -40,6 +40,41 @@ White noise is invariant for every viscosity $\nu$, and the $1:2:3$ rescaling se
 - The name "KPZ fixed point" relies on the published construction of Matetski, Quastel and Remenik. The construction of the limit itself does not use it.
 
 **Earlier work.** The fixed point was constructed by K. Matetski, J. Quastel and D. Remenik, [*The KPZ fixed point*](https://arxiv.org/abs/1701.00018). Convergence of the KPZ equation to it was proved by B. Virág ([arXiv:2008.07241](https://arxiv.org/abs/2008.07241)), with a further proof by X. Wu ([arXiv:2301.00547](https://arxiv.org/abs/2301.00547)). The idea of comparing generators comes from a preprint of Quastel and Sarkar ([arXiv:2008.06584](https://arxiv.org/abs/2008.06584)), since withdrawn because of a gap; the paper uses none of its results. What the paper proposes is a different construction and characterisation.
+
+# Existence and uniqueness in one self-contained note
+
+[E] *Existence and uniqueness for the stationary KPZ fixed point at all resolutions* ([PDF](kpz-wellposed.pdf), [TeXmacs](kpz-wellposed.tm)). Draft of 20 December 2026, generated with AI, 47 pages, with five figures on the monotonicity arguments.
+
+This note isolates from the main paper the shortest complete path to three statements, with all proofs.
+
+- **Uniqueness.** The equation for predictions at all resolutions has at most one solution in the response class, for the whole compatible family together. A candidate is compared with the Burgers transitions at one fixed viscosity, and the error is proportional to the viscosity.
+- **Existence and the lattice limit.** A Gaussian lattice of Sasamoto–Spohn type, with viscosity vanishing together with the mesh, converges to a Markov semigroup which solves the equation. In lattice units this covers asymmetries $\sqrt{\varepsilon} \ll \lambda_\varepsilon \ll (\log 1/\varepsilon)^{-1/2}$. The model at fixed asymmetry is not covered.
+- **An explicit germ for the drift** (Section 6.4). The drift of the equation at resolution $a$ is the repair of an explicit germ: the derivative of the current prediction along the vector field $b\,Q_c\partial_x((u^{[c]})^2)$ of the resolved slope, which is divergence free for the law of $u^{[c]}$. Its projections to a fixed resolution converge to the drift at rate $c^{-\alpha/2}$. The second smoothing is necessary: for the unmodified Burgers field $b\,\partial_x((u^{[c]})^2)$ the limit is a different one for some functions with the same response bounds (Remark 6.8 gives an example). Whether it is also wrong on the solution itself is open.
+- **Scaling.** The semigroup is invariant under the KPZ rescaling, it is the weak limit of the stochastic Burgers transitions as the viscosity vanishes, and it is not the identity.
+
+The text is taken from Sections 2, 3, 4, 7, 8 and 12 of the main paper, with parts of Sections 5, 10 and 11. The order is reversed: uniqueness comes first and existence comes from compactness of the lattice, so the strong convergence theorem of the main paper is not used.
+
+**Status.** One AI referee read the rearrangement for logical closure and circularity and found no fatal error. Its repairs are included and were not reviewed again. A later AI pass expanded the proofs of Sections 4 and 5, added the figures and wrote Section 6.4. On 20 December 2026 six AI referees audited the note section by section and derived the estimates again, the inherited ones included, a few with numerical checks. They found no error in a numbered statement. They found one false inequality in a proof of Section 7 (harmless to the theorem), one unsupported sentence in Section 6.4, one unjustified continuity claim in the proof of the uniqueness theorem, and a number of missing justifications. All are repaired, the response class now has a numbered definition, and the comparison bound is stated for general families. The repairs were not reviewed again. Not audited: the extension to tilted inputs and moving tests in Sections 2 and 3, which the main statements do not use, and the main paper itself. No human has checked the note. **Not in the note:** strong convergence and rates, the identification with the fixed point of Matetski, Quastel and Remenik (in the main paper it goes through exclusion processes), heights, deterministic initial profiles.
+
+# A kinetic formulation inside the construction
+
+[G] *Kinetic observables and the renormalisation group at the KPZ fixed point* ([PDF](kpz-scales.pdf), [TeXmacs](kpz-scales.tm)). Draft of 19 December 2026, generated with AI.
+
+Unlike the companion notes below, this note uses **only the construction of [B]**, with no input from the directed landscape. It asks whether the kinetic equation of [K] has a counterpart for the predictions that [B] follows, at each resolution of the initial state.
+
+- **A kinetic equation at each resolution, for every viscosity** $\nu\ge0$ (Theorem 1.1). The prediction of the kinetic function of a spatial average of the slope solves a kinetic equation. Its defect is a flux commutator plus, at $\nu>0$, a dissipation term with its mean subtracted, so it has no sign.
+- **The limit on the velocity scale of white noise** (Theorem 1.2). The velocity modes above the second vanish in the dual energy norm, uniformly in the viscosity. What remains is an equation for the predicted slope and the predicted centred square, with defect $z\,p(z)$ times the inviscid part of the increment of the predicted slope, after time integration.
+- **Renormalisation** (Theorem 1.3). The rescaling fixes the normalised velocity and sends $\nu$ to $\nu/\sqrt L$. The system at $\nu=0$ is invariant, and the predicted slope and the time-integrated defect converge to it in mean at rate $L^{-1/2}$.
+- **Characterisation** (Theorem 1.4). The inviscid observable equation of [B] is the family of kinetic equations of all scalar readings. This is a reformulation of the uniqueness theorem of [B] and adds no new uniqueness mechanism.
+- **Readings of the path** (Theorem 1.5). The inputs that Sections 2 to 5 of [K] take from the landscape are available in [B]. The note proves the integration by parts lemma and states which inputs are replaced, without writing those sections out again.
+- **A conditional result** (Theorem 1.7). If the prediction of the current at time one, given the whole initial state, is bounded in $L^2$ (the closure hypothesis), then the time-integrated square converges without conditioning. This is the question left open in Section 15 of [B].
+
+- **A noise in the resolution** (Theorem 1.8, Section 9). In the resolution every prediction is a stochastic integral against the Gaussian noise of the shells, with coefficient given by its predicted response. For the current at time zero the coefficient is twice the resolved slope, and the variance grows linearly. The closure hypothesis implies that at a positive time this integral converges.
+- **An equation at each resolution** (Theorem 1.9, Section 10). At time zero the prediction of a nonlinear function of a reading moves along the inviscid Burgers flow of the resolved slope $u^{[a]}$, with explicit corrections of order $a^{-2}$ that are not of viscous type. At positive times the kinetic prediction with viscosity $(1+a^2)^{-1}$ is a germ whose repair is the kinetic prediction of the fixed point (from [B], Theorem 1.2). A nonlinear function of a resolved field is a germ, and its repair differs from it by the velocity derivative of a positive measure. The equation of [B], Theorem 8.2, at one resolution is the family of scalar kinetic equations for readings through tests smoothed at that scale.
+
+**Status.** A new proof attempt, not peer reviewed and not checked by a human. One AI referee compared the LaTeX source with [B] and [K]. It found no fatal error, confirmed the quoted statements of [B] and the proofs of Theorems 1.1, 1.2, 1.3 and 1.7, and asked for seven repairs (hypotheses of the path lemma, the norm in the closure hypothesis, several overstatements). They are included, and the repaired text has not been reviewed again. Sections 9 and 10 were added afterwards and have not been reviewed at all. The note inherits the status of [B].
+
+**Left open.** The closure hypothesis is not proved from [B]; [C] proves the corresponding convergence with the landscape. A kinetic measure along the path would also need the higher velocity modes in $L^2$ without conditioning. The entropy-type sign found in the resolution holds for every law and selects nothing, so uniqueness still rests on the order condition of [B]. The fields are only tested in space, the defect is identified only after time integration, and at $\nu>0$ the two parts of the defect are not separated in the limit.
 
 # Companion notes on the KPZ fixed point
 
